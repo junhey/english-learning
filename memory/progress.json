@@ -1,42 +1,17 @@
 {
   "startDate": "2026-02-04",
-  "currentDay": 6,
+  "currentDay": 7,
   "currentWeek": 7,
-  "lastUpdate": "2026-04-25",
+  "lastUpdate": "2026-04-26",
   "completedDays": [
-    1,
-    4,
-    6,
-    7,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    1,
-    2,
-    6,
-    7,
-    1,
-    2,
-    6,
-    4,
-    5,
-    1,
-    2,
-    3,
-    6,
-    1,
-    3,
-    5
+    1, 4, 6, 7,
+    1, 2, 3, 4, 5, 6, 7,
+    1, 2, 6, 7,
+    1, 2, 6,
+    4, 5,
+    1, 2, 3, 6,
+    1, 3, 5, 6
   ],
-  "completedWeeks": [
-    1,
-    2,
-    3,
-    5
-  ],
-  "notes": "Week 7 Day 6（周六）推送完成。今日主题：自由表达综合练习。融合本周5个技能：因果关系、描述变化、问题解决、经历感受、叙事连接。高阶表达：All things considered / At the end of the day / It goes without saying / When push comes to shove / The bottom line is。明天（周日）为Week 7 Day 7周度评估日，需完成评估录音！"
+  "completedWeeks": [1, 2, 3, 5],
+  "notes": "Week 7 Day 7（周日）— 周度评估日推送完成。今日任务：完成2分钟周度评估录音，主题'这周学到了什么'。Week 7 五大技能：因果关系、描述变化、问题解决、经历感受、叙事连接词。下周（Week 8）主题：假设情景、计划未来，进入Phase 2最后一周。"
 }
