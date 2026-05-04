@@ -1,8 +1,8 @@
 {
   "startDate": "2026-02-04",
-  "currentDay": 7,
-  "currentWeek": 7,
-  "lastUpdate": "2026-04-26",
+  "currentDay": 1,
+  "currentWeek": 8,
+  "lastUpdate": "2026-05-04",
   "completedDays": [
     1, 4, 6, 7,
     1, 2, 3, 4, 5, 6, 7,
@@ -10,8 +10,8 @@
     1, 2, 6,
     4, 5,
     1, 2, 3, 6,
-    1, 3, 5, 6
+    1, 3, 5, 6, 7
   ],
   "completedWeeks": [1, 2, 3, 5],
-  "notes": "Week 7 Day 7（周日）— 周度评估日推送完成。今日任务：完成2分钟周度评估录音，主题'这周学到了什么'。Week 7 五大技能：因果关系、描述变化、问题解决、经历感受、叙事连接词。下周（Week 8）主题：假设情景、计划未来，进入Phase 2最后一周。"
+  "notes": "Week 8 Day 1（周一）开始！主题：假设情景（Hypothetical Situations）。核心表达：If I were... / What if... / I wish I had... / Even if... / Imagine if...。这是 Phase 2 最后一周，Week 8 Day 7 将进行5分钟话题演讲（Phase 2月度里程碑测试）。"
 }
