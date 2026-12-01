@@ -1,0 +1,100 @@
+{
+  "name": "Feynman Speak",
+  "goal": "3 months to conversational spoken English",
+  "dailyMinutes": {
+    "min": 50,
+    "max": 70
+  },
+  "method": [
+    "input",
+    "feynman",
+    "speak",
+    "review"
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "file": "weeks/w01.json",
+      "phase": "foundation",
+      "theme": "Meet and greet",
+      "goal": "Give a clear one-minute hello with your name, home, work, and one friendly question."
+    },
+    {
+      "week": 2,
+      "file": "weeks/w02.json",
+      "phase": "foundation",
+      "theme": "Food and shopping",
+      "goal": "Talk about a normal morning, order food, and buy a few things without freezing."
+    },
+    {
+      "week": 3,
+      "file": "weeks/w03.json",
+      "phase": "foundation",
+      "theme": "Getting around",
+      "goal": "Ask the way, take a ride, and talk about the weather on a simple trip."
+    },
+    {
+      "week": 4,
+      "file": "weeks/w04.json",
+      "phase": "foundation",
+      "theme": "Work, study, and health",
+      "goal": "Describe your workday, ask for help, and explain a simple health need."
+    },
+    {
+      "week": 5,
+      "file": "weeks/w05.json",
+      "phase": "expansion",
+      "theme": "Past stories",
+      "goal": "Tell a short true story with a clear start, middle, and end."
+    },
+    {
+      "week": 6,
+      "file": "weeks/w06.json",
+      "phase": "expansion",
+      "theme": "Opinions and suggestions",
+      "goal": "Say what you like, give a reason, and offer a simple suggestion."
+    },
+    {
+      "week": 7,
+      "file": "weeks/w07.json",
+      "phase": "expansion",
+      "theme": "Compare, contrast, and cause",
+      "goal": "Explain why something happened, then compare two choices and pick one."
+    },
+    {
+      "week": 8,
+      "file": "weeks/w08.json",
+      "phase": "expansion",
+      "theme": "Hypotheticals and future plans",
+      "goal": "Talk about a real plan, a backup if it changes, and one imaginary what-if."
+    },
+    {
+      "week": 9,
+      "file": "weeks/w09.json",
+      "phase": "mastery",
+      "theme": "Opinions and light debate",
+      "goal": "State a careful opinion, support it, and disagree without ending the talk."
+    },
+    {
+      "week": 10,
+      "file": "weeks/w10.json",
+      "phase": "mastery",
+      "theme": "Culture and deeper conversation",
+      "goal": "Move past small talk into habits, holidays, and someone's background, carefully."
+    },
+    {
+      "week": 11,
+      "file": "weeks/w11.json",
+      "phase": "mastery",
+      "theme": "Soft conflict and light work talk",
+      "goal": "Raise a problem gently, fix a mistake, and agree the next step."
+    },
+    {
+      "week": 12,
+      "file": "weeks/w12.json",
+      "phase": "mastery",
+      "theme": "Free talk and the final mock",
+      "goal": "Keep a real conversation going, tell a short story, and finish with a 10 to 15 minute mock."
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "week": 7,
+  "phase": "expansion",
+  "theme": "Compare, contrast, and cause",
+  "goal": "Explain why something happened, then compare two choices and pick one.",
+  "days": [
+    {
+      "id": "w07d01",
+      "day": 1,
+      "title": "Why it happened",
+      "scene": "A friend asks why you missed lunch",
+      "phrases": [
+        {
+          "en": "The reason is that I missed the train.",
+          "zh": "原因是我没赶上那班车。",
+          "tip": "Stress reason. Keep that short."
+        },
+        {
+          "en": "This is because I left too late.",
+          "zh": "这是因为我出门太晚了。",
+          "tip": "because opens the cause immediately."
+        },
+        {
+          "en": "It's mainly due to traffic.",
+          "zh": "主要是因为堵车。",
+          "tip": "due to takes a noun, not a full clause."
+        },
+        {
+          "en": "That's why I look so tired.",
+          "zh": "所以我看起来这么累。",
+          "tip": "Say it after the cause, pointing back."
+        },
+        {
+          "en": "What caused the delay?",
+          "zh": "是什么造成了耽搁？",
+          "tip": "Ask, then wait. Do not answer for them."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute explanation. Say what happened, give two causes, and stop. Copy the short pause before that's why.",
+        "resourceHint": "Search: BBC Learning English, cause and effect / The English We Speak, because of"
+      },
+      "feynman": {
+        "bound": "Teach one result and two causes only. Do not compare options today.",
+        "teachPrompt": "Explain to a 12-year-old why you missed lunch. Use the reason is and that's why. No side story.",
+        "gapChecklist": [
+          "You named the result before the cause",
+          "You used two different cause chunks",
+          "A listener can repeat the reason in one sentence"
+        ],
+        "modelExplain": "Here is how I explain a result. I missed lunch with my team. The reason is that a call ran long. This is because the client asked one more question. It is mainly due to a late start. That is why I ate at my desk. Say the result first. Then give two causes, and stop. Do not retell the whole morning. Do not say sorry three times. Ask a friend to repeat your reason in one line. If they can, you were clear. If they invent a new cause, you said too much. Cut one detail and tell it again in four short sentences.",
+        "rebuildPrompt": "New case: you canceled a movie. Give a different result and two new causes. Do not reuse the train."
+      },
+      "speakTask": "Record 60 to 90 seconds on why you were late or missed something recently. Two causes, then stop."
+    },
+    {
+      "id": "w07d02",
+      "day": 2,
+      "title": "What followed",
+      "scene": "You tell a friend the result of leaving late",
+      "phrases": [
+        {
+          "en": "As a result, we missed the movie.",
+          "zh": "结果我们错过了电影。",
+          "tip": "Pause lightly after result."
+        },
+        {
+          "en": "So we walked instead.",
+          "zh": "所以我们改成走路了。",
+          "tip": "So is enough. Skip therefore."
+        },
+        {
+          "en": "That led to a long wait.",
+          "zh": "结果我们等了很久。",
+          "tip": "led to names the effect, not the reason."
+        },
+        {
+          "en": "Because of the rain, we stayed in.",
+          "zh": "因为下雨，我们就待在家里了。",
+          "tip": "Because of plus a noun."
+        },
+        {
+          "en": "What happened after that?",
+          "zh": "后来怎么样了？",
+          "tip": "Use this to pull out the next result."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a short story that lands on one clear result. Stress as a result, then the concrete ending.",
+        "resourceHint": "Search: All Ears English, so and as a result in real talk"
+      },
+      "feynman": {
+        "bound": "Teach how to state one effect. The cause stays short.",
+        "teachPrompt": "Tell a 12-year-old what happened because you left late. Use as a result once, then stop.",
+        "gapChecklist": [
+          "The effect is a concrete event, not a feeling word only",
+          "You used one effect chunk, not a chain of five",
+          "The listener can finish your sentence with so you"
+        ],
+        "modelExplain": "Here is how I talk about a result. We left the house late. As a result, we missed the movie. So we walked to a noodle shop instead. That led to a long wait, but the bowls were hot. Because of the rain, we did not try a second place. Keep the cause short and the effect concrete. One effect is enough. Then you can ask what happened after that, if you want the other person to go on. Do not list five consequences. Pick the one a friend would care about, say it, and stop. If they look lost, repeat the effect with so.",
+        "rebuildPrompt": "New case: your phone died before a meeting. Say one cause in a few words, then one result."
+      },
+      "speakTask": "Record 60 seconds: a small choice you made this week and the one result that mattered."
+    },
+    {
+      "id": "w07d03",
+      "day": 3,
+      "title": "Two options",
+      "scene": "You and a friend pick a place for lunch",
+      "phrases": [
+        {
+          "en": "This one is cheaper than that one.",
+          "zh": "这个比那个便宜。",
+          "tip": "than names the other option."
+        },
+        {
+          "en": "It's more convenient for me.",
+          "zh": "这个对我更方便。",
+          "tip": "more plus a longer adjective."
+        },
+        {
+          "en": "They're about the same price.",
+          "zh": "两个价格差不多。",
+          "tip": "Use this when you will not force a winner."
+        },
+        {
+          "en": "Compared with the bus, the subway is faster.",
+          "zh": "跟公交比，地铁更快。",
+          "tip": "Say the baseline right after compared with."
+        },
+        {
+          "en": "Which one do you prefer?",
+          "zh": "你更想要哪个？",
+          "tip": "prefer is a choice. like is only a feeling."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen once for how a speaker compares two places. Note the word that signals the winner: cheaper, faster, or same.",
+        "resourceHint": "Search: YouTube Easy English, comparing two places or two cities"
+      },
+      "feynman": {
+        "bound": "Compare exactly two things on one point, such as price or time.",
+        "teachPrompt": "Teach a 12-year-old how you pick between two lunch spots. Use than once and prefer once.",
+        "gapChecklist": [
+          "You named both options",
+          "You compared them on one point only",
+          "You ended by asking which they prefer, or by choosing"
+        ],
+        "modelExplain": "Let me compare two lunch spots. The noodle shop is cheaper than the cafe. The cafe is more convenient for me, because it is downstairs. They are about the same price if we only buy a drink. Compared with sitting upstairs, downstairs is faster. So which one do you prefer? When you compare, hold up two things and one measuring stick. Do not say the food, the music, the chairs, and the weather. Price or time is enough. Say the winner in one line. Then ask the other person. If the two are close, say they are about the same, and pick on a second point.",
+        "rebuildPrompt": "New pair: two routes home. Compare them only on time. Ask which one the other person prefers."
+      },
+      "speakTask": "Speak for one minute: two apps, two cafes, or two neighborhoods. One comparison, then a question."
+    },
+    {
+      "id": "w07d04",
+      "day": 4,
+      "title": "A clear preference",
+      "scene": "Someone asks if you want city life or a quieter place",
+      "phrases": [
+        {
+          "en": "I like the city, but I prefer the coast.",
+          "zh": "我喜欢城市，但我更喜欢海边。",
+          "tip": "but turns the sentence. prefer is the choice."
+        },
+        {
+          "en": "On the other hand, it is noisier.",
+          "zh": "另一方面，它更吵。",
+          "tip": "Use this for the opposite point."
+        },
+        {
+          "en": "Unlike my old job, this one is flexible.",
+          "zh": "跟我以前的工作不同，这份时间更灵活。",
+          "tip": "Unlike plus the old thing."
+        },
+        {
+          "en": "I'd rather stay in tonight.",
+          "zh": "今晚我宁愿待在家里。",
+          "tip": "I'd rather plus a base verb: stay, go, wait."
+        },
+        {
+          "en": "The biggest difference is the pace.",
+          "zh": "最大的不同是生活节奏。",
+          "tip": "Name one difference, not a list."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the contrast. Hit but and on the other hand a little harder than the words around them.",
+        "resourceHint": "Search: Rachel's English, stress on contrast words such as but and actually"
+      },
+      "feynman": {
+        "bound": "Show a preference with one contrast. Do not give a tour of your whole life.",
+        "teachPrompt": "Teach a 12-year-old why you prefer one place. Use but and the biggest difference.",
+        "gapChecklist": [
+          "You said what you like and what you prefer",
+          "You gave one contrast, not a list of flaws",
+          "The listener can name your choice"
+        ],
+        "modelExplain": "I like the city, but I prefer the coast. The city is useful. On the other hand, it is noisier, and I sleep badly. Unlike my old apartment downtown, a smaller town is quiet at night. I would rather stay in tonight than ride across town. The biggest difference is the pace. Say like first if it is true, then turn with but. Prefer or would rather tells people your real choice. Give one difference so the choice has a reason. Stop before you describe every street. Ask if they want the fast place or the quiet place.",
+        "rebuildPrompt": "New pair: office days and home days. Say which you prefer, with one contrast."
+      },
+      "speakTask": "Record 90 seconds choosing city or hometown. Use but, one contrast, and a final preference."
+    },
+    {
+      "id": "w07d05",
+      "day": 5,
+      "title": "Pros, cons, and a pick",
+      "scene": "A friend asks whether to take a new job",
+      "phrases": [
+        {
+          "en": "The upside is a higher salary.",
+          "zh": "好处是工资更高。",
+          "tip": "upside means the good side."
+        },
+        {
+          "en": "The downside is a longer commute.",
+          "zh": "坏处是通勤更久。",
+          "tip": "Pair one downside with one upside."
+        },
+        {
+          "en": "On the plus side, the team is kind.",
+          "zh": "好的一面是团队很友善。",
+          "tip": "A softer way to say upside."
+        },
+        {
+          "en": "It depends on what you value.",
+          "zh": "这取决于你看重什么。",
+          "tip": "Name the value next: time, money, or people."
+        },
+        {
+          "en": "Overall, I'd take the new job.",
+          "zh": "总体来说，我会接受这份新工作。",
+          "tip": "overall marks the final pick."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen for a speaker who gives one plus, one minus, and a final pick. Ignore side stories.",
+        "resourceHint": "Search: BBC 6 Minute English, a short discussion with pros and cons"
+      },
+      "feynman": {
+        "bound": "One upside, one downside, then a pick. That is the whole lesson.",
+        "teachPrompt": "Help a 12-year-old decide on a job offer. Use upside, downside, and overall.",
+        "gapChecklist": [
+          "You gave one upside and one downside",
+          "You said which value matters more",
+          "You closed with an overall pick"
+        ],
+        "modelExplain": "Here is a simple job choice. The upside is a higher salary. The downside is a longer commute. On the plus side, the team sounds kind. It depends on what you value. If you value money, take it. If you value time at home, keep the old job. Overall, I would take the new job, because the extra pay is large and the ride is only twenty minutes. Do not collect ten pros. One strong plus and one honest minus are easier to say and easier to hear. Then make the pick out loud. Overall tells the listener you are finished deciding.",
+        "rebuildPrompt": "New choice: buy a bike or keep paying for the bus. One upside, one downside, one pick."
+      },
+      "speakTask": "Speak for 90 seconds advising a friend on two jobs. End with overall and a clear yes or no."
+    },
+    {
+      "id": "w07d06",
+      "day": 6,
+      "title": "Review: reason and choice",
+      "scene": "You replay the week by choosing a place to meet",
+      "phrases": [
+        {
+          "en": "The reason is that the hours are better.",
+          "zh": "原因是时间更合适。",
+          "tip": "Same cause move as day 1, new sentence."
+        },
+        {
+          "en": "That's why I picked this place.",
+          "zh": "所以我选了这个地方。",
+          "tip": "Point back to the reason you just said."
+        },
+        {
+          "en": "Compared with the old place, this is quieter.",
+          "zh": "跟原来那个地方比，这里更安静。",
+          "tip": "One baseline, one winner."
+        },
+        {
+          "en": "The downside is the longer ride.",
+          "zh": "坏处是路程更远。",
+          "tip": "Admit one cost before you choose."
+        },
+        {
+          "en": "Overall, I'd still choose it.",
+          "zh": "总体来说，我还是会选它。",
+          "tip": "still means the downside did not change your pick."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Replay one cause clip and one comparison clip you used this week. Listen only for result, cause, and the final pick.",
+        "resourceHint": "Reuse a BBC or Easy English clip from this week. No new show."
+      },
+      "feynman": {
+        "bound": "Combine one reason and one comparison. Do not add a new pattern.",
+        "teachPrompt": "Teach the week in four lines: cause, contrast, downside, pick. Simple English only.",
+        "gapChecklist": [
+          "You used a cause chunk and a compare chunk",
+          "You named a downside without changing the subject",
+          "The last sentence is a choice"
+        ],
+        "modelExplain": "Let me put the week into one small talk. I need a place to meet a friend. Compared with the old cafe, the library is quieter. The reason is that the hours are better, and I can talk there. The downside is the longer ride. That is why I still picked it. Overall, I would choose the library. This is the whole skill. Say what you are comparing, say why, admit one cost, and pick. If you start a new story about last year, stop and return to the choice. A clear pick is kinder than a perfect speech. Your friend needs a place, not a lecture.",
+        "rebuildPrompt": "Same four moves, new choice: two weekend plans. Quiet night at home, or a loud dinner."
+      },
+      "speakTask": "Without notes, explain one choice you made this week. Include a reason, a contrast, and a pick. About 90 seconds."
+    },
+    {
+      "id": "w07d07",
+      "day": 7,
+      "title": "Checkpoint: pick one and say why",
+      "scene": "Voice note to a friend who asked which city you would live in",
+      "phrases": [
+        {
+          "en": "I'd choose the coast over the city.",
+          "zh": "我会选海边，而不是城市。",
+          "tip": "over names the option you reject."
+        },
+        {
+          "en": "The biggest difference is the pace of life.",
+          "zh": "最大的不同是生活节奏。",
+          "tip": "One difference carries the whole answer."
+        },
+        {
+          "en": "The reason is that I sleep better there.",
+          "zh": "原因是我在那里睡得更好。",
+          "tip": "A personal reason beats a vague reason."
+        },
+        {
+          "en": "As a result, I have more energy.",
+          "zh": "结果是我精力更好。",
+          "tip": "Close the cause with one result."
+        },
+        {
+          "en": "Overall, that is the better fit for me.",
+          "zh": "总体来说，那更适合我。",
+          "tip": "better fit means it matches your life."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow your cleanest take from day 5 once. Then close the notes and speak the checkpoint from memory.",
+        "resourceHint": "Your own day-5 recording, or a 60-second All Ears English opinion if you have no recording."
+      },
+      "feynman": {
+        "bound": "Two to three minutes: one comparison, one cause, one result, one pick.",
+        "teachPrompt": "Teach the checkpoint shape before you record: choice, biggest difference, reason, result.",
+        "gapChecklist": [
+          "The talk stays on one choice",
+          "You used compare language and cause language",
+          "You ended with a pick a stranger could repeat"
+        ],
+        "modelExplain": "If I had to choose, I would choose the coast over the city. The biggest difference is the pace of life. I like city food, but I prefer quiet nights. The reason is that I sleep better by the water. As a result, I have more energy for work. The downside is fewer late events. Overall, the coast is the better fit for me. That is the shape. Choice first, so nobody waits. One difference. One reason. One result. Then stop talking. If you add a second city, you have started a new talk. Save it for the question they ask next.",
+        "rebuildPrompt": "Record a second take on a new pair: two jobs, or two apartments. Same shape, new facts."
+      },
+      "speakTask": "Record 2 to 3 minutes choosing between two real options in your life. Compare them, give one cause, name one result, and end with a pick."
+    }
+  ]
+}

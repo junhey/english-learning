@@ -1,0 +1,2705 @@
+{
+  "version": 1,
+  "chunks": [
+    {
+      "id": "c001",
+      "en": "How's it going?",
+      "zh": "最近怎么样？",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c002",
+      "en": "How have you been?",
+      "zh": "你最近还好吗？",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c003",
+      "en": "Pretty good, you?",
+      "zh": "挺好的，你呢？",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c004",
+      "en": "Not too bad.",
+      "zh": "还行。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c005",
+      "en": "Nice to meet you.",
+      "zh": "很高兴认识你。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c006",
+      "en": "Good to see you.",
+      "zh": "见到你真好。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c007",
+      "en": "Long time no see.",
+      "zh": "好久不见。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c008",
+      "en": "What have you been up to?",
+      "zh": "你最近在忙什么？",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c009",
+      "en": "I can't complain.",
+      "zh": "还不错，没什么好抱怨的。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c010",
+      "en": "I've got to get going.",
+      "zh": "我得走了。",
+      "month": 1,
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "c011",
+      "en": "I grew up in a big city.",
+      "zh": "我在大城市长大。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c012",
+      "en": "I work in software.",
+      "zh": "我做软件方面的工作。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c013",
+      "en": "I'm studying on the side.",
+      "zh": "我在业余时间学习。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c014",
+      "en": "I've been here for three years.",
+      "zh": "我在这儿三年了。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c015",
+      "en": "I'm here for work.",
+      "zh": "我这次是来工作的。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c016",
+      "en": "In my free time, I cook.",
+      "zh": "有空的时候我做饭。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c017",
+      "en": "I'm not a morning person.",
+      "zh": "我不是早起型的人。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c018",
+      "en": "I live with roommates.",
+      "zh": "我和室友一起住。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c019",
+      "en": "I work from home two days a week.",
+      "zh": "我每周有两天在家办公。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c020",
+      "en": "That's the short version.",
+      "zh": "简单说就是这样。",
+      "month": 1,
+      "tags": [
+        "self"
+      ]
+    },
+    {
+      "id": "c021",
+      "en": "This is my coworker.",
+      "zh": "这是我的同事。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c022",
+      "en": "We're old friends.",
+      "zh": "我们是老朋友了。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c023",
+      "en": "My friend is easy to be around.",
+      "zh": "我这个朋友很好相处。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c024",
+      "en": "A classmate just moved here.",
+      "zh": "有个同学刚搬来。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c025",
+      "en": "I have a younger brother.",
+      "zh": "我有个弟弟。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c026",
+      "en": "My parents live in my hometown.",
+      "zh": "我父母住在老家。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c027",
+      "en": "We're not that close.",
+      "zh": "我们没那么熟。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c028",
+      "en": "Say hi to your family for me.",
+      "zh": "替我跟你家人问个好。",
+      "month": 1,
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "c029",
+      "en": "I usually get up at seven.",
+      "zh": "我一般七点起床。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c030",
+      "en": "I take the subway to work.",
+      "zh": "我坐地铁上班。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c031",
+      "en": "I eat lunch at my desk.",
+      "zh": "我在工位上吃午饭。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c032",
+      "en": "I finish around six.",
+      "zh": "我大概六点结束。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c033",
+      "en": "I cook most weeknights.",
+      "zh": "工作日晚上我大多自己做饭。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c034",
+      "en": "I do chores on Sunday.",
+      "zh": "我周日做家务。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c035",
+      "en": "I'm running late.",
+      "zh": "我要迟到了。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c036",
+      "en": "Today is packed.",
+      "zh": "今天安排得很满。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c037",
+      "en": "I need a short break.",
+      "zh": "我需要歇一会儿。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c038",
+      "en": "Same as usual.",
+      "zh": "跟平时一样。",
+      "month": 1,
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "c039",
+      "en": "A table for two, please.",
+      "zh": "请给我们一张两人桌。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c040",
+      "en": "Could we see the menu?",
+      "zh": "我们能看一下菜单吗？",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c041",
+      "en": "What do you recommend?",
+      "zh": "你推荐什么？",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c042",
+      "en": "I'll have the soup.",
+      "zh": "我要一份汤。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c043",
+      "en": "Is this very spicy?",
+      "zh": "这个很辣吗？",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c044",
+      "en": "No onions, please.",
+      "zh": "请不要放洋葱。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c045",
+      "en": "For here, please.",
+      "zh": "在这儿吃。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c046",
+      "en": "Could we have the bill?",
+      "zh": "可以结账吗？",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c047",
+      "en": "I'll have a black coffee.",
+      "zh": "请来一杯黑咖啡。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c048",
+      "en": "Want to split a snack?",
+      "zh": "要不要分一份小吃？",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c049",
+      "en": "This is really good.",
+      "zh": "这个真好吃。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c050",
+      "en": "I'm full, thanks.",
+      "zh": "我饱了，谢谢。",
+      "month": 1,
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "c051",
+      "en": "I'm just looking, thanks.",
+      "zh": "我先看看，谢谢。",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c052",
+      "en": "Do you have this in a smaller size?",
+      "zh": "这个有小一号吗？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c053",
+      "en": "How much is this?",
+      "zh": "这个多少钱？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c054",
+      "en": "That's more than I want to spend.",
+      "zh": "这超出我想花的了。",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c055",
+      "en": "Can I try this on?",
+      "zh": "我可以试穿吗？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c056",
+      "en": "Where is the fitting room?",
+      "zh": "试衣间在哪里？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c057",
+      "en": "I'll take this one.",
+      "zh": "我就要这个。",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c058",
+      "en": "Do you take cards?",
+      "zh": "可以刷卡吗？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c059",
+      "en": "Could I have a receipt?",
+      "zh": "可以给我收据吗？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c060",
+      "en": "Can I return this later?",
+      "zh": "之后可以退吗？",
+      "month": 1,
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "c061",
+      "en": "How do I get to the museum?",
+      "zh": "去博物馆怎么走？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c062",
+      "en": "Is it close enough to walk?",
+      "zh": "走路去近吗？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c063",
+      "en": "Go straight for two blocks.",
+      "zh": "直走两个街区。",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c064",
+      "en": "Turn right at the lights.",
+      "zh": "在红绿灯那儿右转。",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c065",
+      "en": "It's across from the park.",
+      "zh": "就在公园对面。",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c066",
+      "en": "Which line do I take?",
+      "zh": "我该坐哪条线？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c067",
+      "en": "Where do I change?",
+      "zh": "我在哪儿换乘？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c068",
+      "en": "How long is the ride?",
+      "zh": "要坐多久？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c069",
+      "en": "I missed my stop.",
+      "zh": "我坐过站了。",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c070",
+      "en": "Is this seat taken?",
+      "zh": "这个位子有人吗？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c071",
+      "en": "One ticket, please.",
+      "zh": "请给我一张票。",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c072",
+      "en": "Could you say that more slowly?",
+      "zh": "能再说慢一点吗？",
+      "month": 1,
+      "tags": [
+        "transit"
+      ]
+    },
+    {
+      "id": "c073",
+      "en": "It's pouring outside.",
+      "zh": "外面在下大雨。",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c074",
+      "en": "It's freezing this morning.",
+      "zh": "今天早上特别冷。",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c075",
+      "en": "It's really humid.",
+      "zh": "今天很闷。",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c076",
+      "en": "Nice day, isn't it?",
+      "zh": "天气真好，是吧？",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c077",
+      "en": "It looks like rain.",
+      "zh": "看着要下雨了。",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c078",
+      "en": "I should have brought a coat.",
+      "zh": "我该带件外套的。",
+      "month": 1,
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "c079",
+      "en": "What do you do?",
+      "zh": "你是做什么工作的？",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c080",
+      "en": "I work as an engineer.",
+      "zh": "我是工程师。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c081",
+      "en": "I'm still learning this job.",
+      "zh": "我还在熟悉这份工作。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c082",
+      "en": "I'm swamped this week.",
+      "zh": "我这周忙得不可开交。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c083",
+      "en": "The deadline is Friday.",
+      "zh": "截止日期是周五。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c084",
+      "en": "I'll send it tonight.",
+      "zh": "我今晚发过去。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c085",
+      "en": "Does tomorrow morning work?",
+      "zh": "明天上午可以吗？",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c086",
+      "en": "Let me check my calendar.",
+      "zh": "我看一下日程。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c087",
+      "en": "I have class in the evening.",
+      "zh": "我晚上有课。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c088",
+      "en": "Speaking helps me remember.",
+      "zh": "开口说我才记得住。",
+      "month": 1,
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "c089",
+      "en": "I feel a bit off.",
+      "zh": "我有点不舒服。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c090",
+      "en": "I have a headache.",
+      "zh": "我头疼。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c091",
+      "en": "I think I'm getting sick.",
+      "zh": "我可能要生病了。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c092",
+      "en": "Get some rest.",
+      "zh": "休息一下吧。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c093",
+      "en": "I'm feeling better.",
+      "zh": "我感觉好一些了。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c094",
+      "en": "Things have been stressful.",
+      "zh": "最近压力有点大。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c095",
+      "en": "I need a quiet night.",
+      "zh": "我今晚想安静一下。",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c096",
+      "en": "Do you want some water?",
+      "zh": "你要喝点水吗？",
+      "month": 1,
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "c097",
+      "en": "Sorry I'm late.",
+      "zh": "抱歉，我迟到了。",
+      "month": 1,
+      "tags": [
+        "repair"
+      ]
+    },
+    {
+      "id": "c098",
+      "en": "No worries.",
+      "zh": "没关系。",
+      "month": 1,
+      "tags": [
+        "repair"
+      ]
+    },
+    {
+      "id": "c099",
+      "en": "Could you repeat that?",
+      "zh": "能再说一遍吗？",
+      "month": 1,
+      "tags": [
+        "repair"
+      ]
+    },
+    {
+      "id": "c100",
+      "en": "I didn't quite catch that.",
+      "zh": "我没太听清。",
+      "month": 1,
+      "tags": [
+        "repair"
+      ]
+    },
+    {
+      "id": "c101",
+      "en": "I used to live near the river.",
+      "zh": "我以前住在河边。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c102",
+      "en": "This one time, I got completely lost.",
+      "zh": "有一次我彻底迷路了。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c103",
+      "en": "Last weekend I stayed in.",
+      "zh": "上周末我待在家里。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c104",
+      "en": "I just got back from a short trip.",
+      "zh": "我刚短途旅行回来。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c105",
+      "en": "It turned into a long day.",
+      "zh": "那天变得特别长。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c106",
+      "en": "We ended up walking home.",
+      "zh": "我们最后走回了家。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c107",
+      "en": "I didn't see that coming.",
+      "zh": "我完全没想到会这样。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c108",
+      "en": "Looking back, it was fun.",
+      "zh": "回头看，其实挺有意思。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c109",
+      "en": "That was a few years ago.",
+      "zh": "那是几年前的事。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c110",
+      "en": "I haven't done that in ages.",
+      "zh": "我好久没那么做了。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c111",
+      "en": "The best part was the food.",
+      "zh": "最棒的是吃的。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c112",
+      "en": "The worst part was the wait.",
+      "zh": "最糟的是干等。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c113",
+      "en": "After that, we headed home.",
+      "zh": "之后我们就回家了。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c114",
+      "en": "I ran into an old classmate.",
+      "zh": "我碰见了一个老同学。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c115",
+      "en": "It caught me off guard.",
+      "zh": "我一下子没反应过来。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c116",
+      "en": "I still remember that day.",
+      "zh": "我还记得那一天。",
+      "month": 2,
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "c117",
+      "en": "I really like it.",
+      "zh": "我真的很喜欢。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c118",
+      "en": "I'm not a fan of crowds.",
+      "zh": "我不喜欢人多的地方。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c119",
+      "en": "I'd rather cook than eat out.",
+      "zh": "我宁愿自己做，也不想出去吃。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c120",
+      "en": "It depends on the day.",
+      "zh": "这得看是哪一天。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c121",
+      "en": "I've been into hiking lately.",
+      "zh": "我最近喜欢上了徒步。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c122",
+      "en": "It's not really my thing.",
+      "zh": "这不太适合我。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c123",
+      "en": "I prefer tea in the morning.",
+      "zh": "我早上更喜欢喝茶。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c124",
+      "en": "I'm torn between the two.",
+      "zh": "我在两个之间拿不定主意。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c125",
+      "en": "That sounds like fun.",
+      "zh": "听起来挺有意思。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c126",
+      "en": "Count me in.",
+      "zh": "算我一个。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c127",
+      "en": "I'll pass this time.",
+      "zh": "这次我就不去了。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c128",
+      "en": "That's a fair point.",
+      "zh": "这点说得对。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c129",
+      "en": "I feel the same way.",
+      "zh": "我也这么觉得。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c130",
+      "en": "I'm not so sure about that.",
+      "zh": "我对此不太确定。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c131",
+      "en": "Honestly, I loved it.",
+      "zh": "说实话，我很喜欢。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c132",
+      "en": "It grew on me.",
+      "zh": "我慢慢喜欢上了。",
+      "month": 2,
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "c133",
+      "en": "If I were you, I'd wait a week.",
+      "zh": "如果我是你，我会再等一周。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c134",
+      "en": "You should give it a try.",
+      "zh": "你应该试一试。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c135",
+      "en": "Have you thought about asking?",
+      "zh": "你想过直接问吗？",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c136",
+      "en": "Maybe take a day off.",
+      "zh": "也许休一天。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c137",
+      "en": "I wouldn't stress about it.",
+      "zh": "我不会为这个太紧张。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c138",
+      "en": "It helps to start small.",
+      "zh": "从小处开始会好一些。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c139",
+      "en": "Don't overthink the first line.",
+      "zh": "别把第一句话想得太复杂。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c140",
+      "en": "What would you do in my place?",
+      "zh": "你要是我，会怎么做？",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c141",
+      "en": "Just say what you mean.",
+      "zh": "你怎么想就怎么说。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c142",
+      "en": "Trust yourself on this one.",
+      "zh": "这件事相信你自己的判断。",
+      "month": 2,
+      "tags": [
+        "advice"
+      ]
+    },
+    {
+      "id": "c143",
+      "en": "This one works better for me.",
+      "zh": "这个更适合我。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c144",
+      "en": "Eating in is cheaper than dining out.",
+      "zh": "在家吃比出去吃便宜。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c145",
+      "en": "Compared with last year, I'm busier.",
+      "zh": "跟去年比，我更忙了。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c146",
+      "en": "The biggest difference is the hours.",
+      "zh": "最大的不同是时间。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c147",
+      "en": "On the other hand, it's quieter.",
+      "zh": "另一方面，它更安静。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c148",
+      "en": "The upside is the salary.",
+      "zh": "好处是薪水。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c149",
+      "en": "The downside is the commute.",
+      "zh": "坏处是通勤。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c150",
+      "en": "Overall, I'd take this offer.",
+      "zh": "总体来说，我会接受这个机会。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c151",
+      "en": "The two options are pretty similar.",
+      "zh": "这两个选择差不多。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c152",
+      "en": "I'd go with the first one.",
+      "zh": "我会选第一个。",
+      "month": 2,
+      "tags": [
+        "compare"
+      ]
+    },
+    {
+      "id": "c153",
+      "en": "The reason is that my schedule changed.",
+      "zh": "原因是我的安排变了。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c154",
+      "en": "This is because it costs too much.",
+      "zh": "这是因为它太贵了。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c155",
+      "en": "That's why I turned it down.",
+      "zh": "所以我拒绝了。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c156",
+      "en": "As a result, I stayed home.",
+      "zh": "结果我就待在家里了。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c157",
+      "en": "Because of the rain, we canceled.",
+      "zh": "因为下雨，我们取消了。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c158",
+      "en": "What caused the delay?",
+      "zh": "是什么造成了延误？",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c159",
+      "en": "So we left a bit early.",
+      "zh": "所以我们提早走了一点。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c160",
+      "en": "That led to a long line.",
+      "zh": "那导致排了很长的队。",
+      "month": 2,
+      "tags": [
+        "cause"
+      ]
+    },
+    {
+      "id": "c161",
+      "en": "If it rains, we'll stay in.",
+      "zh": "如果下雨，我们就待在家里。",
+      "month": 2,
+      "tags": [
+        "if"
+      ]
+    },
+    {
+      "id": "c162",
+      "en": "I'll text you if I'm running late.",
+      "zh": "如果我要迟到，我会发消息给你。",
+      "month": 2,
+      "tags": [
+        "if"
+      ]
+    },
+    {
+      "id": "c163",
+      "en": "If I had a free day, I'd sleep in.",
+      "zh": "如果我有一整天空闲，我会睡懒觉。",
+      "month": 2,
+      "tags": [
+        "if"
+      ]
+    },
+    {
+      "id": "c164",
+      "en": "I'd move if the right job came up.",
+      "zh": "如果出现合适的工作，我愿意搬家。",
+      "month": 2,
+      "tags": [
+        "if"
+      ]
+    },
+    {
+      "id": "c165",
+      "en": "I wish I had started speaking sooner.",
+      "zh": "我希望自己更早开始开口。",
+      "month": 2,
+      "tags": [
+        "if"
+      ]
+    },
+    {
+      "id": "c166",
+      "en": "I'm planning a trip next month.",
+      "zh": "我打算下个月去旅行。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c167",
+      "en": "I'm going to practice out loud every day.",
+      "zh": "我打算每天都大声练。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c168",
+      "en": "Let's aim for Saturday afternoon.",
+      "zh": "我们定在周六下午吧。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c169",
+      "en": "Does seven o'clock work for you?",
+      "zh": "七点你方便吗？",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c170",
+      "en": "Something came up at work.",
+      "zh": "工作上突然有点事。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c171",
+      "en": "Can we reschedule for Thursday?",
+      "zh": "我们能改到周四吗？",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c172",
+      "en": "How about the week after next?",
+      "zh": "下下周怎么样？",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c173",
+      "en": "In the long run, I want a calmer pace.",
+      "zh": "长远来看，我想要更从容的节奏。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c174",
+      "en": "By next year, I hope to travel once.",
+      "zh": "到明年，我希望能旅行一次。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c175",
+      "en": "My next step is daily speaking.",
+      "zh": "我的下一步是每天开口。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c176",
+      "en": "I'm open to either plan.",
+      "zh": "两个计划我都可以。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c177",
+      "en": "Let's see how the week goes.",
+      "zh": "看这周情况再说。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c178",
+      "en": "I'll let you know tonight.",
+      "zh": "我今晚告诉你。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c179",
+      "en": "I'm free Friday after six.",
+      "zh": "我周五六点以后有空。",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c180",
+      "en": "So what's the plan?",
+      "zh": "所以计划是什么？",
+      "month": 2,
+      "tags": [
+        "plan"
+      ]
+    },
+    {
+      "id": "c181",
+      "en": "So anyway, we just left.",
+      "zh": "总之，我们就走了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c182",
+      "en": "Well, it basically worked out.",
+      "zh": "嗯，基本上解决了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c183",
+      "en": "The thing is, I was exhausted.",
+      "zh": "问题是，我当时累坏了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c184",
+      "en": "What I mean is, it's too far.",
+      "zh": "我的意思是，太远了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c185",
+      "en": "For example, the morning train.",
+      "zh": "比如说那班早车。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c186",
+      "en": "Like I said, I'm free Friday.",
+      "zh": "就像我说的，我周五有空。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c187",
+      "en": "On top of that, the food was great.",
+      "zh": "而且吃的也很好。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c188",
+      "en": "At first, I was nervous.",
+      "zh": "一开始我很紧张。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c189",
+      "en": "After a while, I relaxed.",
+      "zh": "过了一会儿我就放松了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c190",
+      "en": "In the end, it was worth it.",
+      "zh": "最后，这是值得的。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c191",
+      "en": "To be honest, I was bored.",
+      "zh": "说实话，我当时觉得无聊。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c192",
+      "en": "It's kind of expensive.",
+      "zh": "有点贵。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c193",
+      "en": "I'm sort of tired today.",
+      "zh": "我今天有点累。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c194",
+      "en": "I mean, it was fine.",
+      "zh": "我是说，还行。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c195",
+      "en": "You know what I mean?",
+      "zh": "你明白我的意思吧？",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c196",
+      "en": "Let me think for a second.",
+      "zh": "让我想一下。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c197",
+      "en": "Give me a second.",
+      "zh": "给我一秒。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c198",
+      "en": "Where was I?",
+      "zh": "我说到哪儿了？",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c199",
+      "en": "That's about it.",
+      "zh": "差不多就这些。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c200",
+      "en": "Right, that makes sense.",
+      "zh": "对，这样就说得通了。",
+      "month": 2,
+      "tags": [
+        "flow"
+      ]
+    },
+    {
+      "id": "c201",
+      "en": "I see it this way.",
+      "zh": "我是这么看的。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c202",
+      "en": "From my point of view, it's worth a try.",
+      "zh": "在我看来，值得一试。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c203",
+      "en": "I partly agree with that.",
+      "zh": "这一点我部分同意。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c204",
+      "en": "Let me explain what I mean.",
+      "zh": "我解释一下我的意思。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c205",
+      "en": "The main reason is time.",
+      "zh": "主要原因是时间。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c206",
+      "en": "For instance, last month was chaos.",
+      "zh": "比如，上个月就一团乱。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c207",
+      "en": "Take my own team as an example.",
+      "zh": "就拿我们团队来说。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c208",
+      "en": "I see your point.",
+      "zh": "我明白你的意思。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c209",
+      "en": "I see it a bit differently.",
+      "zh": "我的看法有点不一样。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c210",
+      "en": "I'm not sure I agree.",
+      "zh": "我不太确定自己同意。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c211",
+      "en": "That's fair, but I'd add one thing.",
+      "zh": "有道理，不过我想补一点。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c212",
+      "en": "I might be wrong about this.",
+      "zh": "这件事我可能想错了。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c213",
+      "en": "I'm not saying it's always a bad idea.",
+      "zh": "我不是说这总是个坏主意。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c214",
+      "en": "Have you considered the cost?",
+      "zh": "你考虑过费用吗？",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c215",
+      "en": "Plenty of people would disagree.",
+      "zh": "很多人会不同意。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c216",
+      "en": "You shifted my view a little.",
+      "zh": "你让我的看法有了一点变化。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c217",
+      "en": "Let's agree to disagree.",
+      "zh": "这件事我们各自保留看法吧。",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c218",
+      "en": "What's your take on it?",
+      "zh": "你怎么看？",
+      "month": 3,
+      "tags": [
+        "debate"
+      ]
+    },
+    {
+      "id": "c219",
+      "en": "What was that like for you?",
+      "zh": "那对你来说是什么体验？",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c220",
+      "en": "How did you get into cooking?",
+      "zh": "你是怎么开始做饭的？",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c221",
+      "en": "That's interesting. Tell me more.",
+      "zh": "挺有意思，再说说。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c222",
+      "en": "In my family, we share the dishes.",
+      "zh": "在我家，菜是大家一起吃的。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c223",
+      "en": "We take our shoes off at the door.",
+      "zh": "我们在门口脱鞋。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c224",
+      "en": "It's a big deal in my hometown.",
+      "zh": "这在我家乡是件大事。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c225",
+      "en": "We get together for the New Year.",
+      "zh": "我们过年会聚在一起。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c226",
+      "en": "The point is to be with family.",
+      "zh": "重点是和家人在一起。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c227",
+      "en": "Do you celebrate anything similar?",
+      "zh": "你们有类似的节日吗？",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c228",
+      "en": "I miss those meals when I travel.",
+      "zh": "旅行的时候我会想念那些饭。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c229",
+      "en": "I'm only kidding.",
+      "zh": "我开玩笑的。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c230",
+      "en": "I didn't mean it like that.",
+      "zh": "我不是那个意思。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c231",
+      "en": "Where did you grow up?",
+      "zh": "你在哪里长大的？",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c232",
+      "en": "How is daily life different there?",
+      "zh": "那里的日常生活有什么不同？",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c233",
+      "en": "I don't want to assume.",
+      "zh": "我不想凭空猜。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c234",
+      "en": "Thanks for walking me through that.",
+      "zh": "谢谢你跟我讲清楚。",
+      "month": 3,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "c235",
+      "en": "I wanted to mention something small.",
+      "zh": "我想提一个小问题。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c236",
+      "en": "When the time changes late, I get stuck.",
+      "zh": "时间临时改，我就被卡住了。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c237",
+      "en": "Could we lock the time earlier?",
+      "zh": "我们能不能早点把时间定下来？",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c238",
+      "en": "I know you've had a full week.",
+      "zh": "我知道你这一周很满。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c239",
+      "en": "Does that seem fair to you?",
+      "zh": "你觉得这样公平吗？",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c240",
+      "en": "I'm sorry I missed that.",
+      "zh": "抱歉，我把这个漏了。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c241",
+      "en": "That one's on me.",
+      "zh": "这个是我的责任。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c242",
+      "en": "I'll fix it before the end of the day.",
+      "zh": "我会在今天下班前改好。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c243",
+      "en": "Thanks for pointing it out.",
+      "zh": "谢谢你指出来。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c244",
+      "en": "How can I make this right?",
+      "zh": "我怎样补救比较好？",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c245",
+      "en": "I can't take that on this week.",
+      "zh": "这周我接不了这件事。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c246",
+      "en": "I'm booked until Friday.",
+      "zh": "我周五之前都排满了。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c247",
+      "en": "I can help with the first part.",
+      "zh": "前半部分我可以帮忙。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c248",
+      "en": "What if we move it to next week?",
+      "zh": "挪到下周怎么样？",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c249",
+      "en": "I appreciate you thinking of me.",
+      "zh": "谢谢你想到我。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c250",
+      "en": "Let's meet in the middle.",
+      "zh": "我们各退一步吧。",
+      "month": 3,
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "c251",
+      "en": "Let's start with the goal.",
+      "zh": "我们先从目标说起。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c252",
+      "en": "Can I jump in for a second?",
+      "zh": "我能插一句吗？",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c253",
+      "en": "The next step is to email them.",
+      "zh": "下一步是给他们发邮件。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c254",
+      "en": "Who's owning that task?",
+      "zh": "这件事谁来负责？",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c255",
+      "en": "Let's park that and come back.",
+      "zh": "这个先放一放，回头再谈。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c256",
+      "en": "Yesterday I finished the first draft.",
+      "zh": "昨天我写完了初稿。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c257",
+      "en": "Today I'm checking the numbers.",
+      "zh": "今天我在核对数字。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c258",
+      "en": "I'm stuck on one bug.",
+      "zh": "我卡在一个问题上。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c259",
+      "en": "I need a decision on the date.",
+      "zh": "日期需要有人定一下。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c260",
+      "en": "I'll send a short update later.",
+      "zh": "我稍后发一条简短进展。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c261",
+      "en": "Are we all aligned?",
+      "zh": "大家的想法一致了吗？",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c262",
+      "en": "Let's wrap up here.",
+      "zh": "我们就到这里。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c263",
+      "en": "Any questions before we stop?",
+      "zh": "结束前还有问题吗？",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c264",
+      "en": "I'll take that action.",
+      "zh": "这件事我来跟进。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c265",
+      "en": "We're short on time.",
+      "zh": "我们时间不够了。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c266",
+      "en": "Let's pick this up tomorrow.",
+      "zh": "我们明天再继续。",
+      "month": 3,
+      "tags": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "c267",
+      "en": "Speaking of that, how's your week?",
+      "zh": "说到这个，你这周怎么样？",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c268",
+      "en": "That reminds me of a trip.",
+      "zh": "这让我想起一次旅行。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c269",
+      "en": "What about you?",
+      "zh": "你呢？",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c270",
+      "en": "Go on, I'm listening.",
+      "zh": "你继续说，我在听。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c271",
+      "en": "Anyway, back to your story.",
+      "zh": "总之，回到你的故事。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c272",
+      "en": "I'm with you so far.",
+      "zh": "到目前为止我都听懂了。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c273",
+      "en": "I'm blanking on the word.",
+      "zh": "这个词我一时想不起来。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c274",
+      "en": "It's similar to a delay.",
+      "zh": "它有点像延误。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c275",
+      "en": "How do you say this in English?",
+      "zh": "这个用英语怎么说？",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c276",
+      "en": "Let me put it another way.",
+      "zh": "我换个说法。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c277",
+      "en": "I lost my train of thought.",
+      "zh": "我突然忘了自己说到哪了。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c278",
+      "en": "Have you ever done that?",
+      "zh": "你有过这种经历吗？",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c279",
+      "en": "Long story short, I was an hour late.",
+      "zh": "长话短说，我晚了一小时。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c280",
+      "en": "The funny part was his face.",
+      "zh": "好笑的是他的表情。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c281",
+      "en": "What I learned was to double-check.",
+      "zh": "我学到的是要再确认一次。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c282",
+      "en": "Sorry, my mind went blank.",
+      "zh": "抱歉，我脑子一下子空了。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c283",
+      "en": "Could you give me a quick example?",
+      "zh": "能给我一个简单的例子吗？",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c284",
+      "en": "I follow you.",
+      "zh": "我听懂了。",
+      "month": 3,
+      "tags": [
+        "talk"
+      ]
+    },
+    {
+      "id": "c285",
+      "en": "Tell me a bit about yourself.",
+      "zh": "简单介绍一下你自己。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c286",
+      "en": "In my last job, I built small tools.",
+      "zh": "上一份工作里，我做一些小工具。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c287",
+      "en": "A hard part was a tight deadline.",
+      "zh": "难的地方是期限很紧。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c288",
+      "en": "What I did was break it into steps.",
+      "zh": "我做的是把它拆成几步。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c289",
+      "en": "The result was we finished on time.",
+      "zh": "结果是我们按时做完了。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c290",
+      "en": "I like working on a small team.",
+      "zh": "我喜欢在小团队里做事。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c291",
+      "en": "I ask when I'm not sure.",
+      "zh": "我不确定的时候会问。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c292",
+      "en": "I want a team I can learn from.",
+      "zh": "我想加入一个能让我学到东西的团队。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c293",
+      "en": "What does a normal week look like?",
+      "zh": "平常的一周是什么样的？",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c294",
+      "en": "What would success look like in six months?",
+      "zh": "六个月后怎样算做得好？",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c295",
+      "en": "How does the team decide things?",
+      "zh": "团队怎么做决定？",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c296",
+      "en": "Anything you'd like me to clarify?",
+      "zh": "有什么需要我再说清楚的吗？",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c297",
+      "en": "What drew me here is the product.",
+      "zh": "吸引我的是这个产品。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c298",
+      "en": "What is the team like day to day?",
+      "zh": "团队平时每天是什么样的？",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c299",
+      "en": "Thanks for your time today.",
+      "zh": "谢谢你今天的时间。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "c300",
+      "en": "I can walk through a real example.",
+      "zh": "我可以讲一个真实的例子。",
+      "month": 3,
+      "tags": [
+        "interview"
+      ]
+    }
+  ]
+}

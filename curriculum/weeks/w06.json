@@ -1,0 +1,355 @@
+{
+  "week": 6,
+  "phase": "expansion",
+  "theme": "Opinions and suggestions",
+  "goal": "Say what you like, give a reason, and offer a simple suggestion.",
+  "days": [
+    {
+      "id": "w06d01",
+      "day": 1,
+      "title": "I like it because",
+      "scene": "You and a friend try a new cafe, and they ask what you think.",
+      "phrases": [
+        {
+          "en": "I really like this place.",
+          "zh": "我真的喜欢这里。",
+          "tip": "Really makes like stronger. This place means the one you are in."
+        },
+        {
+          "en": "I like it because it's quiet.",
+          "zh": "我喜欢它，因为它安静。",
+          "tip": "Because needs a reason right after it. One reason is enough."
+        },
+        {
+          "en": "The coffee is really good.",
+          "zh": "咖啡真的不错。",
+          "tip": "Add one concrete detail after the reason. Good is simple and clear."
+        },
+        {
+          "en": "I'm not a big fan of loud music.",
+          "zh": "我不太喜欢吵的音乐。",
+          "tip": "Not a big fan is a soft dislike. Name the thing, not the people."
+        },
+        {
+          "en": "What do you think of it?",
+          "zh": "你觉得怎么样？",
+          "tip": "Of it points at the place. Ask this after your opinion, then listen."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second opinion three times. Keep because and its reason in one breath. Make the final question rise.",
+        "resourceHint": "Search: BBC 6 Minute English opinions, or All Ears English I like it because"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one like, one because, and one soft dislike.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old why you like a place. Use because, add one detail, and ask what they think.",
+        "gapChecklist": [
+          "Did you give a because, not only I like it?",
+          "Did you add one concrete detail, such as the coffee?",
+          "Did you use not a big fan for a soft no?",
+          "Did you ask What do you think of it?"
+        ],
+        "modelExplain": "An opinion is thin if it has no reason. Start with the feeling. I really like this place. Really makes it stronger. Then the reason. I like it because it's quiet. Because must be followed by the reason. Quiet is the reason. Add one thing they can picture. The coffee is really good. That is a detail, not a second essay. If something is wrong, keep it soft. I'm not a big fan of loud music. Not a big fan means you dislike that thing. You are not attacking the friend. Then hand it over. What do you think of it? Feeling, because, one detail, one soft no, their turn. One place is enough for today.",
+        "rebuildPrompt": "New situation: you like a park, not a cafe. The reason is space, and you are not a fan of crowds. Teach the same opinion shape again."
+      },
+      "speakTask": "Record 60 to 90 seconds about a real place you like. Use because, one detail, one soft dislike, and the question back."
+    },
+    {
+      "id": "w06d02",
+      "day": 2,
+      "title": "A soft disagreement",
+      "scene": "A friend says the cafe is perfect, and you do not fully agree.",
+      "phrases": [
+        {
+          "en": "I see what you mean.",
+          "zh": "我明白你的意思。",
+          "tip": "Say this first. It shows you heard them before you differ."
+        },
+        {
+          "en": "I see it a little differently.",
+          "zh": "我的看法有点不一样。",
+          "tip": "A little keeps the disagreement small. Then give your reason."
+        },
+        {
+          "en": "That's a fair point.",
+          "zh": "这点说得有道理。",
+          "tip": "Use this when part of their idea is good. Fair means reasonable."
+        },
+        {
+          "en": "For me, it's too noisy.",
+          "zh": "对我来说，太吵了。",
+          "tip": "For me shows this is your view, not a fact about them. Too means more than you want."
+        },
+        {
+          "en": "We don't have to agree.",
+          "zh": "我们不必意见一致。",
+          "tip": "Say this with a friendly voice. It closes the gap without a winner."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second disagreement three times. Keep the tone friendly. Stress a little and for me, not the other person.",
+        "resourceHint": "Search: All Ears English disagree politely, or BBC The English We Speak fair point"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to disagree without sounding rude.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to say you see a place differently. Agree with one piece first, then give your view.",
+        "gapChecklist": [
+          "Did you show you heard them before you disagreed?",
+          "Did you use a little or for me to keep it soft?",
+          "Did you give a reason, such as too noisy?",
+          "Did you avoid saying they are wrong?"
+        ],
+        "modelExplain": "You can disagree and still be easy to talk to. First, show you heard them. I see what you mean. That means their idea landed. You can also give them one piece. That's a fair point. Fair means reasonable. Then your view. I see it a little differently. A little keeps it small. Give the reason in your own shoes. For me, it's too noisy. For me means this is your taste. Too means more than you want. You do not say they are wrong. Close the door gently. We don't have to agree. Say it with a friendly voice. Hear them, one fair piece, your view, your reason, no winner. That is a soft no.",
+        "rebuildPrompt": "New situation: a friend loves a loud night market, and you find it too crowded. Teach the same soft disagreement again."
+      },
+      "speakTask": "Record 60 to 90 seconds. Your partner loves a place. You agree with one point, disagree softly, and say you do not have to agree."
+    },
+    {
+      "id": "w06d03",
+      "day": 3,
+      "title": "Recommend a place",
+      "scene": "A coworker asks where to eat near the office.",
+      "phrases": [
+        {
+          "en": "You should try the noodle shop on the corner.",
+          "zh": "你该试试拐角那家面馆。",
+          "tip": "Should try is a friendly push. On the corner tells them where."
+        },
+        {
+          "en": "It's worth the short wait.",
+          "zh": "稍等一下是值得的。",
+          "tip": "Worth means the cost or the wait gives you something good."
+        },
+        {
+          "en": "If you like spicy food, you'll love it.",
+          "zh": "如果你能吃辣，你会很喜欢。",
+          "tip": "If names who it is for. You'll love it is the result for that person."
+        },
+        {
+          "en": "I wouldn't go at noon. It's packed.",
+          "zh": "我不会中午去，人太多。",
+          "tip": "Wouldn't is advice from experience. Packed means full of people."
+        },
+        {
+          "en": "I can send you the location.",
+          "zh": "我可以把位置发给你。",
+          "tip": "This turns the tip into help. Wait for a yes before you send it."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second recommendation three times. Keep on the corner clear. Say packed as a separate short line after noon.",
+        "resourceHint": "Search: Easy English restaurant recommendation, or All Ears English you should try"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one place recommendation with a warning and an offer to help.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old where to eat and why. Include who will like it, when not to go, and an offer to send the location.",
+        "gapChecklist": [
+          "Did you name the place and where it is?",
+          "Did you say why it is worth it?",
+          "Did you use if to say who it fits?",
+          "Did you give one warning, such as noon or packed?"
+        ],
+        "modelExplain": "A useful recommendation is specific. You should try the noodle shop on the corner. On the corner tells them where to look. Then say why the cost is okay. It's worth the short wait. Worth means the wait gives you something good. Say who it fits. If you like spicy food, you'll love it. If keeps you honest. Not everyone wants spice. Add one warning from experience. I wouldn't go at noon. It's packed. Packed means full of people. Wouldn't means I do not advise that time. Then make it easy. I can send you the location. Offer once. Do not push. Place, reason, who it fits, when to avoid, help. That is a real tip.",
+        "rebuildPrompt": "New situation: you recommend a quiet bookstore cafe, and the warning is Sunday afternoon. Teach the same recommendation shape again."
+      },
+      "speakTask": "Record 90 seconds recommending a real place. Include where it is, why it is worth it, who will like it, one warning, and an offer to send the location."
+    },
+    {
+      "id": "w06d04",
+      "day": 4,
+      "title": "A simple suggestion",
+      "scene": "A friend is always late for lunch and asks how to make it easier.",
+      "phrases": [
+        {
+          "en": "You could leave ten minutes earlier.",
+          "zh": "你可以早走十分钟。",
+          "tip": "Could is a suggestion, not an order. The number makes it concrete."
+        },
+        {
+          "en": "Why don't you take the subway?",
+          "zh": "何不坐地铁？",
+          "tip": "This is a suggestion, not a real why question. Keep your voice friendly, not sharp."
+        },
+        {
+          "en": "I'd suggest the lunch set.",
+          "zh": "我建议点午市套餐。",
+          "tip": "I'd suggest is soft. Name one choice, not a long menu."
+        },
+        {
+          "en": "It might save you some time.",
+          "zh": "这样也许能省点时间。",
+          "tip": "Might means it is possible, not guaranteed. Save you some time is the benefit."
+        },
+        {
+          "en": "Want me to go with you?",
+          "zh": "要我一起去吗？",
+          "tip": "This offers company. It is a yes or no question. Your voice rises."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second suggestion three times. Keep Why don't you friendly. Stress the benefit: save you some time.",
+        "resourceHint": "Search: All Ears English making suggestions, or BBC The English We Speak why don't you"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one suggestion, the benefit, and an offer to help.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to suggest a better lunch plan. Use could or why don't you, then say the benefit.",
+        "gapChecklist": [
+          "Did you use could, why don't you, or I'd suggest, not you must?",
+          "Did you make the suggestion concrete, with a time or a choice?",
+          "Did you add a benefit with might?",
+          "Did you offer help instead of only instructing?"
+        ],
+        "modelExplain": "A suggestion is an offer, not an order. You could leave ten minutes earlier. Could keeps it soft. Ten minutes makes it concrete. You can also say, Why don't you take the subway? The words look like a why question, but the meaning is try this. Keep your voice friendly. If the choice is food, say, I'd suggest the lunch set. One choice is enough. Then say the benefit. It might save you some time. Might means maybe, not a promise. Last, offer yourself. Want me to go with you? That question rises. People accept ideas more easily when you stand next to the idea, not above it. Soft verb, concrete idea, benefit, offer.",
+        "rebuildPrompt": "New situation: a classmate is stressed about a morning class. Suggest leaving earlier or preparing one bag at night. Teach the same shape again."
+      },
+      "speakTask": "Record 60 to 90 seconds of advice for a friend who is often late. Use could or why don't you, give a benefit, and offer to help."
+    },
+    {
+      "id": "w06d05",
+      "day": 5,
+      "title": "Decide together",
+      "scene": "You and a friend are choosing a time and a place for dinner.",
+      "phrases": [
+        {
+          "en": "I'm easy. You pick.",
+          "zh": "我都可以，你来定。",
+          "tip": "I'm easy means you are happy with either choice. It does not describe your personality."
+        },
+        {
+          "en": "Either time works for me.",
+          "zh": "两个时间我都可以。",
+          "tip": "Either means one or the other. Works for me means both are possible."
+        },
+        {
+          "en": "Let's go with six o'clock.",
+          "zh": "那就定六点吧。",
+          "tip": "Let's go with means you choose this one now. Say the time slowly."
+        },
+        {
+          "en": "How about the place near the station?",
+          "zh": "车站附近那家怎么样？",
+          "tip": "How about offers an idea. It is a question. Your voice rises."
+        },
+        {
+          "en": "Sounds good to me.",
+          "zh": "我觉得可以。",
+          "tip": "This agrees and closes. Do not reopen the whole menu after it."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second decision three times. Make How about rise. Make Let's go with and Sounds good fall, like decisions.",
+        "resourceHint": "Search: Easy English making plans, or All Ears English let's decide"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how two people pick a time and a place.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to choose dinner with a friend. Offer, decide, and close. Do not keep the menu open.",
+        "gapChecklist": [
+          "Did you say if you are easy, or if you have a preference?",
+          "Did you offer a place with How about?",
+          "Did you lock a time with Let's go with?",
+          "Did you close with Sounds good to me and stop?"
+        ],
+        "modelExplain": "Choosing together is a short path, not a debate. If you have no strong need, say, I'm easy. You pick. I'm easy means either choice is fine. It is not about your personality. If they offer two times, say, Either time works for me. Either means one or the other. When you are ready, lock one thing. Let's go with six o'clock. That is a decision. Your voice can fall. If the place is still open, offer one. How about the place near the station? That line rises, because it is still a question. When they agree, close. Sounds good to me. Then stop. Do not open a new list. Easy, either, one lock, one offer, close.",
+        "rebuildPrompt": "New situation: you choose a Saturday morning coffee, not dinner. Teach the same decision path again for ten o'clock and a nearby cafe."
+      },
+      "speakTask": "Record 90 seconds of two people deciding. Include I'm easy or a preference, one How about, a locked time, and Sounds good to me."
+    },
+    {
+      "id": "w06d06",
+      "day": 6,
+      "title": "Recycle opinion and advice",
+      "scene": "A friend asks for a place to eat, and you like one option more than they do.",
+      "phrases": [
+        {
+          "en": "I like it because it's quiet.",
+          "zh": "我喜欢它，因为它安静。",
+          "tip": "From day 1. Because plus one reason. Change quiet if you need to."
+        },
+        {
+          "en": "I see it a little differently.",
+          "zh": "我的看法有点不一样。",
+          "tip": "From day 2. Say this after you show you heard them."
+        },
+        {
+          "en": "You should try the noodle shop on the corner.",
+          "zh": "你该试试拐角那家面馆。",
+          "tip": "From day 3. Place plus where. Then one warning if you have time."
+        },
+        {
+          "en": "Why don't you take the subway?",
+          "zh": "何不坐地铁？",
+          "tip": "From day 4. Friendly suggestion. Not a sharp why."
+        },
+        {
+          "en": "Sounds good to me.",
+          "zh": "我觉得可以。",
+          "tip": "From day 5. Use this to close once you both choose."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow one best line from each of days 1 to 5. Then chain them into a 40-second talk: like, differ, suggest, travel tip, close.",
+        "resourceHint": "Search: All Ears English opinions and suggestions, and replay your day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one decision using this week's lines. No new phrases.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how you and a friend pick a place to eat. Use a reason, a soft difference, a suggestion, and a close.",
+        "gapChecklist": [
+          "Did you give a because?",
+          "Did you disagree with a little, not with you are wrong?",
+          "Did you suggest a place or a way to get there?",
+          "Did you close with Sounds good to me?"
+        ],
+        "modelExplain": "Here is one decision with old lines only. I like the corner shop. I like it because it's quiet. Because needs that reason. My friend wants the loud place. I hear them first, then I say, I see it a little differently. A little keeps it kind. I still offer a clear tip. You should try the noodle shop on the corner. If travel is the problem, I add, Why don't you take the subway? That is a suggestion, and my voice stays friendly. When we choose, I stop the debate. Sounds good to me. Reason, soft difference, place, travel tip, close. I do not need new words today. I need the lines in that order, then silence.",
+        "rebuildPrompt": "New situation: you choose a bookstore, not dinner. One of you likes quiet and one likes a busy mall. Teach the same five lines again."
+      },
+      "speakTask": "Record 90 seconds that uses all five recycled lines to pick a place. Listen once and mark the line that still sounds like a translation."
+    },
+    {
+      "id": "w06d07",
+      "day": 7,
+      "title": "Milestone: opinion and a plan",
+      "scene": "You record a two-minute recommendation: a place you like, a reason, and a plan for a friend.",
+      "phrases": [
+        {
+          "en": "I like it because it's easy to reach.",
+          "zh": "我喜欢它，因为它好找。",
+          "tip": "Easy to reach means the trip is simple. Because still needs this reason immediately."
+        },
+        {
+          "en": "You could go on a weekday.",
+          "zh": "你可以工作日去。",
+          "tip": "Could plus a time is a concrete suggestion. Weekday avoids the packed noon crowd."
+        },
+        {
+          "en": "Let's go with the lunch set.",
+          "zh": "那就定午市套餐吧。",
+          "tip": "This locks the choice. After it, confirm with Sounds good or stop."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model recommendation once. Then close the text and give your own place, reason, and plan.",
+        "resourceHint": "Search: All Ears English recommending a restaurant, or BBC 6 Minute English food opinions"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a place you like and turn it into a simple plan.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a place to eat, why you like it, when to go, and what to order. End by locking the plan.",
+        "gapChecklist": [
+          "Did you use because for the reason?",
+          "Did you suggest a time with could?",
+          "Did you lock one choice with Let's go with?",
+          "Did you include a soft warning or a soft disagreement if you needed it?"
+        ],
+        "modelExplain": "Let me recommend one place and make a plan. I really like the noodle shop on the corner. I like it because it's easy to reach. Easy to reach means the trip is simple. The noodles are good, and the room is quiet. I'm not a big fan of the noon crowd, so I see a busy Saturday a little differently. You could go on a weekday. Could is a suggestion. A weekday is calmer than noon. If you like spicy food, you'll love the house bowl. I'd suggest that one. Then we can stop choosing. Let's go with the lunch set. Reason, time, one dish, locked plan. That is enough for a friend to say yes.",
+        "rebuildPrompt": "New situation: you recommend a breakfast place near the station for a visitor. Teach the opinion and the plan again for tomorrow morning."
+      },
+      "speakTask": "Record two minutes with no notes. Recommend a real place, give a because, suggest when to go, and lock one choice. Listen once and note one line to say more smoothly."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "week": 2,
+  "phase": "foundation",
+  "theme": "Food and shopping",
+  "goal": "Talk about a normal morning, order food, and buy a few things without freezing.",
+  "days": [
+    {
+      "id": "w02d01",
+      "day": 1,
+      "title": "A normal morning",
+      "scene": "A friend asks what a normal weekday morning looks like for you.",
+      "phrases": [
+        {
+          "en": "I usually wake up at seven.",
+          "zh": "我通常七点起床。",
+          "tip": "Usually means most days. Change the time to your real one."
+        },
+        {
+          "en": "I grab a quick breakfast.",
+          "zh": "我随便吃点早餐。",
+          "tip": "Grab a quick means it is fast, not a big meal."
+        },
+        {
+          "en": "Then I head to work.",
+          "zh": "然后我就去上班。",
+          "tip": "Head to means you go toward that place. Then keeps the order clear."
+        },
+        {
+          "en": "My mornings are pretty busy.",
+          "zh": "我早上通常挺忙的。",
+          "tip": "Pretty means quite. If mornings are calm, say pretty quiet instead."
+        },
+        {
+          "en": "How about your mornings?",
+          "zh": "你早上呢？",
+          "tip": "Ask this after your three lines. Then let them talk."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second morning routine three times. Keep usually, then, and at seven easy to hear, in that order.",
+        "resourceHint": "Search: ESL Pod daily routine, or BBC 6 Minute English mornings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a weekday morning in time order.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old what you do from waking up to leaving home. Use your real time. Say usually and then.",
+        "gapChecklist": [
+          "Did you start with the time you wake up?",
+          "Did you use usually for a habit, not a one-time story?",
+          "Did you use then to show the next step?",
+          "Did you ask about their morning?"
+        ],
+        "modelExplain": "A weekday morning is a short list in time order. Start with the wake-up time. I usually wake up at seven. Usually means most days, not a promise. Next, say food. I grab a quick breakfast. Grab a quick means you eat fast. You do not need to name every bite. Then say where you go. Then I head to work. Head to means you leave for that place. Then shows the next step. You can add one feeling. My mornings are pretty busy. Pretty means quite. If your morning is calm, say pretty quiet. After three lines, ask, How about your mornings? Do not jump around. Time, food, leaving, feeling, question. That order is easy to follow.",
+        "rebuildPrompt": "New situation: you explain a Sunday morning, not a work morning. Teach the same order again, but you do not head to work."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real weekday morning, from wake-up to leaving. End by asking How about your mornings?"
+    },
+    {
+      "id": "w02d02",
+      "day": 2,
+      "title": "Order at a cafe",
+      "scene": "You are at a cafe counter and the line behind you is short.",
+      "phrases": [
+        {
+          "en": "I'd like a medium latte, please.",
+          "zh": "请给我一杯中杯拿铁。",
+          "tip": "I'd like is softer than I want. Size first, then the drink."
+        },
+        {
+          "en": "For here, please.",
+          "zh": "在店里喝，谢谢。",
+          "tip": "If you are leaving, say To go, please instead."
+        },
+        {
+          "en": "Could I also get a sandwich?",
+          "zh": "能再加一个三明治吗？",
+          "tip": "Also means this is extra, not instead of the drink."
+        },
+        {
+          "en": "That's all, thanks.",
+          "zh": "就这些，谢谢。",
+          "tip": "Say this when you are finished so they stop asking."
+        },
+        {
+          "en": "Can I pay by card or phone?",
+          "zh": "可以刷卡或用手机付吗？",
+          "tip": "Ask this at the end, after the order is clear."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second cafe order three times. Keep please at the end of the request. Do not rush the size word medium.",
+        "resourceHint": "Search: Easy English ordering coffee, or Rachel's English polite please"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to order one drink, one extra item, and then stop.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to order at a cafe. Say the drink, for here or to go, the extra item, and how you pay.",
+        "gapChecklist": [
+          "Did you say the size before the drink?",
+          "Did you say for here or to go?",
+          "Did you use please and thanks?",
+          "Did you close with That's all before you paid?"
+        ],
+        "modelExplain": "Ordering is a short list. Start with the drink. I'd like a medium latte, please. Size comes before the drink. I'd like is polite. Next, say where you will drink it. For here, please. If you are leaving, say, To go, please. If you want food too, add it with also. Could I also get a sandwich? Also means extra, not a change. When you are done, close the order. That's all, thanks. If you do not say this, they may keep asking. Last, pay. Can I pay by card or phone? Please and thanks are small, but they make the order sound friendly. One drink, one place, one extra, then stop. You do not need a long chat.",
+        "rebuildPrompt": "New situation: you order tea to go, plus one cake, in a busy shop. Teach the same order shape again, faster."
+      },
+      "speakTask": "Record a 60 to 90 second cafe order. Include the drink, for here or to go, one extra item, That's all, and how you pay."
+    },
+    {
+      "id": "w02d03",
+      "day": 3,
+      "title": "A quick grocery run",
+      "scene": "You are in a small supermarket and you cannot find two things.",
+      "phrases": [
+        {
+          "en": "Excuse me, where is the milk?",
+          "zh": "请问，牛奶在哪里？",
+          "tip": "Excuse me gets attention. Then ask the place. Swap milk for any item."
+        },
+        {
+          "en": "I'm looking for bread.",
+          "zh": "我在找面包。",
+          "tip": "Looking for means you are searching now. Point if you have a picture."
+        },
+        {
+          "en": "Do you have a smaller one?",
+          "zh": "有小一号的吗？",
+          "tip": "One means one item of that kind. Hold the big one while you ask."
+        },
+        {
+          "en": "I'll take two of these.",
+          "zh": "这些我要两份。",
+          "tip": "Point when you say these. Two of these is clearer than two."
+        },
+        {
+          "en": "Where do I pay?",
+          "zh": "在哪里付款？",
+          "tip": "Ask this when your hands are full. It is simpler than checkout."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second shop conversation three times. Start each question with a soft Excuse me. Stress the item, not the little words.",
+        "resourceHint": "Search: Easy English supermarket, or ESL Pod grocery shopping"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to find an item, choose a size, and ask where to pay.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to shop for milk and bread. Ask for the place, the size, and the counter. Point while you speak.",
+        "gapChecklist": [
+          "Did you start with Excuse me?",
+          "Did you name the thing you want?",
+          "Did you say how many, with I'll take?",
+          "Did you ask where to pay before you wandered?"
+        ],
+        "modelExplain": "In a shop, be direct and polite. Start with, Excuse me, where is the milk? Excuse me gets their eyes. Then the question is only about the place. If you are still walking, say, I'm looking for bread. Looking for means the search is happening now. When you find the item, you can change the size. Do you have a smaller one? Hold the big one so they see it. When you choose, say the number. I'll take two of these. Point at these. These means the things near your hand. At the end, ask, Where do I pay? Find it, choose it, count it, pay. If you forget the English name, point and say, I'm looking for this.",
+        "rebuildPrompt": "New situation: you are in a night shop looking for water and fruit. Teach the same four moves again."
+      },
+      "speakTask": "Record 60 to 90 seconds in a shop role-play. Ask where two items are, choose a size or a number, and ask where to pay."
+    },
+    {
+      "id": "w02d04",
+      "day": 4,
+      "title": "Lunch at a restaurant",
+      "scene": "You sit down for lunch with one friend and the server comes over.",
+      "phrases": [
+        {
+          "en": "A table for two, please.",
+          "zh": "两位，谢谢。",
+          "tip": "Say the number first. Change two if you are alone or in a bigger group."
+        },
+        {
+          "en": "What do you recommend?",
+          "zh": "你推荐什么？",
+          "tip": "Use this when the menu is long. It invites one suggestion, not a speech."
+        },
+        {
+          "en": "I'll have the chicken, please.",
+          "zh": "我要鸡肉，谢谢。",
+          "tip": "I'll have means you are choosing now. Point if the dish name is hard."
+        },
+        {
+          "en": "Not too spicy, please.",
+          "zh": "请不要太辣。",
+          "tip": "Say this right after the dish. Stress too."
+        },
+        {
+          "en": "Could we get the bill, please?",
+          "zh": "可以买单吗？",
+          "tip": "We includes your friend. Catch the server's eye, then say it once."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute restaurant dialogue three times. Keep please on the request lines. Make Not too spicy a separate clear line.",
+        "resourceHint": "Search: Easy English at a restaurant, or ESL Pod ordering food"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a simple restaurant visit from the table to the bill.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to get a table, choose a dish, and ask for the bill. Keep each step one sentence.",
+        "gapChecklist": [
+          "Did you say how many people?",
+          "Did you choose with I'll have, not I want the menu?",
+          "Did you add Not too spicy if you needed it, right after the dish?",
+          "Did you ask for the bill with please?"
+        ],
+        "modelExplain": "A simple lunch has four steps. First, ask for the table. A table for two, please. Second, if the menu is confusing, ask, What do you recommend? You want one idea, not the whole menu. Third, choose. I'll have the chicken, please. I'll have means this is your order now. If you need to control the taste, add a short line right away. Not too spicy, please. Do not wait until the food arrives. Fourth, when you finish, get the server's eye and say, Could we get the bill, please? We is right if you are with a friend. You do not need to praise every dish. Table, choice, taste, bill. Say those four and you can eat.",
+        "rebuildPrompt": "New situation: you are alone at a noodle shop. Teach the same steps again for one person, and ask for the bill at the end."
+      },
+      "speakTask": "Record a 90 second restaurant role-play for two people. Include the table, one recommendation question, your dish, a spice note, and the bill."
+    },
+    {
+      "id": "w02d05",
+      "day": 5,
+      "title": "Price and payment",
+      "scene": "You are at the counter and the price is higher than you expected.",
+      "phrases": [
+        {
+          "en": "How much is this?",
+          "zh": "这个多少钱？",
+          "tip": "Point at this. Ask before they pack it if you are unsure."
+        },
+        {
+          "en": "That's a little expensive.",
+          "zh": "有点贵。",
+          "tip": "A little keeps it polite. You are talking about the price, not the person."
+        },
+        {
+          "en": "Do you have anything cheaper?",
+          "zh": "有便宜一点的吗？",
+          "tip": "Anything cheaper asks for a different item, not a fight."
+        },
+        {
+          "en": "I'll pay by phone.",
+          "zh": "我用手机付。",
+          "tip": "Say this when you are ready. If the phone fails, switch to card or cash in the next line."
+        },
+        {
+          "en": "Can I get a receipt, please?",
+          "zh": "能给我一张收据吗？",
+          "tip": "Ask before you walk away. Receipt is the paper or the phone record."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second payment chat three times. Keep How much is this as a real question, with a small rise at the end.",
+        "resourceHint": "Search: Easy English how much is this, or BBC 6 Minute English shopping"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to check a price, choose a cheaper option, and pay.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to ask the price and pay. Stay polite even if the item is expensive.",
+        "gapChecklist": [
+          "Did you ask How much is this before you agreed?",
+          "Did you stay polite with a little expensive?",
+          "Did you ask for a cheaper option instead of only saying no?",
+          "Did you ask for a receipt?"
+        ],
+        "modelExplain": "Before you pay, check the price. Point and say, How much is this? Let your voice rise a little. If the number is high, you can say, That's a little expensive. A little keeps it polite. You are talking about the price, not attacking the seller. Then ask for a path. Do you have anything cheaper? That means a different item, not a demand. When you are ready, say how you will pay. I'll pay by phone. If the phone fails, say you will use a card. Before you leave, ask, Can I get a receipt, please? Do this before you walk away. Price, reaction, other choice, pay, receipt. You can do that whole talk in under a minute.",
+        "rebuildPrompt": "New situation: a snack at a station shop costs more than you want. Teach the same price talk again and leave with a cheaper choice."
+      },
+      "speakTask": "Record 60 to 90 seconds at a counter. Ask the price, say it is a little expensive, ask for something cheaper, pay by phone, and ask for a receipt."
+    },
+    {
+      "id": "w02d06",
+      "day": 6,
+      "title": "Recycle food and shopping",
+      "scene": "You tell a friend about your morning, then role-play a drink, a shop, and a bill.",
+      "phrases": [
+        {
+          "en": "I usually wake up at seven.",
+          "zh": "我通常七点起床。",
+          "tip": "From day 1. Keep the real time if seven is wrong for you."
+        },
+        {
+          "en": "I'd like a medium latte, please.",
+          "zh": "请给我一杯中杯拿铁。",
+          "tip": "From day 2. Size, drink, please. Do not drop please."
+        },
+        {
+          "en": "Excuse me, where is the milk?",
+          "zh": "请问，牛奶在哪里？",
+          "tip": "From day 3. Excuse me first, then the item."
+        },
+        {
+          "en": "I'll have the chicken, please.",
+          "zh": "我要鸡肉，谢谢。",
+          "tip": "From day 4. I'll have means you are ordering now."
+        },
+        {
+          "en": "How much is this?",
+          "zh": "这个多少钱？",
+          "tip": "From day 5. Point, then ask. Voice rises a little."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow one best line from each of days 1 to 5. Then say all five as one 40-second chain, with a short pause between scenes.",
+        "resourceHint": "Search: ESL Pod daily life, and replay your day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how the week's lines fit a morning, an order, a shop, and a price check.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a whole food-and-shopping day using only lines you already know. Switch scenes out loud.",
+        "gapChecklist": [
+          "Did you keep the five lines in real scenes, not as a word list?",
+          "Did you use please on the order lines?",
+          "Did you start the shop line with Excuse me?",
+          "Did you avoid adding a new grammar point?"
+        ],
+        "modelExplain": "Let me put this week into one day. In the morning I say, I usually wake up at seven. That is a habit, so I use usually. At the cafe I order. I'd like a medium latte, please. Size, drink, please. In the shop I need help, so I start softly. Excuse me, where is the milk? Excuse me first. At lunch I choose a dish. I'll have the chicken, please. I'll have means the choice is now. At the counter I check the money. How much is this? I point, and my voice rises a little. These five lines cover a real day. Morning, cafe, shop, lunch, price. I do not need new words today.",
+        "rebuildPrompt": "New situation: you have one hour before a meeting. You need breakfast, one grocery item, and the price of a bottle of water. Teach the same lines again in that rush."
+      },
+      "speakTask": "Record 90 seconds that walks through morning, cafe, shop, lunch, and price. Use the five recycled lines. Listen once and note the slowest switch between scenes."
+    },
+    {
+      "id": "w02d07",
+      "day": 7,
+      "title": "Milestone: order and shop",
+      "scene": "You record a role-play: order a drink for here, buy two grocery items, and pay.",
+      "phrases": [
+        {
+          "en": "I'd like a medium latte, for here.",
+          "zh": "我要一杯中杯拿铁，在店里喝。",
+          "tip": "Join the drink and the place in one line. Please can still follow it."
+        },
+        {
+          "en": "I'll take two of these, please.",
+          "zh": "这些我要两份，谢谢。",
+          "tip": "Point on these. Say the number clearly."
+        },
+        {
+          "en": "I'll pay by phone. Can I get a receipt?",
+          "zh": "我用手机付。能给我收据吗？",
+          "tip": "Two beats: how you pay, then the receipt. Do not walk away between them."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model of a cafe order plus a small shop payment. Then close the text and do it from memory.",
+        "resourceHint": "Search: Easy English cafe and supermarket dialogues"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a full order-and-pay conversation from the first please to the receipt.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how you order a drink and buy two things. Speak as the customer the whole time.",
+        "gapChecklist": [
+          "Did you say the drink and for here in one breath?",
+          "Did you say how many items you are taking?",
+          "Did you say how you pay and ask for a receipt?",
+          "Did you stay in the customer role without reading?"
+        ],
+        "modelExplain": "Here is the full shop talk. At the cafe I say, I'd like a medium latte, for here. I put the size first, then the drink, then the place. I add please. At the supermarket I need milk and bread. I say, Excuse me, where is the milk? When I find the bread, I point and say, I'll take two of these, please. These matches my hand. At the counter I ask, How much is this? If it is high, I can ask for something cheaper. When I am ready, I say, I'll pay by phone. Can I get a receipt? I wait for the receipt. Drink, items, price, pay. That is a normal errand in English.",
+        "rebuildPrompt": "New situation: you buy tea to go and one piece of fruit on the way to work. Teach the same order-and-pay talk again with those items."
+      },
+      "speakTask": "Record a two-minute role-play with no notes. Order a drink, buy two items, check a price, pay, and ask for a receipt. Listen once and mark one line to repeat tomorrow."
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "week": 12,
+  "phase": "mastery",
+  "theme": "Free talk and the final mock",
+  "goal": "Keep a real conversation going, tell a short story, and finish with a 10 to 15 minute mock.",
+  "days": [
+    {
+      "id": "w12d01",
+      "day": 1,
+      "title": "Keep it going",
+      "scene": "A chat is about to die after one answer. You keep it alive.",
+      "phrases": [
+        {
+          "en": "Speaking of that, how's your week?",
+          "zh": "说到这个，你这周怎么样？",
+          "tip": "speaking of bridges from their line to a new door."
+        },
+        {
+          "en": "That reminds me of a short trip.",
+          "zh": "这让我想起一次短途旅行。",
+          "tip": "Add a piece of your life, then return."
+        },
+        {
+          "en": "What about you?",
+          "zh": "你呢？",
+          "tip": "The smallest follow-up. Use it often."
+        },
+        {
+          "en": "Go on, I'm listening.",
+          "zh": "你继续说，我在听。",
+          "tip": "Say it when they pause but still have more."
+        },
+        {
+          "en": "Anyway, back to your story.",
+          "zh": "总之，回到你的故事。",
+          "tip": "Use this after you have talked too long."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a conversation where each turn adds a detail or a question. Do not shadow a monologue.",
+        "resourceHint": "Search: Easy English, a street conversation of two to three minutes"
+      },
+      "feynman": {
+        "bound": "Practice the relay: answer, add one detail, ask back.",
+        "teachPrompt": "Teach a 12-year-old how a talk stays alive. Three moves only.",
+        "gapChecklist": [
+          "You did not answer with a dead end",
+          "You added one detail from your life",
+          "You gave the turn back"
+        ],
+        "modelExplain": "They ask about my weekend. If I say fine, the talk dies. I say, it was quiet, and I cooked for friends. Speaking of that, how is your week? They mention a train. That reminds me of a short trip, but I keep it to one line. What about you, do you like the train? When they pause with more to say, I say go on, I am listening. If I wander, I say anyway, back to your story. A live talk is a relay. You receive, you add one small thing, and you hand it back. Holding the stick for three minutes is a speech, not a conversation.",
+        "rebuildPrompt": "New dying chat: someone says the movie was okay. Rescue it with a detail and a question."
+      },
+      "speakTask": "Do a two-minute relay alone or with a partner. Every turn must add a detail or ask something."
+    },
+    {
+      "id": "w12d02",
+      "day": 2,
+      "title": "A story with a point",
+      "scene": "You tell a one-minute story about getting on the wrong train",
+      "phrases": [
+        {
+          "en": "This one time, I got on the wrong train.",
+          "zh": "有一次，我上错了火车。",
+          "tip": "this one time marks a story, not a habit."
+        },
+        {
+          "en": "Long story short, I was an hour late.",
+          "zh": "长话短说，我晚了一小时。",
+          "tip": "Use it to skip the boring middle."
+        },
+        {
+          "en": "The funny part was the driver's face.",
+          "zh": "好笑的是司机的表情。",
+          "tip": "One picture is enough comedy."
+        },
+        {
+          "en": "What I learned was to check the sign.",
+          "zh": "我学到的是要看站牌。",
+          "tip": "A story for talk needs a point."
+        },
+        {
+          "en": "Have you ever done something like that?",
+          "zh": "你有过类似的经历吗？",
+          "tip": "Hand them a story of their own."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to a one-minute personal story. Note the start, the skip, and the last lesson line.",
+        "resourceHint": "Search: The Moth or a short Easy English story. Stop at one minute."
+      },
+      "feynman": {
+        "bound": "Tell one story with a start, a skip, a picture, and a point.",
+        "teachPrompt": "Teach a 12-year-old the wrong-train story in simple English. End with the lesson.",
+        "gapChecklist": [
+          "The story starts with a clear moment",
+          "You skipped the boring middle on purpose",
+          "The last line is a point or a question to them"
+        ],
+        "modelExplain": "This one time, I got on the wrong train after work. I was reading, and I missed the station name. Long story short, I was an hour late to dinner. The funny part was the driver's face when I asked if this train stopped at my home. It did not. What I learned was to check the sign before the doors close. Have you ever done something like that? A story in conversation is not a novel. Start at the moment it went wrong. Skip the commute details. Give one picture. Land on a point. Then ask, so they can tell theirs. If you keep going after the lesson, you are stealing the next turn.",
+        "rebuildPrompt": "New story: you forgot a name, or you took the wrong exit. Same shape, under one minute."
+      },
+      "speakTask": "Tell a one-minute true story with a point. End by asking if they have a similar one."
+    },
+    {
+      "id": "w12d03",
+      "day": 3,
+      "title": "When the word is missing",
+      "scene": "You do not know a word in the middle of a story, and you stay in English",
+      "phrases": [
+        {
+          "en": "I'm blanking on the word.",
+          "zh": "这个词我一时想不起来。",
+          "tip": "Say so. Do not freeze in silence."
+        },
+        {
+          "en": "It's like a delay, but longer.",
+          "zh": "它有点像延误，但更久。",
+          "tip": "Compare to a word you do have."
+        },
+        {
+          "en": "How do you say that in English?",
+          "zh": "这个用英语怎么说？",
+          "tip": "Ask only after you have tried once."
+        },
+        {
+          "en": "Let me put it another way.",
+          "zh": "我换个说法。",
+          "tip": "Restart the sentence more simply."
+        },
+        {
+          "en": "I lost my train of thought.",
+          "zh": "我忘了自己说到哪儿了。",
+          "tip": "Then return to the last clear point."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a speaker who paraphrases. Notice they do not stop the story to open a dictionary.",
+        "resourceHint": "Search: All Ears English, how to keep speaking when you forget a word"
+      },
+      "feynman": {
+        "bound": "Survive one missing word without leaving English.",
+        "teachPrompt": "Teach a 12-year-old three ways to continue when a word disappears.",
+        "gapChecklist": [
+          "You named the gap instead of going silent",
+          "You explained the idea with words you already know",
+          "You returned to the story"
+        ],
+        "modelExplain": "I was telling a story about a flight, and I lost the word for the long wait on the runway. I am blanking on the word. It is like a delay, but longer, and nobody can stand up. How do you say that in English? Before they answer, I keep going. Let me put it another way. The plane sat still, and we waited. If I also lose the thread, I say I lost my train of thought, and I repeat the last clear fact. The rule is simple. Stay in English. A rough explanation beats a perfect word you do not have. Ask for the word only after you have tried. Then finish the story.",
+        "rebuildPrompt": "Tell the wrong-train story again, but ban three words you would normally use. Paraphrase them."
+      },
+      "speakTask": "Speak for one minute on a topic you choose. Each time a word fails, paraphrase out loud and continue."
+    },
+    {
+      "id": "w12d04",
+      "day": 4,
+      "title": "An interview story",
+      "scene": "Someone says: tell me about a hard deadline",
+      "phrases": [
+        {
+          "en": "In my last role, I was on a small team.",
+          "zh": "上一份工作里，我在一个小团队。",
+          "tip": "Set the scene in one line."
+        },
+        {
+          "en": "A hard part was a tight deadline.",
+          "zh": "难的地方是期限很紧。",
+          "tip": "Name one challenge, not five."
+        },
+        {
+          "en": "What I did was split the work.",
+          "zh": "我做的是把工作拆开。",
+          "tip": "Action, after the problem."
+        },
+        {
+          "en": "The result was we shipped on time.",
+          "zh": "结果是我们按时交付了。",
+          "tip": "shipped means you finished and delivered."
+        },
+        {
+          "en": "I ask when I am unsure.",
+          "zh": "我不确定的时候会问。",
+          "tip": "A work habit you can stand behind."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second answer: scene, problem, action, result. No childhood, no every job you have had.",
+        "resourceHint": "Search: BBC Learning English, job interview answers, a short model answer"
+      },
+      "feynman": {
+        "bound": "Answer one interview question with scene, problem, action, result.",
+        "teachPrompt": "Teach a 12-year-old a work story using those four beats.",
+        "gapChecklist": [
+          "The scene is one role, not your biography",
+          "You said what you did, not only what the team felt",
+          "The result is concrete"
+        ],
+        "modelExplain": "Tell me about a hard deadline. In my last role, I was on a small team that wrote internal tools. A hard part was a tight deadline for a login fix. People could not sign in, so waiting was expensive. What I did was split the work. I took the message text, and a teammate took the bug itself. The result was we shipped on time, on Thursday, before the weekend rush. I ask when I am unsure, instead of hiding the question. Scene, problem, action, result. If you start with I am a hard worker, you have not told a story. The story is the proof. Keep it under a minute unless they ask for more.",
+        "rebuildPrompt": "New question: tell me about a time you helped a teammate. Same four beats."
+      },
+      "speakTask": "Answer one interview question in 60 to 90 seconds. Scene, one problem, what you did, and a result."
+    },
+    {
+      "id": "w12d05",
+      "day": 5,
+      "title": "Questions you ask them",
+      "scene": "The interviewer says: do you have any questions?",
+      "phrases": [
+        {
+          "en": "What does a normal week look like?",
+          "zh": "平常的一周是什么样的？",
+          "tip": "Ask for a picture of the work."
+        },
+        {
+          "en": "What would success look like in six months?",
+          "zh": "六个月后怎样算做得好？",
+          "tip": "Success makes the job concrete."
+        },
+        {
+          "en": "How does the team make decisions?",
+          "zh": "团队怎么做决定？",
+          "tip": "This shows you care how work really happens."
+        },
+        {
+          "en": "Is there anything you'd like me to clarify?",
+          "zh": "有什么需要我再说明的吗？",
+          "tip": "Offer a repair before you leave."
+        },
+        {
+          "en": "Thank you for your time today.",
+          "zh": "谢谢你今天的时间。",
+          "tip": "A clean last line. Then stop."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to two candidate questions. Pick the one that asks for real work, not for perks first.",
+        "resourceHint": "Search: a short interview-questions video aimed at learners. Two examples only."
+      },
+      "feynman": {
+        "bound": "Ask two serious questions and close cleanly.",
+        "teachPrompt": "Teach a 12-year-old which questions show interest in the work itself.",
+        "gapChecklist": [
+          "You asked about the work, not only the perks",
+          "One question looks ahead, such as six months",
+          "You thanked them and stopped"
+        ],
+        "modelExplain": "At the end they ask if I have questions. I do. What does a normal week look like for this role? What would success look like in six months? How does the team make decisions when two people disagree? Is there anything you would like me to clarify from my story? Thank you for your time today. Two or three questions are enough. Perks can wait for a later round. A question about success tells them you plan to do the job, not only to receive it. After thanks, do not add a new speech about your childhood. The close is the close.",
+        "rebuildPrompt": "New setting: a project kickoff, not a job interview. Ask two questions about how the work will run, then thank them."
+      },
+      "speakTask": "Ask three questions a candidate could ask, out loud, and finish with thank you. About one minute."
+    },
+    {
+      "id": "w12d06",
+      "day": 6,
+      "title": "Review: the survival set",
+      "scene": "You rehearse the moves that keep a long talk standing",
+      "phrases": [
+        {
+          "en": "What about you?",
+          "zh": "你呢？",
+          "tip": "Give the turn back."
+        },
+        {
+          "en": "Long story short, it worked out.",
+          "zh": "长话短说，最后成了。",
+          "tip": "End a story without the whole middle."
+        },
+        {
+          "en": "Let me put it another way.",
+          "zh": "我换个说法。",
+          "tip": "Your paraphrase move."
+        },
+        {
+          "en": "The result was a clearer plan.",
+          "zh": "结果是计划更清楚了。",
+          "tip": "Land on a result."
+        },
+        {
+          "en": "Thanks for the conversation.",
+          "zh": "谢谢这次聊天。",
+          "tip": "A human close."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to one favorite clip from the whole course, no more than three minutes. Steal one rhythm, not new grammar.",
+        "resourceHint": "Any clip you already used in weeks 7 to 12."
+      },
+      "feynman": {
+        "bound": "Rehearse five survival moves before the mock. No new topic family.",
+        "teachPrompt": "Teach the survival set to a 12-year-old: turn, story, paraphrase, result, thanks.",
+        "gapChecklist": [
+          "You can fire each move without reading",
+          "The story has an ending",
+          "You sound like you are talking to a person"
+        ],
+        "modelExplain": "Here is the set I want in my pocket tomorrow. What about you? That keeps the talk from becoming a speech. Long story short, it worked out. That ends a story when I am running long. Let me put it another way. That saves me when a word disappears. The result was a clearer plan. That gives any story a landing. Thanks for the conversation. That closes like a person, not like a test paper. I do not need a new grammar point tonight. I need these five lines to come out without a search. Say them in a new tiny story so they are yours. Then rest before the mock.",
+        "rebuildPrompt": "Tell a 30-second story that uses at least three of the five lines, on a new topic."
+      },
+      "speakTask": "Rehearse the five survival lines inside one new two-minute story. Record it and listen once."
+    },
+    {
+      "id": "w12d07",
+      "day": 7,
+      "title": "Final mock conversation",
+      "scene": "A 10 to 15 minute talk with a person, a tutor, or a timed solo with pauses",
+      "phrases": [
+        {
+          "en": "I'll start with a short intro.",
+          "zh": "我先用几句介绍一下自己。",
+          "tip": "Open, then leave room."
+        },
+        {
+          "en": "This one time, the plan broke.",
+          "zh": "有一次，计划破了。",
+          "tip": "A story seed."
+        },
+        {
+          "en": "From my point of view, smaller goals work.",
+          "zh": "在我看来，小目标更有效。",
+          "tip": "An opinion you can support."
+        },
+        {
+          "en": "I'm blanking, so I'll rephrase.",
+          "zh": "我一时想不起那个词，所以我换个说法。",
+          "tip": "Say the strategy out loud if you must."
+        },
+        {
+          "en": "What about you, and thanks for today.",
+          "zh": "你呢？另外，谢谢你今天。",
+          "tip": "A question and a close."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen once to your day-6 recording. Do not script the mock. Note two lines you want available.",
+        "resourceHint": "Your day-6 recording only."
+      },
+      "feynman": {
+        "bound": "The final test is a real exchange: intro, story, opinion, a miss or a disagreement, a close.",
+        "teachPrompt": "Before the clock starts, teach the map in one minute. Then put the map away.",
+        "gapChecklist": [
+          "You lasted 10 to 15 minutes and gave the other side turns",
+          "You told a story with a result and gave an opinion with a reason",
+          "You paraphrased or repaired once, then closed with a question and thanks"
+        ],
+        "modelExplain": "I will start with a short intro. I work, I study English at night, and I talk better when the goal is small. This one time, the plan broke. I aimed for an hour a day, failed, and came back to ten minutes. The result was that I still speak. From my point of view, smaller goals work. If you say that is too small, I see your point, and I still disagree. I am blanking, so I will rephrase. The word I want is just a plan you can repeat. What about you? How do you keep a hard habit alive? Thanks for today. That is the shape. In the mock, take turns and stay in English.",
+        "rebuildPrompt": "If the first mock collapses, do a second 10-minute take the same day. Change the topic, not the map."
+      },
+      "speakTask": "Hold a 10 to 15 minute conversation. Open with who you are, tell one story, give one opinion, handle a missing word or a disagreement, and close with a question plus thanks."
+    }
+  ]
+}

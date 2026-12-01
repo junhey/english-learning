@@ -1,0 +1,355 @@
+{
+  "week": 3,
+  "phase": "foundation",
+  "theme": "Getting around",
+  "goal": "Ask the way, take a ride, and talk about the weather on a simple trip.",
+  "days": [
+    {
+      "id": "w03d01",
+      "day": 1,
+      "title": "Asking the way",
+      "scene": "You are a few blocks from the station and you stop one person on the sidewalk.",
+      "phrases": [
+        {
+          "en": "Excuse me, how do I get to the station?",
+          "zh": "请问，去车站怎么走？",
+          "tip": "Excuse me first. Then one place. Swap station for your real destination."
+        },
+        {
+          "en": "Is it far from here?",
+          "zh": "离这儿远吗？",
+          "tip": "Far means a long way. The answer is often a time, not a yes or no."
+        },
+        {
+          "en": "Go straight, then turn left.",
+          "zh": "直走，然后左转。",
+          "tip": "You will hear this. Practice saying it too, in case someone asks you."
+        },
+        {
+          "en": "It's about a ten-minute walk.",
+          "zh": "走路大概十分钟。",
+          "tip": "About keeps the number soft. Stress ten, not about."
+        },
+        {
+          "en": "Thanks, that's helpful.",
+          "zh": "谢谢，这很有用。",
+          "tip": "Say this even if you will check the map again. Then let them go."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second direction chat three times. Keep Excuse me soft, and stress the place name and the number of minutes.",
+        "resourceHint": "Search: Easy English asking for directions, or Rachel's English excuse me"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to ask for one place and understand a short answer.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to ask the way to the station. Also say the answer you might hear: straight, then left.",
+        "gapChecklist": [
+          "Did you start with Excuse me?",
+          "Did you name only one place?",
+          "Did you ask if it is far, or give the minutes?",
+          "Did you thank them and stop?"
+        ],
+        "modelExplain": "Asking the way takes three lines. Start with Excuse me. Then ask one place. Excuse me, how do I get to the station? If you need the distance, ask, Is it far from here? You may hear, Go straight, then turn left. Learn to say that too, because someone may ask you. Add a time if you know it. It's about a ten-minute walk. The number is the useful part. About means it is not exact. Close with, Thanks, that's helpful. One place is enough. Do not ask about five stops in one breath. If you still feel lost, open the map and ask the same question again.",
+        "rebuildPrompt": "New situation: you are outside a mall and you need the nearest subway entrance. Teach the same direction talk again."
+      },
+      "speakTask": "Record 60 to 90 seconds. Ask the way to a real place near you, give a simple answer as if you are the helper, and close with thanks."
+    },
+    {
+      "id": "w03d02",
+      "day": 2,
+      "title": "Bus and subway",
+      "scene": "You are in a subway station, looking at the map before the next train.",
+      "phrases": [
+        {
+          "en": "Which line goes downtown?",
+          "zh": "哪条线去市中心？",
+          "tip": "Which asks for a choice. Point at the map while you say line."
+        },
+        {
+          "en": "Does this train stop at the museum?",
+          "zh": "这趟车在博物馆停吗？",
+          "tip": "Does this train expects yes or no. Name the stop clearly."
+        },
+        {
+          "en": "Where do I change?",
+          "zh": "我在哪里换乘？",
+          "tip": "Change means move to a different line. It does not mean change money."
+        },
+        {
+          "en": "How many stops is it?",
+          "zh": "还有几站？",
+          "tip": "Stops are the stations between you and the exit. A number is enough."
+        },
+        {
+          "en": "This is my stop.",
+          "zh": "我到站了。",
+          "tip": "Say this quietly to yourself, or to a friend, so you do not miss the door."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second subway chat three times. Make the question lines rise. Say This is my stop with a falling voice.",
+        "resourceHint": "Search: Easy English taking the subway, or ESL Pod public transportation"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to choose a line, change trains, and get off.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to ride the subway to the museum. Use line, change, and stop.",
+        "gapChecklist": [
+          "Did you ask which line, not just where is the train?",
+          "Did you use change for switching lines?",
+          "Did you ask how many stops?",
+          "Did you say This is my stop before the doors closed in your story?"
+        ],
+        "modelExplain": "A subway ride is a few clear questions. First, pick the line. Which line goes downtown? Point at the map. Which means you want one choice. Second, check the stop. Does this train stop at the museum? That is a yes or no question. If you must switch lines, ask, Where do I change? Change means you get off and take a different train. It does not mean money. Then ask, How many stops is it? A number helps you relax. When you arrive, say, This is my stop. Your voice can fall. You are not asking. You are moving to the door. Line, stop, change, number, door. That is the whole ride.",
+        "rebuildPrompt": "New situation: you take a bus, not the subway, to a hospital. Teach the same questions again with bus words."
+      },
+      "speakTask": "Record 60 to 90 seconds of a subway ride. Ask the line, check one stop, ask where to change, and announce your stop."
+    },
+    {
+      "id": "w03d03",
+      "day": 3,
+      "title": "A short ride",
+      "scene": "You get into a taxi or a ride-hail car and show the driver your phone.",
+      "phrases": [
+        {
+          "en": "Can you take me to this address?",
+          "zh": "能送我去这个地址吗？",
+          "tip": "Show the phone as you say this. This address is clearer than a long street name."
+        },
+        {
+          "en": "How long will it take?",
+          "zh": "大概要多久？",
+          "tip": "Will it take asks about the future of this ride. You want minutes, not a story."
+        },
+        {
+          "en": "Please drop me off by the gate.",
+          "zh": "请在门口让我下车。",
+          "tip": "Drop me off means stop and let me out. By the gate is the exact spot."
+        },
+        {
+          "en": "This is the place. Thank you.",
+          "zh": "就是这里，谢谢。",
+          "tip": "Say this when you see the building. Thank you before you open the door."
+        },
+        {
+          "en": "How much do I owe you?",
+          "zh": "我该付多少？",
+          "tip": "Owe means the money you still need to pay. Skip it if the app already charged you."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second ride three times. Keep this address and by the gate slow enough to understand. Do not rush the place words.",
+        "resourceHint": "Search: Easy English taking a taxi, or All Ears English ride share English"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to start a ride, choose the stop, and ask the price.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to take a car to an address. Show a pretend phone while you teach.",
+        "gapChecklist": [
+          "Did you say this address instead of a long unclear name?",
+          "Did you ask how long it will take?",
+          "Did you name the drop-off spot, such as the gate?",
+          "Did you ask the price if the app did not already charge you?"
+        ],
+        "modelExplain": "A short ride has a clear start and a clear stop. Show your phone and say, Can you take me to this address? This address saves you from a hard street name. Then ask the time. How long will it take? You want a number of minutes. Near the end, name the exact spot. Please drop me off by the gate. Drop me off means let me get out there. When you see it, say, This is the place. Thank you. Say thank you before you open the door. If you still need to pay, ask, How much do I owe you? Owe means the money left to pay. Address, time, gate, thanks.",
+        "rebuildPrompt": "New situation: you ride to a friend's building at night. Teach the same ride talk again, and ask to stop at the lobby door."
+      },
+      "speakTask": "Record 60 to 90 seconds in a car role-play. Give the address, ask the time, name the gate, and ask what you owe."
+    },
+    {
+      "id": "w03d04",
+      "day": 4,
+      "title": "Weather and the plan",
+      "scene": "You and a friend are deciding whether to walk to dinner.",
+      "phrases": [
+        {
+          "en": "It's really hot today.",
+          "zh": "今天真热。",
+          "tip": "Really makes hot stronger. Swap hot for cold, windy, or humid if that is true."
+        },
+        {
+          "en": "It looks like rain.",
+          "zh": "看起来要下雨。",
+          "tip": "Looks like means you are guessing from the sky. You are not sure yet."
+        },
+        {
+          "en": "I should bring an umbrella.",
+          "zh": "我该带把伞。",
+          "tip": "Should means it is a good idea. Bring means take it with you."
+        },
+        {
+          "en": "The weather's been up and down.",
+          "zh": "最近天气忽冷忽热。",
+          "tip": "Up and down means it keeps changing. Say weather's as one beat."
+        },
+        {
+          "en": "What's the weather like tomorrow?",
+          "zh": "明天天气怎么样？",
+          "tip": "Like asks for a description, not only a number. Your voice rises."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second weather chat three times. Link weather's into one beat. Make tomorrow's question rise.",
+        "resourceHint": "Search: BBC 6 Minute English weather, or Easy English talking about the weather"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain today's weather and how it changes a simple plan.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old whether you should walk or ride, based on the weather. Use looks like and should.",
+        "gapChecklist": [
+          "Did you describe today in one line?",
+          "Did you use looks like for a guess, not a sure fact?",
+          "Did you change the plan with should, such as an umbrella or a ride?",
+          "Did you ask about tomorrow?"
+        ],
+        "modelExplain": "Weather talk is useful when it changes a plan. Start with today. It's really hot today. Really makes the word stronger. If the sky is dark, do not say it is already raining. Say, It looks like rain. Looks like means you are guessing. Then change the plan. I should bring an umbrella. Should means it is a smart idea. If the week has been strange, say, The weather's been up and down. That means it keeps changing. Say weather's as one beat. Before you choose tomorrow's clothes, ask, What's the weather like tomorrow? Like asks for a picture, not only a number. Today, a guess, a small plan, then tomorrow. That is enough for a walk-or-ride decision.",
+        "rebuildPrompt": "New situation: it is cold and windy, and you might bike to work. Teach the same weather decision again."
+      },
+      "speakTask": "Record 60 to 90 seconds about today's real weather. Say what you should bring or change, and ask about tomorrow."
+    },
+    {
+      "id": "w03d05",
+      "day": 5,
+      "title": "Hotel check-in",
+      "scene": "You arrive at a hotel front desk after a train ride.",
+      "phrases": [
+        {
+          "en": "I have a booking under Alex.",
+          "zh": "我有预订，名字是 Alex。",
+          "tip": "Under means the name on the booking. Say the real name slowly."
+        },
+        {
+          "en": "I booked two nights.",
+          "zh": "我订了两晚。",
+          "tip": "Booked is past. You already did it. Change two if needed."
+        },
+        {
+          "en": "What time is checkout?",
+          "zh": "几点退房？",
+          "tip": "Checkout is the time you must leave the room. Ask it at the desk, not the next day."
+        },
+        {
+          "en": "Is breakfast included?",
+          "zh": "含早餐吗？",
+          "tip": "Included means it is already in the price. A yes or no is the answer."
+        },
+        {
+          "en": "Could I get a later checkout?",
+          "zh": "能晚一点退房吗？",
+          "tip": "Later means after the normal time. Could I is a soft ask. They may say no."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute hotel check-in three times. Say the booking name slowly. Keep booked in the past.",
+        "resourceHint": "Search: ESL Pod hotel check-in, or Easy English at a hotel"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain check-in: your name, the nights, checkout, and one extra question.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to check into a hotel. Use the name on the booking and ask two questions.",
+        "gapChecklist": [
+          "Did you give the name on the booking, slowly?",
+          "Did you use booked for something you already did?",
+          "Did you ask what time checkout is?",
+          "Did you ask one extra, breakfast or a later checkout, not five extras?"
+        ],
+        "modelExplain": "Check-in is a short desk talk. Start with the name. I have a booking under Alex. Under means the name they typed. Say that name slowly. Then say how long. I booked two nights. Booked is past, because you already did it online or by phone. Ask the leaving time next. What time is checkout? You want a clock time. Then ask one extra, not five. Is breakfast included? Included means you already paid for it. Or ask, Could I get a later checkout? Later means after the usual time. Could I is soft, because they may say no. Name, nights, checkout time, one extra. Then take the key and stop talking.",
+        "rebuildPrompt": "New situation: you check into a small guesthouse for one night, and you want to know about breakfast. Teach the same desk talk again."
+      },
+      "speakTask": "Record a 90 second check-in. Give the booking name, the number of nights, ask checkout time, and ask one extra question."
+    },
+    {
+      "id": "w03d06",
+      "day": 6,
+      "title": "Recycle the trip",
+      "scene": "You explain a simple city trip: find the station, change trains, take a car, watch the sky, and check in.",
+      "phrases": [
+        {
+          "en": "Excuse me, how do I get to the station?",
+          "zh": "请问，去车站怎么走？",
+          "tip": "From day 1. One place only. Excuse me first."
+        },
+        {
+          "en": "Where do I change?",
+          "zh": "我在哪里换乘？",
+          "tip": "From day 2. Change means a different train or bus."
+        },
+        {
+          "en": "Can you take me to this address?",
+          "zh": "能送我去这个地址吗？",
+          "tip": "From day 3. Point at the phone on this."
+        },
+        {
+          "en": "It looks like rain.",
+          "zh": "看起来要下雨。",
+          "tip": "From day 4. This is a guess. Then say what you should bring."
+        },
+        {
+          "en": "I have a booking under Alex.",
+          "zh": "我有预订，名字是 Alex。",
+          "tip": "From day 5. Slow name. Use the real booking name."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow one best line from each of days 1 to 5. Then say the five lines as one 40-second trip, with a pause between scenes.",
+        "resourceHint": "Search: Easy English travel English, and replay your day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one short trip using this week's lines. No new phrases.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a trip from the street to the hotel. Use only lines you already know, in scene order.",
+        "gapChecklist": [
+          "Did you move through street, train, car, weather, and hotel?",
+          "Did you use change for the train, not for money?",
+          "Did you say looks like for the weather guess?",
+          "Did you avoid new grammar and new phrases?"
+        ],
+        "modelExplain": "Here is one short trip with old lines only. On the street I ask, Excuse me, how do I get to the station? One place, then I listen. In the station I ask, Where do I change? Change means a new train. After the train, I take a car. I show the phone and say, Can you take me to this address? Before I leave the building, I look up. It looks like rain. That is a guess, so I bring an umbrella. At the hotel I say, I have a booking under Alex. I say the name slowly. Street, train, car, sky, desk. I do not need new words today.",
+        "rebuildPrompt": "New situation: you go from your home to a friend's hotel in the rain. Teach the same five lines again in that order."
+      },
+      "speakTask": "Record 90 seconds of one trip using all five recycled lines. Listen once and mark the scene where you paused the longest."
+    },
+    {
+      "id": "w03d07",
+      "day": 7,
+      "title": "Milestone: get there",
+      "scene": "You record how you get from the station to a hotel when rain is possible.",
+      "phrases": [
+        {
+          "en": "How do I get there from here?",
+          "zh": "从这里去那里怎么走？",
+          "tip": "There is a place you both can see on a map. Point when you say it."
+        },
+        {
+          "en": "Please drop me off by the gate.",
+          "zh": "请在门口让我下车。",
+          "tip": "From day 3. Use it as the last instruction before the car stops."
+        },
+        {
+          "en": "What's the weather like tomorrow?",
+          "zh": "明天天气怎么样？",
+          "tip": "From day 4. Ask this after you state today's plan, so the trip has a next step."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model of station, ride, and weather once. Then close the text and tell the trip from memory.",
+        "resourceHint": "Search: Easy English directions and taxi, or ESL Pod traveling"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a full getting-there talk: direction, ride, and weather.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how you get from the station to the hotel, and what you do if it rains. No notes.",
+        "gapChecklist": [
+          "Did you ask how to get there from here?",
+          "Did you include a ride with a clear drop-off spot?",
+          "Did you mention rain or tomorrow's weather?",
+          "Did you tell it as one trip, not three separate word lists?"
+        ],
+        "modelExplain": "Let me get from the station to the hotel. First I ask, How do I get there from here? I point at there on the map. If it is far, or if it looks like rain, I do not walk. I take a car. I say, Can you take me to this address? Then I add, Please drop me off by the gate. I ask how long it will take. At the desk I say I have a booking, and I ask what time checkout is. Before I sleep, I ask, What's the weather like tomorrow? If tomorrow is wet, I will change the morning plan. Direction, ride, desk, weather. That is a real arrival.",
+        "rebuildPrompt": "New situation: you arrive by bus, the sky is clear, and the hotel is a ten-minute walk. Teach the arrival again, and choose to walk."
+      },
+      "speakTask": "Record two minutes with no notes. Get from a station to a hotel, include a ride or a walk, and ask about tomorrow's weather. Listen once and note one line to redo."
+    }
+  ]
+}

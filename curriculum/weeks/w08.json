@@ -1,0 +1,358 @@
+{
+  "week": 8,
+  "phase": "expansion",
+  "theme": "Hypotheticals and future plans",
+  "goal": "Talk about a real plan, a backup if it changes, and one imaginary what-if.",
+  "days": [
+    {
+      "id": "w08d01",
+      "day": 1,
+      "title": "A real if",
+      "scene": "You and a friend plan Saturday, and the weather may change",
+      "phrases": [
+        {
+          "en": "If it's sunny, we'll have a picnic.",
+          "zh": "如果天晴，我们就去野餐。",
+          "tip": "Real future: if plus present, then will."
+        },
+        {
+          "en": "I'll call you if I'm running late.",
+          "zh": "如果我要迟到，我会给你打电话。",
+          "tip": "The if-clause can come second."
+        },
+        {
+          "en": "What will you do if the shop is closed?",
+          "zh": "如果店关了，你怎么办？",
+          "tip": "will sits in the result, not after if."
+        },
+        {
+          "en": "As long as we leave by six, we're fine.",
+          "zh": "只要我们六点前走，就没问题。",
+          "tip": "as long as means the plan needs this one condition."
+        },
+        {
+          "en": "Let's see how it goes.",
+          "zh": "看情况吧。",
+          "tip": "Use this when you will not lock the plan yet."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow four if-sentences about tomorrow. Keep if it's sunny as one smooth piece, not three chopped words.",
+        "resourceHint": "Search: BBC Learning English, the first conditional in conversation"
+      },
+      "feynman": {
+        "bound": "Only real future ifs. Today is about a plan that might actually happen.",
+        "teachPrompt": "Teach a 12-year-old your Saturday plan with two real ifs. No dream life, no regrets.",
+        "gapChecklist": [
+          "Both clauses are about a real possible future",
+          "You did not put will right after if",
+          "The listener knows the plan and the backup"
+        ],
+        "modelExplain": "Here is a real plan, not a dream. If it is sunny, we will have a picnic. If it rains, we will cook at my place. I will call you if I am running late. What will you do if the shop is closed? We can buy bread on the way. As long as we leave by six, we are fine. If the time slips, let's see how it goes and pick a closer park. Use if plus a present verb for the condition. Use will for the result. Do not say if it will rain, we will. Say the sunny plan and the rain plan. Two branches are enough for one talk.",
+        "rebuildPrompt": "New real plan: your commute tomorrow. Say what you will do if the train is late."
+      },
+      "speakTask": "Say your real Saturday in 60 seconds with two if-sentences: the main plan and one backup."
+    },
+    {
+      "id": "w08d02",
+      "day": 2,
+      "title": "An imaginary if",
+      "scene": "Late-night talk about a life you do not have yet",
+      "phrases": [
+        {
+          "en": "If I had more time, I'd learn guitar.",
+          "zh": "如果我有更多时间，我会学吉他。",
+          "tip": "Imaginary now: if plus past, then would."
+        },
+        {
+          "en": "I'd travel more if I could work remotely.",
+          "zh": "如果能远程工作，我会多出去走走。",
+          "tip": "would marks the imagined result."
+        },
+        {
+          "en": "What would you do with a free year?",
+          "zh": "如果有一整年空闲，你会做什么？",
+          "tip": "would, not will. The year is imaginary."
+        },
+        {
+          "en": "I wish I had started sooner.",
+          "zh": "我希望我早点开始。",
+          "tip": "wish plus past talks about a regret now."
+        },
+        {
+          "en": "In that case, I'd say yes.",
+          "zh": "那样的话，我会答应。",
+          "tip": "in that case grabs their imagined situation."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen for would and wish. Decide which sentences are real plans and which are imaginary.",
+        "resourceHint": "Search: BBC Learning English, second conditional, or All Ears English, what would you do"
+      },
+      "feynman": {
+        "bound": "One imaginary situation. Do not mix in a calendar plan from day 1.",
+        "teachPrompt": "Tell a 12-year-old one thing you would do if you had more time. Use would twice.",
+        "gapChecklist": [
+          "The situation is not a real plan for this week",
+          "You used would or wish for the imagined part",
+          "You can say the difference between this and a real if"
+        ],
+        "modelExplain": "This one is imaginary, so I do not put it on a calendar. If I had more time, I would learn guitar. I would travel more if I could work from any city. What would you do with a free year? I wish I had started sooner, but I did not. In that case, if someone offered me a year off, I would say yes. Real future uses if it rains, I will stay in. Imaginary uses if I had, I would. Do not correct yourself into a grammar lesson while you speak. Pick one dream, give it two woulds, and ask them the same question. A dream with a detail sounds like English.",
+        "rebuildPrompt": "New dream, still unreal: if your home were a ten-minute walk from work. What would change on a weekday?"
+      },
+      "speakTask": "Speak for one minute on one unreal what-if. Use would twice and ask them one would question."
+    },
+    {
+      "id": "w08d03",
+      "day": 3,
+      "title": "Lock a plan",
+      "scene": "You set a time to have dinner with a friend",
+      "phrases": [
+        {
+          "en": "I'm planning to see my parents next month.",
+          "zh": "我打算下个月去看我父母。",
+          "tip": "planning to is a current intention."
+        },
+        {
+          "en": "I'm going to start a morning walk.",
+          "zh": "我准备开始晨走。",
+          "tip": "going to is a decision you already made."
+        },
+        {
+          "en": "Let's aim for Saturday at seven.",
+          "zh": "我们定在周六七点吧。",
+          "tip": "aim for offers a time without sounding like an order."
+        },
+        {
+          "en": "Does that time work for you?",
+          "zh": "这个时间你方便吗？",
+          "tip": "Always hand the time back to them."
+        },
+        {
+          "en": "I'll put it on my calendar.",
+          "zh": "我会写到日程里。",
+          "tip": "Say this when the plan is actually locked."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a short planning chat. Sound decisive on going to, and friendly on does that work.",
+        "resourceHint": "Search: All Ears English, making plans, or Easy English, scheduling with a friend"
+      },
+      "feynman": {
+        "bound": "Lock one real plan: what, when, and a check that the other person agrees.",
+        "teachPrompt": "Teach a 12-year-old how to set a dinner time. End by checking their calendar.",
+        "gapChecklist": [
+          "You named the activity and a time",
+          "You asked if the time works",
+          "You did not stack three different plans"
+        ],
+        "modelExplain": "Let me lock one plan. I am planning to see my parents next month, so this dinner needs a date before I go. I am going to keep Saturday free. Let's aim for Saturday at seven, at the noodle place near your office. Does that time work for you? If yes, I will put it on my calendar and send you the address. A plan needs a thing and a time. A wish is not a plan. Going to tells them you decided. The question does that work gives them a way to say no. If you skip the question, you only announced a hope. One plan. Then stop and listen.",
+        "rebuildPrompt": "New plan: a study session, not dinner. Offer one time and ask if it works."
+      },
+      "speakTask": "Invite someone to a real activity. Say what, when, and ask if that time works. 45 to 60 seconds."
+    },
+    {
+      "id": "w08d04",
+      "day": 4,
+      "title": "Change the plan",
+      "scene": "Work runs late and you need to move dinner",
+      "phrases": [
+        {
+          "en": "Something came up, so I need to move it.",
+          "zh": "突然有点事，我得改时间。",
+          "tip": "Say the change before the long excuse."
+        },
+        {
+          "en": "Can we push it to next week?",
+          "zh": "能推到下周吗？",
+          "tip": "push it means move the time later."
+        },
+        {
+          "en": "How about Thursday instead?",
+          "zh": "改成周四怎么样？",
+          "tip": "instead marks the replacement."
+        },
+        {
+          "en": "If that doesn't work, we can do a call.",
+          "zh": "如果不行，我们可以改成打电话。",
+          "tip": "Always offer a backup branch."
+        },
+        {
+          "en": "Thanks for being flexible.",
+          "zh": "谢谢你这么好商量。",
+          "tip": "Say thanks when they accept the change."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the change in this order: what changed, the new time, the backup, thanks.",
+        "resourceHint": "Search: The English We Speak, rain check, or All Ears English, rescheduling"
+      },
+      "feynman": {
+        "bound": "Move one plan without a long apology. Offer a replacement.",
+        "teachPrompt": "Teach a 12-year-old how to move a meeting kindly. Four short lines.",
+        "gapChecklist": [
+          "You said what changed before the excuse",
+          "You offered a new time and a backup",
+          "You thanked them or left room for a no"
+        ],
+        "modelExplain": "Something came up at work, so I need to move dinner. I am sorry for the late change. Can we push it to next week? How about Thursday instead, same time, same place? If that does not work, we can do a short call on Friday. Thanks for being flexible. Say the change in the first sentence. People relax when they hear the new option quickly. Do not tell the whole office story. One reason is plenty. A backup keeps the friendship easy if Thursday fails. Then wait. Do not fill the silence with three more times.",
+        "rebuildPrompt": "New change: a class moves, and you tell a classmate. New time plus one backup."
+      },
+      "speakTask": "Record a voice note moving a real or practice plan. Under 45 seconds. Include a backup."
+    },
+    {
+      "id": "w08d05",
+      "day": 5,
+      "title": "One year out",
+      "scene": "A friend asks where you hope to be next year",
+      "phrases": [
+        {
+          "en": "In the long run, I want work I enjoy.",
+          "zh": "长远来看，我想做自己喜欢的工作。",
+          "tip": "in the long run is bigger than next week."
+        },
+        {
+          "en": "By this time next year, I hope to travel.",
+          "zh": "到明年这个时候，我希望能去旅行一次。",
+          "tip": "by this time next year gives a clear horizon."
+        },
+        {
+          "en": "My next step is to speak every day.",
+          "zh": "我的下一步是每天开口说。",
+          "tip": "A next step is small enough to start."
+        },
+        {
+          "en": "I'm not sure yet, but I'm open.",
+          "zh": "我还不确定，但我持开放态度。",
+          "tip": "Honest uncertainty is better than a fake plan."
+        },
+        {
+          "en": "Where do you see yourself in a year?",
+          "zh": "你觉得一年后自己会是什么样？",
+          "tip": "Hand the same question back."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to someone talking about next year. Separate the big hope from the next small step.",
+        "resourceHint": "Search: BBC 6 Minute English, future plans, or a short TED clip on goals under three minutes"
+      },
+      "feynman": {
+        "bound": "One long-run hope plus one next step you can do this week.",
+        "teachPrompt": "Explain to a 12-year-old your next year. Keep the hope big and the step small.",
+        "gapChecklist": [
+          "You separated a hope from a next step",
+          "The next step can happen this week",
+          "You asked them about their year, or left a clear pause"
+        ],
+        "modelExplain": "In the long run, I want work I enjoy, not just work I can survive. By this time next year, I hope to take one real trip and to speak English without freezing. I am not sure yet which city that trip is in, but I am open. My next step is smaller. I will speak every day this week, out loud, for ten minutes. Where do you see yourself in a year? A hope with no step is a poster. A step with no hope feels like homework. Give people both. Then ask, because a year-talk dies if only one person has a future.",
+        "rebuildPrompt": "New horizon: your health, not work. One hope for next year and one step for this week."
+      },
+      "speakTask": "Talk for 90 seconds about next year. Include in the long run, one hope, and a next step you will actually do."
+    },
+    {
+      "id": "w08d06",
+      "day": 6,
+      "title": "Review: if and a plan",
+      "scene": "You restate a weekend plan with a backup and a wish",
+      "phrases": [
+        {
+          "en": "If it's sunny, we'll be in the park.",
+          "zh": "如果天晴，我们就在公园。",
+          "tip": "Real if, recycled with a new place."
+        },
+        {
+          "en": "If I had the whole day, I'd add a swim.",
+          "zh": "如果我有一整天，我会再游个泳。",
+          "tip": "Imaginary if, clearly not this Saturday's promise."
+        },
+        {
+          "en": "Let's aim for ten in the morning.",
+          "zh": "我们定在上午十点吧。",
+          "tip": "A clock time makes the plan real."
+        },
+        {
+          "en": "If that doesn't work, Sunday is open.",
+          "zh": "如果不行，周日我有空。",
+          "tip": "Backup time, same activity."
+        },
+        {
+          "en": "My next step is to send the pin.",
+          "zh": "我下一步是把定位发过去。",
+          "tip": "A step you can do today."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen back to one real-if clip and one would clip from this week. Say which is which before you speak.",
+        "resourceHint": "Clips you already used this week. Do not add a new series."
+      },
+      "feynman": {
+        "bound": "Show you can keep a real plan and an imaginary if apart.",
+        "teachPrompt": "Teach the difference with one Saturday plan and one dream add-on. Four sentences.",
+        "gapChecklist": [
+          "The real if could happen this weekend",
+          "The would sentence is clearly extra, not a promise",
+          "You named a time and a next step"
+        ],
+        "modelExplain": "Let me sort this week into two boxes. Box one is real. If it is sunny, we will be in the park. Let's aim for ten in the morning. If that does not work, Sunday is open. My next step is to send the pin tonight. Box two is imaginary. If I had the whole day, I would add a swim, but I do not have the whole day, so I will not promise it. Real if uses will. Imaginary if uses would. If you mix them, your friend may wait for a swim you never planned. Say the real plan first. Hang the dream on the side. Then send the practical next step.",
+        "rebuildPrompt": "New weekend: a museum. Real plan, one backup time, one would that you will not promise."
+      },
+      "speakTask": "In 90 seconds, give a real plan with an if, then one imaginary extra you clearly mark as a wish."
+    },
+    {
+      "id": "w08d07",
+      "day": 7,
+      "title": "Month-two talk: a plan with a reason",
+      "scene": "Five-minute recording that closes the expansion phase",
+      "phrases": [
+        {
+          "en": "My point is that I need a smaller goal.",
+          "zh": "我的观点是，我需要一个更小的目标。",
+          "tip": "State the point before the story."
+        },
+        {
+          "en": "The reason is that big plans stall me.",
+          "zh": "原因是大计划会让我停住。",
+          "tip": "One cause for the point."
+        },
+        {
+          "en": "For example, I skipped a whole month last spring.",
+          "zh": "比如，去年春天我整月都没练。",
+          "tip": "A real example, short."
+        },
+        {
+          "en": "If I keep it daily, I'll still be speaking next year.",
+          "zh": "如果我坚持每天说，明年我还在说。",
+          "tip": "A real if about the future."
+        },
+        {
+          "en": "Compared with last year, this plan is lighter.",
+          "zh": "跟去年比，这个计划更轻。",
+          "tip": "One comparison so the change is visible."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second skeleton: point, reason, example, if, comparison. Then expand it without notes.",
+        "resourceHint": "Your best clip from week 7 or 8. Shadow the shape, not someone else's life story."
+      },
+      "feynman": {
+        "bound": "This is the month-two test shape: one topic, five minutes, no script.",
+        "teachPrompt": "Teach the five-minute shape in miniature before you record the full talk.",
+        "gapChecklist": [
+          "You stayed on one topic",
+          "You used a reason, an example, an if, and a comparison",
+          "After a stall you rephrased once and continued"
+        ],
+        "modelExplain": "My point is that I need a smaller goal. The reason is that big plans stall me. For example, last spring I said I would study for an hour a night, and I skipped a whole month. Compared with last year, this plan is lighter. I will speak for ten minutes a day. If I keep it daily, I will still be speaking next year. If I miss a day, I will restart the next morning, not next month. That is the talk. Point, reason, example, comparison, and a real if. When you freeze, repeat the point in new words and take the next step. A plain word is enough.",
+        "rebuildPrompt": "Second take, new topic: a health habit or a money habit. Same five moves."
+      },
+      "speakTask": "Record a 5-minute topic talk. One point, one reason, one example, one comparison, and one real if. If you stall, rephrase and continue in English."
+    }
+  ]
+}

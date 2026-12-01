@@ -1,0 +1,52 @@
+{
+  "months": [
+    {
+      "id": "m1",
+      "month": 1,
+      "title": "自我介绍可控",
+      "criteria": "约 3 分钟自我介绍：覆盖来自哪里、工作/学习、一个日常习惯；停顿可控并用英语重启；听者能用两句复述。",
+      "weeks": [1, 2, 3, 4],
+      "test": "3-min self intro",
+      "passCriteria": [
+        "Speak for about 3 minutes on who you are",
+        "Cover where you are from, work or study, and one daily habit",
+        "Use at least eight spoken chunks without reading",
+        "Keep pauses short and restart in English when you stall",
+        "A listener can retell your intro in two sentences"
+      ]
+    },
+    {
+      "id": "m2",
+      "month": 2,
+      "title": "话题演讲",
+      "criteria": "约 5 分钟单话题：观点 + 理由 + 例子；至少两次比较/因果；含真实计划与一句 if；卡壳能改述继续。",
+      "weeks": [5, 6, 7, 8],
+      "test": "5-min topic talk",
+      "passCriteria": [
+        "Stay on one topic for about 5 minutes",
+        "Give a point, a reason, and one concrete example",
+        "Use compare or cause language at least twice",
+        "Include one real plan and one if-sentence",
+        "If you stall, rephrase once and continue in English"
+      ]
+    },
+    {
+      "id": "m3",
+      "month": 3,
+      "title": "自由对话",
+      "criteria": "10–15 分钟双向对话：跟进提问、温和异议/修复、短故事收束、缺词能改述、清楚收尾。",
+      "weeks": [9, 10, 11, 12],
+      "test": "10-15 min free conversation",
+      "passCriteria": [
+        "Hold a two-way conversation for 10 to 15 minutes",
+        "After an answer, add a detail and ask a follow-up",
+        "Disagree or repair a small problem without freezing",
+        "Tell one short story that ends with a result",
+        "When a word is missing, paraphrase and keep going",
+        "Close clearly and ask one question back"
+      ]
+    }
+  ],
+  "dailyMinutes": { "min": 50, "max": 70 },
+  "method": ["input", "feynman", "speak", "review"]
+}

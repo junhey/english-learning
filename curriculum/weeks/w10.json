@@ -1,0 +1,358 @@
+{
+  "week": 10,
+  "phase": "mastery",
+  "theme": "Culture and deeper conversation",
+  "goal": "Move past small talk into habits, holidays, and someone's background, carefully.",
+  "days": [
+    {
+      "id": "w10d01",
+      "day": 1,
+      "title": "Past the small talk",
+      "scene": "A party chat turns from the weather into a real question",
+      "phrases": [
+        {
+          "en": "What was that like for you?",
+          "zh": "那对你来说是什么感觉？",
+          "tip": "like for you asks for experience, not a fact sheet."
+        },
+        {
+          "en": "How did you get into that?",
+          "zh": "你是怎么开始做这个的？",
+          "tip": "get into means how it started, not a school lecture."
+        },
+        {
+          "en": "That's interesting. Tell me more.",
+          "zh": "挺有意思，再说说。",
+          "tip": "Then actually stop talking."
+        },
+        {
+          "en": "I've always wondered about that.",
+          "zh": "我一直对这个好奇。",
+          "tip": "A warm reason for your question."
+        },
+        {
+          "en": "Sorry, I didn't catch that.",
+          "zh": "抱歉，我没听清。",
+          "tip": "Repair the listen before you fake a reply."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to a two-minute small talk and mark the first question that goes deeper than news or weather.",
+        "resourceHint": "Search: YouTube Easy English street interviews, any two-minute chat"
+      },
+      "feynman": {
+        "bound": "Turn one surface topic into one deeper question. Do not interview them.",
+        "teachPrompt": "Teach a 12-year-old how to ask a second question that is about the person, not the weather.",
+        "gapChecklist": [
+          "Your follow-up asks about their experience",
+          "You left silence for the answer",
+          "If you missed words, you asked for a repeat"
+        ],
+        "modelExplain": "Small talk can stay on the weather, or it can open a door. They say they bake on Sundays. I do not ask for the recipe yet. I ask, what was that like for you when you started? How did you get into that? That is interesting. Tell me more. I have always wondered about people who cook for fun. If I miss a sentence, I say sorry, I did not catch that. One deeper question is enough. Three deep questions in a row feels like an interview. Ask, listen, add a short reaction, then one more question only if they are still talking freely.",
+        "rebuildPrompt": "New surface topic: they mention a sport. Ask one deeper question and then wait."
+      },
+      "speakTask": "Practice a 60-second chat. Start on a light topic, ask one deeper question, and leave room for the answer."
+    },
+    {
+      "id": "w10d02",
+      "day": 2,
+      "title": "Food and house rules",
+      "scene": "You are a guest at someone's home for dinner",
+      "phrases": [
+        {
+          "en": "In my family, we share the dishes.",
+          "zh": "在我家，菜是大家一起吃的。",
+          "tip": "Describe a habit, not a rule for them."
+        },
+        {
+          "en": "Is it okay if I start?",
+          "zh": "我先动筷可以吗？",
+          "tip": "Ask before you guess the custom."
+        },
+        {
+          "en": "We usually take our shoes off.",
+          "zh": "我们通常会脱鞋。",
+          "tip": "usually leaves room for exceptions."
+        },
+        {
+          "en": "This tastes familiar, but lighter.",
+          "zh": "这个味道很熟，但更清淡。",
+          "tip": "Compare kindly. Skip weird or strange."
+        },
+        {
+          "en": "What do people usually do here?",
+          "zh": "在这里大家通常怎么做？",
+          "tip": "A safe way to learn a custom."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the guest lines. Sound curious on the questions and warm on the family habit.",
+        "resourceHint": "Search: All Ears English, dinner etiquette or cultural differences at the table"
+      },
+      "feynman": {
+        "bound": "Explain one home habit and ask one custom. Do not judge their house.",
+        "teachPrompt": "Teach a 12-year-old how to be a guest: one habit from your home, one question about theirs.",
+        "gapChecklist": [
+          "You described your habit as yours, not as correct",
+          "You asked before assuming a rule",
+          "Any food comment could be said to the cook's face"
+        ],
+        "modelExplain": "In my family, we share the dishes, so I grew up reaching for the middle of the table. I know that is not true everywhere. Is it okay if I start, or do we wait? We usually take our shoes off at the door. Should I do that here? This soup tastes familiar, but lighter than the one at home, and I like it. What do people usually do here when they finish? Talk about your own house with in my family or we usually. Ask about theirs with a question. Never say your way is wrong. If the food is new, mention one thing you notice and one thing you enjoy.",
+        "rebuildPrompt": "New house: a friend's place for tea, not dinner. One habit, one question, one kind comment."
+      },
+      "speakTask": "Role-play being a guest for 90 seconds. Share one family habit and ask one custom you do not want to guess."
+    },
+    {
+      "id": "w10d03",
+      "day": 3,
+      "title": "Holidays and what they are for",
+      "scene": "Someone asks how you spend the New Year",
+      "phrases": [
+        {
+          "en": "We get together for the New Year.",
+          "zh": "我们过年会聚在一起。",
+          "tip": "get together is people, not a parade of facts."
+        },
+        {
+          "en": "It's a big deal in my hometown.",
+          "zh": "这在我家乡是件大事。",
+          "tip": "big deal means it matters, not that it is expensive."
+        },
+        {
+          "en": "The point is time with family.",
+          "zh": "重点是和家人在一起的时间。",
+          "tip": "the point is keeps you out of a trivia list."
+        },
+        {
+          "en": "Do you celebrate anything like that?",
+          "zh": "你们有类似的节日吗？",
+          "tip": "like that invites a comparison, not a quiz."
+        },
+        {
+          "en": "I miss it when I'm away.",
+          "zh": "不在家的时候我会想念。",
+          "tip": "A feeling makes the custom human."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a short holiday explanation. Stress the point is, so the meaning lands harder than the food list.",
+        "resourceHint": "Search: BBC 6 Minute English, festivals or New Year. One short episode."
+      },
+      "feynman": {
+        "bound": "Explain one holiday by its point, not by every dish.",
+        "teachPrompt": "Teach a 12-year-old why your New Year matters. One custom, one feeling, one question.",
+        "gapChecklist": [
+          "You said who you spend it with",
+          "You said the point in one line",
+          "You asked about their calendar too"
+        ],
+        "modelExplain": "We get together for the New Year. It is a big deal in my hometown, even for people who live far away. There is a lot of food, but the point is time with family. I miss it when I am away, mostly the noise in the kitchen. Do you celebrate anything like that? If I list twelve dishes, the listener learns a menu and misses the meaning. Say who comes, say why it matters, and add one feeling. Then ask about their year. If their holiday is quiet and yours is loud, do not rank them. Different is enough.",
+        "rebuildPrompt": "New custom: a birthday in your family, or a festival you actually keep. Same three moves."
+      },
+      "speakTask": "Explain one real holiday in 90 seconds. Who, the point, one feeling, and a question back."
+    },
+    {
+      "id": "w10d04",
+      "day": 4,
+      "title": "Jokes and tone",
+      "scene": "A joke does not land, and you repair the moment",
+      "phrases": [
+        {
+          "en": "I'm just kidding.",
+          "zh": "我只是开玩笑。",
+          "tip": "Say it early if their face changes."
+        },
+        {
+          "en": "I didn't mean it that way.",
+          "zh": "我不是那个意思。",
+          "tip": "Own the miss. Do not blame their humor."
+        },
+        {
+          "en": "No offense, but that one missed.",
+          "zh": "没有恶意，不过那个笑话没接住。",
+          "tip": "Use this when you are the listener, kindly."
+        },
+        {
+          "en": "That's hilarious.",
+          "zh": "太好笑了。",
+          "tip": "Only say it if you mean it."
+        },
+        {
+          "en": "Is this serious, or a joke?",
+          "zh": "这是认真的，还是玩笑？",
+          "tip": "Ask when the tone is unclear. It is not rude."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to a short funny exchange and a sincere one. Say which words told you the tone.",
+        "resourceHint": "Search: The English We Speak, just kidding, or a Friends clip with the joke and the repair only"
+      },
+      "feynman": {
+        "bound": "Repair one missed joke. Do not perform a comedy set.",
+        "teachPrompt": "Teach a 12-year-old what to say when a joke fails, in two lines.",
+        "gapChecklist": [
+          "You noticed the tone was wrong",
+          "You repaired it without blaming the other person",
+          "You checked serious versus joke when you were unsure"
+        ],
+        "modelExplain": "I made a joke about being late, and my friend went quiet. I should not add another joke. I say, I am just kidding, and I did not mean it that way. I was nervous, not angry. If their joke hurts, I can say, no offense, but that one missed. If I truly laugh, I say that is hilarious and I stop explaining. When I cannot tell, I ask, is this serious, or a joke? Tone is part of the meaning. A repair is short. Do not give a speech about humor in your country unless they ask. Check their face, fix the line, and return to the real topic.",
+        "rebuildPrompt": "New miss: you joked about someone's cooking and it landed badly. Two repair lines only."
+      },
+      "speakTask": "Act out a failed joke and the repair. Under 45 seconds. No second joke after the repair."
+    },
+    {
+      "id": "w10d05",
+      "day": 5,
+      "title": "Someone's background",
+      "scene": "You ask where a person grew up without assuming the answer",
+      "phrases": [
+        {
+          "en": "Where did you grow up?",
+          "zh": "你在哪里长大的？",
+          "tip": "Grow up is childhood, not where they work now."
+        },
+        {
+          "en": "What was school like there?",
+          "zh": "那里的学校是什么样的？",
+          "tip": "Ask for a picture, not a ranking."
+        },
+        {
+          "en": "How is it different from here?",
+          "zh": "和这里有什么不一样？",
+          "tip": "Let them choose the difference."
+        },
+        {
+          "en": "I don't want to assume.",
+          "zh": "我不想凭空猜。",
+          "tip": "Say this before a sensitive guess."
+        },
+        {
+          "en": "Thanks for explaining that.",
+          "zh": "谢谢你跟我讲这些。",
+          "tip": "Close the topic if they look done."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the questions slowly. Leave a real pause after each one, as if a person is about to answer.",
+        "resourceHint": "Search: Easy English, where are you from interviews. Notice which questions feel kind."
+      },
+      "feynman": {
+        "bound": "Ask about background with room for a short answer or a long one.",
+        "teachPrompt": "Teach a 12-year-old three kind questions and the line I don't want to assume.",
+        "gapChecklist": [
+          "You asked, you did not guess their identity",
+          "One question was about daily life, not labels",
+          "You thanked them or stopped when the topic was enough"
+        ],
+        "modelExplain": "Where did you grow up? I do not want to assume it was the city on your badge. What was school like there? How is it different from here? If they give a short answer, I do not dig for pain or politics. I say thanks for explaining that, and I can share my own place in two lines. Questions about home are a gift, not a right. Assume is the mistake: filling their story before they speak. Ask one clean question, listen, and match their length. If they change the subject, follow them. Curiosity with an exit is respect.",
+        "rebuildPrompt": "New person: a classmate from another region. Three questions, then thanks, no assumptions."
+      },
+      "speakTask": "Ask about someone's background for one minute. Include I don't want to assume, and stop cleanly."
+    },
+    {
+      "id": "w10d06",
+      "day": 6,
+      "title": "Review: a deeper chat",
+      "scene": "You replay a full mini-chat: question, custom, feeling, repair",
+      "phrases": [
+        {
+          "en": "How did you get into cooking?",
+          "zh": "你是怎么开始做饭的？",
+          "tip": "A deeper question from day 1."
+        },
+        {
+          "en": "In my family, meals are shared.",
+          "zh": "在我家，饭是一起吃的。",
+          "tip": "Your custom, not a lecture."
+        },
+        {
+          "en": "The point is being together.",
+          "zh": "重点是人在一起。",
+          "tip": "Meaning over details."
+        },
+        {
+          "en": "I didn't mean it as a complaint.",
+          "zh": "我不是在抱怨。",
+          "tip": "A tone repair."
+        },
+        {
+          "en": "Thanks for telling me that.",
+          "zh": "谢谢你告诉我这些。",
+          "tip": "A warm close."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen again to the street interview from day 1. Count the follow-up questions. Steal one, not all.",
+        "resourceHint": "The same Easy English clip as day 1."
+      },
+      "feynman": {
+        "bound": "Run a deeper chat with four moves only.",
+        "teachPrompt": "Teach the four moves to a 12-year-old before you try them live.",
+        "gapChecklist": [
+          "You asked a personal follow-up",
+          "You shared a custom as yours",
+          "You closed with thanks"
+        ],
+        "modelExplain": "How did you get into cooking? I ask, and I wait. Then I add a piece of my own life, so it is a chat and not a test. In my family, meals are shared. The point is being together, more than the menu. If they think I am judging their kitchen, I repair it fast. I did not mean it as a complaint. I like hearing how other homes work. Thanks for telling me that. Four moves: a real question, a piece of your life, a clean meaning, and a thanks. If you only ask, they feel studied. If you only talk, they feel used as an audience. Trade, then stop.",
+        "rebuildPrompt": "New theme: music in their childhood. Same four moves."
+      },
+      "speakTask": "Have a three-minute practice chat, even alone with two voices. Deeper question, your custom, repair if needed, thanks."
+    },
+    {
+      "id": "w10d07",
+      "day": 7,
+      "title": "Checkpoint: a culture conversation",
+      "scene": "Six-minute talk about home, food, and a holiday",
+      "phrases": [
+        {
+          "en": "What was home like on a normal Friday?",
+          "zh": "平常的周五，家里是什么样的？",
+          "tip": "A specific day beats a huge question."
+        },
+        {
+          "en": "We take our shoes off, usually.",
+          "zh": "我们一般会脱鞋。",
+          "tip": "A small custom is easier to discuss than a nation."
+        },
+        {
+          "en": "The point of our New Year is family.",
+          "zh": "我们过年的重点是家人。",
+          "tip": "One holiday, one point."
+        },
+        {
+          "en": "I don't want to assume your answer.",
+          "zh": "我不想猜你的答案。",
+          "tip": "Say it, then ask."
+        },
+        {
+          "en": "Tell me if I should change the subject.",
+          "zh": "如果该换话题，请告诉我。",
+          "tip": "Give them an exit."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute opening of the six-minute chat. Then continue live, with pauses a real person could fill.",
+        "resourceHint": "Your day-6 practice, plus one Easy English question you liked."
+      },
+      "feynman": {
+        "bound": "Six minutes, two ways if you have a partner. Alone, leave pauses and answer as the guest too.",
+        "teachPrompt": "Teach the checkpoint map: Friday at home, one custom, one holiday, an exit.",
+        "gapChecklist": [
+          "You asked more than you lectured",
+          "You explained one custom and one holiday point",
+          "You offered a way to leave the topic"
+        ],
+        "modelExplain": "Let me show the shape of a longer culture chat. What was home like on a normal Friday? In mine, people came back tired, and we still ate together. We take our shoes off, usually, right at the door. The point of our New Year is family, even if the trip is long. I do not want to assume your Friday looks like mine. What is a normal evening for you? Tell me if I should change the subject. In six minutes you can go deeper, but you still do not need the whole history of a country. One home, one rule, one holiday, and their turn. Match their length.",
+        "rebuildPrompt": "Second round: school mornings instead of Fridays. Same map."
+      },
+      "speakTask": "Hold a 6-minute conversation about home and one holiday. Ask, share, and give the other person a way to change the subject."
+    }
+  ]
+}

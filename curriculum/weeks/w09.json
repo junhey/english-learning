@@ -1,0 +1,358 @@
+{
+  "week": 9,
+  "phase": "mastery",
+  "theme": "Opinions and light debate",
+  "goal": "State a careful opinion, support it, and disagree without ending the talk.",
+  "days": [
+    {
+      "id": "w09d01",
+      "day": 1,
+      "title": "A careful opinion",
+      "scene": "Dinner chat: should phones stay off the table?",
+      "phrases": [
+        {
+          "en": "I see it this way.",
+          "zh": "我是这么看的。",
+          "tip": "A calm opener. No absolute claim yet."
+        },
+        {
+          "en": "From my point of view, it's worth it.",
+          "zh": "在我看来，这是值得的。",
+          "tip": "from my point of view keeps the claim personal."
+        },
+        {
+          "en": "I partly agree.",
+          "zh": "我部分同意。",
+          "tip": "Use this when you will not take the whole idea."
+        },
+        {
+          "en": "It depends on the situation.",
+          "zh": "这要看情况。",
+          "tip": "Name the situation in the next sentence."
+        },
+        {
+          "en": "Let me explain what I mean.",
+          "zh": "我说说我的意思。",
+          "tip": "A bridge into the reason. Then actually explain."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow an opinion that starts soft. Copy the friendly tone on I see it this way, not a debate voice.",
+        "resourceHint": "Search: All Ears English, giving opinions politely"
+      },
+      "feynman": {
+        "bound": "Give one opinion about phones at dinner. No statistics, no speech.",
+        "teachPrompt": "Teach a 12-year-old your view on phones at the table. Use I see it this way and it depends.",
+        "gapChecklist": [
+          "The opinion is personal, not a law",
+          "You signaled that it depends, then said on what",
+          "You invited a reason instead of a verdict"
+        ],
+        "modelExplain": "I see it this way. From my point of view, putting phones away at dinner is worth it when people came to talk. I partly agree with a total ban. It depends on the situation. A parent may need a message from a child. Let me explain what I mean. If everyone is scrolling, the meal is just chewing. If one urgent text arrives, that is different. Start with your view, not with people are wrong. Partly agree keeps the door open. Depends needs a detail, or it sounds empty. One situation for yes and one for no is a full opinion.",
+        "rebuildPrompt": "New topic, same shape: music on the subway. Your view, one depends, one short explanation."
+      },
+      "speakTask": "Give a 60-second opinion on phones at meals. Soft open, one case where you agree, one where you do not."
+    },
+    {
+      "id": "w09d02",
+      "day": 2,
+      "title": "Reason and example",
+      "scene": "You explain why remote work helps you, with one real week",
+      "phrases": [
+        {
+          "en": "The main reason is focus.",
+          "zh": "主要原因是能集中注意力。",
+          "tip": "One main reason. Save the others."
+        },
+        {
+          "en": "For example, my commute used to eat two hours.",
+          "zh": "比如，我以前通勤要花两小时。",
+          "tip": "A number or a picture makes the example real."
+        },
+        {
+          "en": "Take last Tuesday.",
+          "zh": "就说上周二。",
+          "tip": "A named day is stronger than usually."
+        },
+        {
+          "en": "That shows why I feel this way.",
+          "zh": "这就说明了我为什么这么想。",
+          "tip": "Tie the story back to the opinion."
+        },
+        {
+          "en": "Does that make sense so far?",
+          "zh": "到这儿说得通吗？",
+          "tip": "Check they are with you before the next point."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen for the moment a speaker leaves the claim and enters a real example. Note the first words of that turn.",
+        "resourceHint": "Search: BBC 6 Minute English, remote work or commuting. One episode is enough."
+      },
+      "feynman": {
+        "bound": "One opinion, one reason, one concrete example. Then check understanding.",
+        "teachPrompt": "Teach a 12-year-old why focus is your main reason. Use one day from real life.",
+        "gapChecklist": [
+          "You named a single main reason",
+          "The example has a time, a place, or a number",
+          "You tied the example back to the opinion"
+        ],
+        "modelExplain": "I like working from home two days a week. The main reason is focus. For example, my commute used to eat two hours. Take last Tuesday. I finished a hard document before lunch, because nobody stopped by my desk. That shows why I feel this way. Does that make sense so far? An opinion without an example is a slogan. An example without a point is only a diary. Say the reason, tell one small scene, then tie it back in one line. Ask if it makes sense. If they look blank, retell Tuesday in one sentence, not in ten.",
+        "rebuildPrompt": "New opinion: you prefer morning meetings or afternoon meetings. One reason, one specific day."
+      },
+      "speakTask": "In 90 seconds, give an opinion about work or study. Main reason, one real example, then ask if it makes sense."
+    },
+    {
+      "id": "w09d03",
+      "day": 3,
+      "title": "Push back politely",
+      "scene": "A friend wants phones at every meal. You disagree and stay warm.",
+      "phrases": [
+        {
+          "en": "I see your point, but I see it differently.",
+          "zh": "我明白你的意思，但我的看法不同。",
+          "tip": "Their point first, your turn second."
+        },
+        {
+          "en": "I'm not sure I agree.",
+          "zh": "我不太确定自己同意。",
+          "tip": "Softer than you're wrong."
+        },
+        {
+          "en": "That's fair, though I'd add one thing.",
+          "zh": "有道理，不过我想补一点。",
+          "tip": "though adds without deleting their idea."
+        },
+        {
+          "en": "Have you considered the quiet people?",
+          "zh": "你想过话少的人吗？",
+          "tip": "A question can disagree."
+        },
+        {
+          "en": "We can disagree and stay friendly.",
+          "zh": "意见不同，我们还是朋友。",
+          "tip": "Say this if the air gets tight."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the polite no. Keep your voice level on but and though. Do not punch the other person's idea.",
+        "resourceHint": "Search: All Ears English, how to disagree politely"
+      },
+      "feynman": {
+        "bound": "Disagree once, with their point still in the room.",
+        "teachPrompt": "Teach a 12-year-old how to say no to an idea without saying the person is silly.",
+        "gapChecklist": [
+          "You restated their point before your own",
+          "You disagreed with a soft chunk, not an insult",
+          "The talk could continue after your turn"
+        ],
+        "modelExplain": "You said phones keep you relaxed at dinner. I see your point, but I see it differently. I am not sure I agree that every meal needs a screen. That is fair for a long family lunch, though I would add one thing. Short dinners get worse when the phone is out. Have you considered the quiet people who will not compete with a video? We can disagree and stay friendly. Take their words first, even if you only borrow six of them. Then turn. A question is a polite disagreement because they still have a job: they answer. If you only say no, the talk stops. Leave them a door.",
+        "rebuildPrompt": "New disagreement: your friend says everyone should work in an office. Push back once, politely."
+      },
+      "speakTask": "Respond to an opinion you do not share. 60 seconds. Show you heard them, then give your different view."
+    },
+    {
+      "id": "w09d04",
+      "day": 4,
+      "title": "Softening a strong line",
+      "scene": "You talk about social media without sounding absolute",
+      "phrases": [
+        {
+          "en": "I might be wrong, but it drains me.",
+          "zh": "我可能不对，但社交媒体让我很耗神。",
+          "tip": "might be wrong lowers the wall."
+        },
+        {
+          "en": "It seems to me that limits help.",
+          "zh": "在我看来，设个限制是有帮助的。",
+          "tip": "seems to me is an opinion, not a fact."
+        },
+        {
+          "en": "I'm not saying it's always bad.",
+          "zh": "我不是说它总是不好。",
+          "tip": "Not saying protects you from an extreme."
+        },
+        {
+          "en": "A lot of people feel the opposite.",
+          "zh": "很多人的感觉正好相反。",
+          "tip": "Show you know there is another crowd."
+        },
+        {
+          "en": "Correct me if I'm off.",
+          "zh": "如果我说偏了，请纠正我。",
+          "tip": "Hand them the correction."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the hedges: might, seems, not saying. They should sound sincere, not weak or sarcastic.",
+        "resourceHint": "Search: Rachel's English, tone for I might be wrong / polite opinions"
+      },
+      "feynman": {
+        "bound": "Make one strong feeling hearable by limiting it.",
+        "teachPrompt": "Teach a 12-year-old your feeling about social media without saying everyone must agree.",
+        "gapChecklist": [
+          "You marked the claim as yours, not as a fact",
+          "You named a limit: not always",
+          "You left them a way to correct you"
+        ],
+        "modelExplain": "I might be wrong, but social media drains me after twenty minutes. It seems to me that a small limit helps. I am not saying it is always bad. Messages from real friends are useful. A lot of people feel the opposite, and they may be fine. Correct me if I am off. A strong line with no door sounds like a fight. A hedge is not an apology for having a view. You still said it drains you. You only refused to make it a rule for every person. Say your feeling, mark it as yours, and invite a correction. That is adult disagreement.",
+        "rebuildPrompt": "New strong feeling: open offices. Soften it the same way, with a real limit."
+      },
+      "speakTask": "State a strong preference for 45 seconds. Include might be wrong, not always, and an invitation to correct you."
+    },
+    {
+      "id": "w09d05",
+      "day": 5,
+      "title": "Close a light debate",
+      "scene": "You and a friend end the phone argument and leave as friends",
+      "phrases": [
+        {
+          "en": "So we both care about real attention.",
+          "zh": "所以我们都在意真正的陪伴。",
+          "tip": "Name the shared value first."
+        },
+        {
+          "en": "Let's agree to disagree on the rest.",
+          "zh": "剩下的我们就各自保留看法吧。",
+          "tip": "Use this only after the shared point."
+        },
+        {
+          "en": "You changed my mind a little.",
+          "zh": "你让我的想法有了一点变化。",
+          "tip": "a little is honest. Do not fake a full conversion."
+        },
+        {
+          "en": "What's your final take?",
+          "zh": "你最后的看法是什么？",
+          "tip": "Give them the last clear sentence."
+        },
+        {
+          "en": "Thanks for pushing back.",
+          "zh": "谢谢你提出不同意见。",
+          "tip": "Treat disagreement as a gift, then stop."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to the last 30 seconds of a friendly disagreement. Notice how they stop. They do not need a winner.",
+        "resourceHint": "Search: a short Intelligence Squared or debate clip, last minute only. Or All Ears English, ending a discussion."
+      },
+      "feynman": {
+        "bound": "End a disagreement by naming the share, the gap, and a thanks.",
+        "teachPrompt": "Teach a 12-year-old how to end a debate before it turns sour.",
+        "gapChecklist": [
+          "You named something you both care about",
+          "You left at least one point unresolved on purpose",
+          "The last line is thanks or a question, not a new attack"
+        ],
+        "modelExplain": "We have talked enough about phones. So we both care about real attention. You think a phone can sit on the table. I still want it in a bag. Let's agree to disagree on the rest. You changed my mind a little about urgent messages. What is your final take? Thanks for pushing back. A good close does not crown a winner. It shows the shared value, parks the rest, and lets the other person have the last clear line. If you add one more reason after thanks, you reopened the debate. Stop after the thanks.",
+        "rebuildPrompt": "New close: you debated mornings versus nights for hard work. Find one shared value and stop."
+      },
+      "speakTask": "Close a disagreement in 45 seconds. Shared point, one leftover difference, thanks. No new argument after thanks."
+    },
+    {
+      "id": "w09d06",
+      "day": 6,
+      "title": "Review: the opinion shape",
+      "scene": "You rebuild a full mini-opinion from the week's moves",
+      "phrases": [
+        {
+          "en": "From my point of view, dinner is for talk.",
+          "zh": "在我看来，吃饭是为了聊天。",
+          "tip": "Personal claim, review of day 1."
+        },
+        {
+          "en": "The main reason is attention.",
+          "zh": "主要原因是注意力。",
+          "tip": "One reason, review of day 2."
+        },
+        {
+          "en": "I see your point about urgent texts.",
+          "zh": "我理解你说的紧急消息。",
+          "tip": "Show you heard the other side."
+        },
+        {
+          "en": "I'm not saying phones are evil.",
+          "zh": "我不是说手机本身很坏。",
+          "tip": "A limit keeps the claim adult."
+        },
+        {
+          "en": "Thanks for hearing me out.",
+          "zh": "谢谢你听我说完。",
+          "tip": "A close, even in practice."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Replay two clips from this week: one opinion and one polite disagreement. Do not take notes in Chinese.",
+        "resourceHint": "Clips you already used. No new episode."
+      },
+      "feynman": {
+        "bound": "One opinion that contains a reason, a limit, and a thanks.",
+        "teachPrompt": "Teach the shape to a 12-year-old: view, reason, limit, thanks.",
+        "gapChecklist": [
+          "All four moves appear: view, reason, limit, close",
+          "You did not add a second topic",
+          "A listener can repeat your main reason"
+        ],
+        "modelExplain": "From my point of view, dinner is for talk. The main reason is attention. For example, last Friday nobody looked up, and I left early. I see your point about urgent texts. I am not saying phones are evil. I am saying the table is a bad desk. Thanks for hearing me out. This is the week in one pass. View, reason, example, the other side, a limit, and a close. If you drop the other side, it sounds like a poster. If you drop your own view, it sounds like you have no idea. Keep both. Then thank them, because listening was part of the work.",
+        "rebuildPrompt": "Same shape, new topic: studying with music. View, one reason, one limit, thanks."
+      },
+      "speakTask": "Give a 90-second opinion you can repeat without notes. Include the other side once."
+    },
+    {
+      "id": "w09d07",
+      "day": 7,
+      "title": "Checkpoint: opinion plus a pushback",
+      "scene": "Four-minute recording on living alone or with roommates",
+      "phrases": [
+        {
+          "en": "I see it this way: I need a quiet room.",
+          "zh": "我是这么看的：我需要一个安静的房间。",
+          "tip": "Put the claim in the same breath as the opener."
+        },
+        {
+          "en": "The main reason is sleep.",
+          "zh": "主要原因是睡眠。",
+          "tip": "One reason you can support."
+        },
+        {
+          "en": "Take my last apartment.",
+          "zh": "就说我上一套房子。",
+          "tip": "A real place grounds the talk."
+        },
+        {
+          "en": "I see the point about saving money.",
+          "zh": "我省钱这个道理我懂。",
+          "tip": "The other side, in their words."
+        },
+        {
+          "en": "Overall, quiet wins for me.",
+          "zh": "总体来说，对我来说安静更重要。",
+          "tip": "A pick after the debate, not before the evidence."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute skeleton of the checkpoint, then record the full four minutes without reading.",
+        "resourceHint": "Your day-6 recording, slowed down. Shadow the shape."
+      },
+      "feynman": {
+        "bound": "Four minutes: opinion, reason, example, the other side, a final pick.",
+        "teachPrompt": "Teach the checkpoint before you perform it. Name the five beats out loud.",
+        "gapChecklist": [
+          "You held one question for the whole talk",
+          "You gave a reason, an example, and the other side",
+          "The ending is a pick, not a new topic"
+        ],
+        "modelExplain": "I see it this way: I need a quiet room more than a cheap room. The main reason is sleep. Take my last apartment. My roommate cooked at midnight, and I was tired at work for a month. I see the point about saving money. Rent was lower, and that was real. I am not saying roommates are bad people. Overall, quiet wins for me. If money got tight, I would look for a quieter roommate, not for a louder saving. That is a four-minute talk squeezed small. In the real recording, add one more detail and one question. Do not add a second life topic. Sleep and money are enough.",
+        "rebuildPrompt": "Second recording: cook at home or eat out. Same five beats, new facts."
+      },
+      "speakTask": "Record 4 minutes on living alone or with others. Include a reason, a real example, the opposite view, and a final pick."
+    }
+  ]
+}

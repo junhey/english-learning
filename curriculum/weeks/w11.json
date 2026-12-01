@@ -1,0 +1,358 @@
+{
+  "week": 11,
+  "phase": "mastery",
+  "theme": "Soft conflict and light work talk",
+  "goal": "Raise a problem gently, fix a mistake, and agree the next step.",
+  "days": [
+    {
+      "id": "w11d01",
+      "day": 1,
+      "title": "A soft complaint",
+      "scene": "A teammate's update keeps arriving late",
+      "phrases": [
+        {
+          "en": "I wanted to flag something small.",
+          "zh": "我想提一个小问题。",
+          "tip": "flag means raise it early, before you are angry."
+        },
+        {
+          "en": "When the update is late, I can't plan.",
+          "zh": "进展一晚，我就没法安排后面的事。",
+          "tip": "Say the effect on you, not their character."
+        },
+        {
+          "en": "Could we send it a day earlier?",
+          "zh": "我们能不能提前一天发？",
+          "tip": "A request, not a verdict."
+        },
+        {
+          "en": "I know this week has been full.",
+          "zh": "我知道这周已经很满了。",
+          "tip": "Show you see their load."
+        },
+        {
+          "en": "Does that sound fair?",
+          "zh": "这样公平吗？",
+          "tip": "Let them answer before you add rules."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the complaint in order: flag, effect, request, their load, a fairness check.",
+        "resourceHint": "Search: All Ears English, giving feedback at work, or BBC Learning English, soft complaints"
+      },
+      "feynman": {
+        "bound": "Raise one work problem without attacking the person.",
+        "teachPrompt": "Teach a 12-year-old the five-line complaint. No blame words.",
+        "gapChecklist": [
+          "You described the effect, not their personality",
+          "You asked for a specific change",
+          "You checked whether it feels fair"
+        ],
+        "modelExplain": "I wanted to flag something small. When the update is late, I cannot plan the next day. Could we send it a day earlier, even a short note? I know this week has been full, so a longer report is not what I need. Does that sound fair? Start small. Flag keeps the temperature low. The when-sentence shows the effect on the work. The request is one concrete change. The fairness question means you are still on the same team. If you call them careless, you may win the sentence and lose the help.",
+        "rebuildPrompt": "New problem: a friend is often 20 minutes late to lunch. Same five lines, no insults."
+      },
+      "speakTask": "Say a soft complaint in under 45 seconds. Effect, one request, and does that sound fair."
+    },
+    {
+      "id": "w11d02",
+      "day": 2,
+      "title": "Apology and a fix",
+      "scene": "You forgot to send a file",
+      "phrases": [
+        {
+          "en": "I'm sorry I missed that.",
+          "zh": "抱歉，我把这件事漏了。",
+          "tip": "Name the miss. Skip a long confession."
+        },
+        {
+          "en": "That was my mistake.",
+          "zh": "那是我的失误。",
+          "tip": "Own it in four words."
+        },
+        {
+          "en": "I'll fix it by the end of the day.",
+          "zh": "我会在今天下班前补上。",
+          "tip": "A time makes the sorry useful."
+        },
+        {
+          "en": "Thanks for telling me.",
+          "zh": "谢谢你告诉我。",
+          "tip": "Do not punish the messenger."
+        },
+        {
+          "en": "How can I make this right?",
+          "zh": "我怎样补救比较好？",
+          "tip": "Use this when you do not yet know the fix."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a short apology. Sound steady, not dramatic. The fix should be the loudest part.",
+        "resourceHint": "Search: BBC Learning English, apologizing, or All Ears English, how to say sorry at work"
+      },
+      "feynman": {
+        "bound": "Apologize, own it, and put a time on the fix.",
+        "teachPrompt": "Teach a 12-year-old a useful sorry: what you did, when you will fix it.",
+        "gapChecklist": [
+          "You named the mistake plainly",
+          "The fix has a time",
+          "You did not add three excuses"
+        ],
+        "modelExplain": "I am sorry I missed that file. That was my mistake. I will fix it by the end of the day and send the link here. Thanks for telling me before the meeting. If I do not know the right fix, I ask, how can I make this right? A useful sorry is short. The next sentence is the repair, with a clock on it. Do not explain your whole week unless they ask. Excuses after sorry make the sorry smaller. Own it, time it, and thank the person who caught it.",
+        "rebuildPrompt": "New miss: you arrived late to a call. Sorry, one reason at most, and a concrete repair."
+      },
+      "speakTask": "Record a 30-second apology for a real small miss. Include a fix with a time."
+    },
+    {
+      "id": "w11d03",
+      "day": 3,
+      "title": "Say no without burning the bridge",
+      "scene": "Someone asks you to take an extra project this week",
+      "phrases": [
+        {
+          "en": "I can't take that on this week.",
+          "zh": "这周我接不了这件事。",
+          "tip": "The no is in the first sentence."
+        },
+        {
+          "en": "I'm at capacity until Friday.",
+          "zh": "到周五之前我已经满了。",
+          "tip": "capacity means no spare room, not laziness."
+        },
+        {
+          "en": "I can help with the outline, not the whole deck.",
+          "zh": "大纲我可以帮忙，整份演示不行。",
+          "tip": "Offer a slice if you truly can."
+        },
+        {
+          "en": "What if we move it to next Tuesday?",
+          "zh": "挪到下周二怎么样？",
+          "tip": "A later yes is still a clear no for now."
+        },
+        {
+          "en": "I appreciate you asking me.",
+          "zh": "谢谢你来找我。",
+          "tip": "Warm close. The no still stands."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen for the first sentence of a good no. It should contain the no, not a long warm-up.",
+        "resourceHint": "Search: All Ears English, how to say no at work"
+      },
+      "feynman": {
+        "bound": "Refuse one request clearly, with a limit and a warm close.",
+        "teachPrompt": "Teach a 12-year-old how to say no and still sound like a partner.",
+        "gapChecklist": [
+          "The no arrives in the first sentence",
+          "Any offer is smaller than the original ask",
+          "You did not apologize for having a limit"
+        ],
+        "modelExplain": "I cannot take that on this week. I am at capacity until Friday, and the client note is already late. I can help with the outline, not the whole deck. What if we move the deck to next Tuesday, when I can do it properly? I appreciate you asking me. The first sentence is the no. If you bury it, people hear a yes. Offer a slice only when you mean it. A fake slice becomes a second failure. Thanks at the end keeps the relationship. It does not delete the limit.",
+        "rebuildPrompt": "New no: a friend asks for a weeknight favor when you are exhausted. Clear no, one alternative."
+      },
+      "speakTask": "Say no to an extra task in 40 seconds. First sentence is the no. Offer a smaller help or a later time."
+    },
+    {
+      "id": "w11d04",
+      "day": 4,
+      "title": "A short meeting",
+      "scene": "A 10-minute check-in to agree what happens next",
+      "phrases": [
+        {
+          "en": "Let's start with the goal.",
+          "zh": "我们先说目标。",
+          "tip": "Goal before updates."
+        },
+        {
+          "en": "Can I jump in for a second?",
+          "zh": "我能插一句吗？",
+          "tip": "Ask, then actually be brief."
+        },
+        {
+          "en": "So the next step is to email the client.",
+          "zh": "所以下一步是给客户发邮件。",
+          "tip": "so marks the decision."
+        },
+        {
+          "en": "Who's owning that?",
+          "zh": "这件事谁负责？",
+          "tip": "A task with no owner will not happen."
+        },
+        {
+          "en": "Let's park that and come back.",
+          "zh": "这个先放一放，回头再说。",
+          "tip": "park means later, not forgotten forever."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a tiny meeting. Sound crisp on the next step and the owner's name.",
+        "resourceHint": "Search: BBC Learning English, meetings, or a short workplace English dialogue about action points"
+      },
+      "feynman": {
+        "bound": "Run a meeting down to one next step and one owner.",
+        "teachPrompt": "Teach a 12-year-old how a short meeting ends: step, owner, parked item.",
+        "gapChecklist": [
+          "You stated the goal before the story",
+          "One next step has a name on it",
+          "Extra topics were parked, not debated"
+        ],
+        "modelExplain": "Let's start with the goal. We need the client to know the new date today. Can I jump in for a second? The numbers are ready, but the wording is not. So the next step is to email the client by four. Who is owning that? I can own the draft if you own the numbers. The budget question is bigger. Let's park that and come back tomorrow. A meeting is a machine for a next step. If you leave with shared feelings and no owner, you did not meet. You visited. Say the step, say the name, park the rest.",
+        "rebuildPrompt": "New meeting: planning a team lunch. Goal, one next step, one owner, one parked idea."
+      },
+      "speakTask": "Run a two-minute meeting out loud. End with a next step, a person's name, and one topic you park."
+    },
+    {
+      "id": "w11d05",
+      "day": 5,
+      "title": "A standup update",
+      "scene": "You give a one-minute status to your team",
+      "phrases": [
+        {
+          "en": "Yesterday I finished the draft.",
+          "zh": "昨天我写完了草稿。",
+          "tip": "Past, done, specific."
+        },
+        {
+          "en": "Today I'm reviewing the numbers.",
+          "zh": "今天我在核对数字。",
+          "tip": "Today is one task, not your whole job."
+        },
+        {
+          "en": "I'm blocked on the login issue.",
+          "zh": "我卡在登录这个问题上。",
+          "tip": "blocked means you need something you do not have."
+        },
+        {
+          "en": "I need a decision on the date.",
+          "zh": "日期需要有人定一下。",
+          "tip": "Ask for the decision, not for sympathy."
+        },
+        {
+          "en": "I'll send an update this afternoon.",
+          "zh": "我今天下午发一条进展。",
+          "tip": "A promise with a time."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Listen to a standup-style update and split it into yesterday, today, blocker, ask.",
+        "resourceHint": "Search: a short agile standup example in simple English, one or two minutes"
+      },
+      "feynman": {
+        "bound": "Give a status in four beats. No life story.",
+        "teachPrompt": "Teach a 12-year-old the standup shape with your real work or study.",
+        "gapChecklist": [
+          "Yesterday and today are different sentences",
+          "The blocker is specific",
+          "You asked for a decision or named your next update"
+        ],
+        "modelExplain": "Yesterday I finished the draft. Today I am reviewing the numbers and fixing two labels. I am blocked on the login issue, because I cannot test the last page. I need a decision on the date, today if possible. I will send an update this afternoon, even if the decision is still open. A standup is not a diary. Yesterday is what moved. Today is the one thing you are on. The blocker is the stuck point. The ask is the help you need. If you have no blocker, say so in three words and sit down. Do not invent one.",
+        "rebuildPrompt": "New update: a study project or a home project. Same four beats."
+      },
+      "speakTask": "Give a one-minute standup about real work or study. Yesterday, today, blocker or no blocker, and the next update."
+    },
+    {
+      "id": "w11d06",
+      "day": 6,
+      "title": "Review: repair and the next step",
+      "scene": "You replay a problem that ends with an owner and a time",
+      "phrases": [
+        {
+          "en": "When the file is late, the meeting slips.",
+          "zh": "文件一晚，会议就得往后推。",
+          "tip": "Effect, not character."
+        },
+        {
+          "en": "That part was my mistake.",
+          "zh": "那一部分是我的失误。",
+          "tip": "Own your slice."
+        },
+        {
+          "en": "I'll send it by three.",
+          "zh": "我会在三点前发出去。",
+          "tip": "Clock plus action."
+        },
+        {
+          "en": "I can't redo the whole thing today.",
+          "zh": "今天我没法全部重做。",
+          "tip": "A limit is part of a real plan."
+        },
+        {
+          "en": "The next step is a short call.",
+          "zh": "下一步是打一个简短的电话。",
+          "tip": "Name the step."
+        }
+      ],
+      "input": {
+        "type": "listen",
+        "prompt": "Replay the apology clip and the meeting clip. Listen only for the time and the owner.",
+        "resourceHint": "This week's clips. No new show."
+      },
+      "feynman": {
+        "bound": "End a problem with a repair you own and a next step.",
+        "teachPrompt": "Teach the repair shape: effect, your part, time, limit, next step.",
+        "gapChecklist": [
+          "You separated their delay from your mistake",
+          "A clock time is attached to an action",
+          "The last line is a next step"
+        ],
+        "modelExplain": "When the file is late, the meeting slips. That part of the delay was my mistake, because I had the numbers and did not send them. I will send the file by three. I cannot redo the whole deck today. The next step is a short call to agree the date. This is the week in one scene. Say the effect. Own your slice. Put a time on the fix. Name what you will not do. Then say the next step so nobody has to guess. A problem without a next step is just a mood. A next step without an owner is a wish. Add the name if another person is in the room.",
+        "rebuildPrompt": "New scene: a group trip with a missing booking. Same repair shape."
+      },
+      "speakTask": "In 90 seconds, repair a small problem. Include your part, a time, a limit, and the next step."
+    },
+    {
+      "id": "w11d07",
+      "day": 7,
+      "title": "Checkpoint: a missed deadline",
+      "scene": "Five-minute role-play. A teammate missed a handoff. You repair it together.",
+      "phrases": [
+        {
+          "en": "I wanted to talk about the handoff.",
+          "zh": "我想说说这次交接。",
+          "tip": "Name the topic before the feeling."
+        },
+        {
+          "en": "The result was a late client note.",
+          "zh": "结果是给客户的说明晚了。",
+          "tip": "Result, not blame."
+        },
+        {
+          "en": "I'll cover the note today.",
+          "zh": "今天的说明我来补。",
+          "tip": "Your concrete cover."
+        },
+        {
+          "en": "Can you own the numbers tomorrow?",
+          "zh": "明天的数字能由你负责吗？",
+          "tip": "Ask for their piece."
+        },
+        {
+          "en": "Let's check in at four.",
+          "zh": "我们四点对一下。",
+          "tip": "A time to close the loop."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow both roles for one minute each. Then play your role straight through.",
+        "resourceHint": "Your day-6 recording, plus a timer. No new vocabulary video."
+      },
+      "feynman": {
+        "bound": "Five minutes: soft start, result, your fix, their task, a check-in time.",
+        "teachPrompt": "Teach both sides before you record. You need the teammate's lines too if you are alone.",
+        "gapChecklist": [
+          "You stayed respectful for the whole role-play",
+          "Each person left with a task",
+          "You set a time to check in"
+        ],
+        "modelExplain": "I wanted to talk about the handoff. When it arrived late, I could not send the client note. The result was a late note, and that is the problem I want to fix. I know the week was heavy. I will cover the note today. Can you own the numbers tomorrow morning? If that is too tight, tell me now. Let's check in at four so we both know it is done. I am not interested in who is the bad person. I am interested in the next clean handoff. Say the result, offer your cover, ask for theirs, and put a clock on the follow-up. That is a professional repair.",
+        "rebuildPrompt": "Switch roles. You are the person who was late. Apologize, accept a task, and confirm four o'clock."
+      },
+      "speakTask": "Role-play for 5 minutes a missed handoff. Repair it, split the next tasks, and set a check-in. Record both sides if you are alone."
+    }
+  ]
+}

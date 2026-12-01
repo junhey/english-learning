@@ -1,0 +1,355 @@
+{
+  "week": 4,
+  "phase": "foundation",
+  "theme": "Work, study, and health",
+  "goal": "Describe your workday, ask for help, and explain a simple health need.",
+  "days": [
+    {
+      "id": "w04d01",
+      "day": 1,
+      "title": "My workday",
+      "scene": "A friend asks what today looks like at work.",
+      "phrases": [
+        {
+          "en": "I start work at nine.",
+          "zh": "我九点开始上班。",
+          "tip": "Say the clock time clearly. Change nine to your real start."
+        },
+        {
+          "en": "I have two meetings today.",
+          "zh": "我今天有两个会。",
+          "tip": "Have is for a schedule you already know. Stress two."
+        },
+        {
+          "en": "I'm working from home today.",
+          "zh": "我今天在家办公。",
+          "tip": "From home means the place. Today keeps it to this day only."
+        },
+        {
+          "en": "My afternoon is pretty full.",
+          "zh": "我下午排得挺满。",
+          "tip": "Full means little free time. Pretty means quite, not beautiful."
+        },
+        {
+          "en": "I'm done for today.",
+          "zh": "我今天的事做完了。",
+          "tip": "Done for today means you are finished. It is a good closing line."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second workday description three times. Keep the clock time and the number of meetings easy to hear.",
+        "resourceHint": "Search: ESL Pod a day at work, or BBC 6 Minute English working from home"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain today's work schedule from start to done.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old what your workday looks like. Use your real start time and say when you are done.",
+        "gapChecklist": [
+          "Did you say what time you start?",
+          "Did you mention meetings or another fixed block?",
+          "Did you say where you work today, home or office?",
+          "Did you end with a finished line, not a new task?"
+        ],
+        "modelExplain": "A workday is easier if you give the shape, not every task. Start with the clock. I start work at nine. Use your real time. Then give one fixed block. I have two meetings today. Have means they are already on the schedule. Say where you are. I'm working from home today. From home is the place. Today means only this day. If the second half is busy, say, My afternoon is pretty full. Full means little open time. Pretty means quite. When you finish, close the day. I'm done for today. That tells a friend you can talk now. Time, one block, place, how full, done. You do not need to list every email.",
+        "rebuildPrompt": "New situation: tomorrow you are in the office, with one morning meeting and a free afternoon. Teach the workday shape again."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real today or a typical day. Include start time, one meeting or task block, the place, and I'm done for today."
+    },
+    {
+      "id": "w04d02",
+      "day": 2,
+      "title": "Ask for help",
+      "scene": "You are on a short work call and you lost the last point.",
+      "phrases": [
+        {
+          "en": "Could you help me with this?",
+          "zh": "你能帮我看一下这个吗？",
+          "tip": "With this needs a point or a shared screen. Could you is softer than help me now."
+        },
+        {
+          "en": "I'm not sure I follow.",
+          "zh": "我没太听懂。",
+          "tip": "Follow means understand the thread. This is polite. It does not blame them."
+        },
+        {
+          "en": "Could you say that again, slowly?",
+          "zh": "能再说一遍，慢一点吗？",
+          "tip": "Again is the repeat. Slowly is the speed. Ask for both if you need both."
+        },
+        {
+          "en": "Let me check and get back to you.",
+          "zh": "我确认一下再回复你。",
+          "tip": "Use this when you do not know yet. Then actually reply later."
+        },
+        {
+          "en": "Thanks, that helps a lot.",
+          "zh": "谢谢，这很有帮助。",
+          "tip": "Say this when the help worked. A lot means it really mattered."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second help request three times. Keep slowly separate and clear. Do not swallow the ending of follow.",
+        "resourceHint": "Search: Rachel's English could you, or ESL Pod asking for help at work"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to say you are lost and ask for a slower repeat.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old what to say when you do not follow a work call. Ask for help without apologizing five times.",
+        "gapChecklist": [
+          "Did you say you are not sure you follow, instead of going silent?",
+          "Did you ask for again, slowly, or both?",
+          "Did you use get back to you if you needed time?",
+          "Did you thank them when the help worked?"
+        ],
+        "modelExplain": "When you get lost on a call, say so early. Could you help me with this? Point at the screen or the line you mean. If the words moved too fast, say, I'm not sure I follow. Follow means you understand the thread. It is polite. Then ask for a repair. Could you say that again, slowly? Again means repeat. Slowly is the speed. If you cannot answer now, do not invent a fact. Say, Let me check and get back to you. That buys time, but you must reply later. When they help, close with, Thanks, that helps a lot. One honest gap, one clear ask, one thanks. Silence is harder for them than a short question.",
+        "rebuildPrompt": "New situation: a teammate explains a new tool too fast in a chat message. Teach the same help lines again, in writing-out-loud form."
+      },
+      "speakTask": "Record a 60 to 90 second call where you get lost, ask for a slow repeat, buy time once, and thank them."
+    },
+    {
+      "id": "w04d03",
+      "day": 3,
+      "title": "How I study",
+      "scene": "You meet a language partner and explain how you practice speaking.",
+      "phrases": [
+        {
+          "en": "I practice speaking a little every day.",
+          "zh": "我每天都练一点口语。",
+          "tip": "A little every day is easier to keep than a perfect long session."
+        },
+        {
+          "en": "I shadow a short clip each morning.",
+          "zh": "我每天早上跟读一小段。",
+          "tip": "Shadow means you speak with the audio, almost at the same time."
+        },
+        {
+          "en": "I still get stuck on past tense.",
+          "zh": "我还是会卡在过去时。",
+          "tip": "Stuck means you stop. Name your real gap if it is not past tense."
+        },
+        {
+          "en": "Please stop me if I'm unclear.",
+          "zh": "如果我没说清楚，请打断我。",
+          "tip": "This invites help. Unclear means they cannot follow you."
+        },
+        {
+          "en": "I care more about being clear than perfect.",
+          "zh": "我更在意说清楚，而不是完美。",
+          "tip": "Than joins the two choices. Clear is the one you want."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second study chat three times. Stress clear more than perfect. Keep past tense as two hearable words if that is your gap.",
+        "resourceHint": "Search: BBC 6 Minute English learning English, or Rachel's English shadowing"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain your study habit and the one place you still get stuck.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how you practice speaking. Name the daily action and one real gap. Invite them to stop you.",
+        "gapChecklist": [
+          "Did you say what you do every day, not a vague I study English?",
+          "Did you name one stuck point?",
+          "Did you ask them to stop you if you are unclear?",
+          "Did you choose clear over perfect in your own words?"
+        ],
+        "modelExplain": "Tell a partner how you study, in plain lines. I practice speaking a little every day. A little matters, because you can repeat it. Then name the method. I shadow a short clip each morning. Shadow means you speak along with the audio. Be honest about one gap. I still get stuck on past tense. Stuck means you stop. Change past tense if your real gap is different. Then give them a job. Please stop me if I'm unclear. Unclear means they cannot follow. End with the goal. I care more about being clear than perfect. Than shows the choice. Clear wins. Habit, method, one gap, one request. That is a useful partner talk.",
+        "rebuildPrompt": "New situation: you explain your study plan to a coworker who wants to start English. Teach the same habit again, with their schedule in mind."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real speaking practice. Include the daily action, one stuck point, and the line about clear versus perfect."
+    },
+    {
+      "id": "w04d04",
+      "day": 4,
+      "title": "I don't feel well",
+      "scene": "You walk into a pharmacy because your throat hurts.",
+      "phrases": [
+        {
+          "en": "I don't feel well today.",
+          "zh": "我今天不太舒服。",
+          "tip": "Today keeps it current. Don't feel well is the simple opener."
+        },
+        {
+          "en": "I have a sore throat.",
+          "zh": "我嗓子疼。",
+          "tip": "Sore throat is the noun phrase. Have, not am. Swap the symptom if you need to."
+        },
+        {
+          "en": "I think I need to rest.",
+          "zh": "我觉得我需要休息。",
+          "tip": "I think keeps it soft. Rest means stop working, not only sleep."
+        },
+        {
+          "en": "Do you have anything for a cold?",
+          "zh": "有治感冒的药吗？",
+          "tip": "Anything for asks the pharmacist to choose. You do not need the medicine name."
+        },
+        {
+          "en": "I'll see a doctor if it gets worse.",
+          "zh": "如果更严重，我就去看医生。",
+          "tip": "Gets worse means it becomes more serious. This shows you have a next step."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second pharmacy chat three times. Keep sore throat together as one chunk. Stress worse at the end.",
+        "resourceHint": "Search: Easy English at a pharmacy, or ESL Pod feeling sick"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a small illness: how you feel, what hurts, and what you will do.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to talk to a pharmacist about a sore throat. Say the symptom and the next step.",
+        "gapChecklist": [
+          "Did you start with how you feel today?",
+          "Did you name the symptom with have, such as a sore throat?",
+          "Did you ask for something for a cold, or say you need rest?",
+          "Did you say you will see a doctor if it gets worse?"
+        ],
+        "modelExplain": "At a pharmacy, keep the health talk simple. Start with the day. I don't feel well today. Then name the part that hurts. I have a sore throat. Use have, not am, for a sore throat. Say what you need. I think I need to rest. I think is soft, and rest means you will slow down. Then let them help. Do you have anything for a cold? Anything for means they can choose the product. You do not need the long medicine name. Show you have a plan if this is not enough. I'll see a doctor if it gets worse. Gets worse means more pain or a higher fever. Feeling, symptom, rest, a product, a backup plan.",
+        "rebuildPrompt": "New situation: you have a headache, not a sore throat, and you are talking to a coworker. Teach the same health shape again."
+      },
+      "speakTask": "Record 60 to 90 seconds at a pharmacy. Say how you feel, name one symptom, ask for a cold remedy, and state when you would see a doctor."
+    },
+    {
+      "id": "w04d05",
+      "day": 5,
+      "title": "Book a checkup",
+      "scene": "You call a clinic to book a routine checkup.",
+      "phrases": [
+        {
+          "en": "I'd like to make an appointment.",
+          "zh": "我想预约。",
+          "tip": "I'd like is the soft opener. Appointment means a booked time."
+        },
+        {
+          "en": "Do you have anything tomorrow morning?",
+          "zh": "明天上午有空吗？",
+          "tip": "Anything means any open time. Morning is the part of the day."
+        },
+        {
+          "en": "Ten o'clock works for me.",
+          "zh": "十点我可以。",
+          "tip": "Works for me means that time is possible. Say the hour slowly."
+        },
+        {
+          "en": "It's a checkup. It's not urgent.",
+          "zh": "是体检，不急。",
+          "tip": "Say both sentences. Checkup is routine. Not urgent tells them your priority."
+        },
+        {
+          "en": "Can I move it to Friday?",
+          "zh": "能改到周五吗？",
+          "tip": "Move it means change the time. It is the appointment. Use this if plans change."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute clinic call three times. Separate It's a checkup from It's not urgent. Keep the clock time slow.",
+        "resourceHint": "Search: ESL Pod making an appointment, or Easy English calling a clinic"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to book a non-urgent appointment and how to move it.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to call a clinic. Ask for a time, say it is a checkup, and move it once.",
+        "gapChecklist": [
+          "Did you say you want an appointment in the first line?",
+          "Did you offer a part of the day, such as tomorrow morning?",
+          "Did you say it is a checkup and not urgent?",
+          "Did you use move it when the time changed?"
+        ],
+        "modelExplain": "A clinic call can be calm and short. Open with the request. I'd like to make an appointment. Then offer a window, not only one minute. Do you have anything tomorrow morning? Anything means any free slot. If they offer ten, answer, Ten o'clock works for me. Works for me means you can come. Tell them the level. It's a checkup. It's not urgent. Say both. A checkup is routine. Not urgent means you can wait. If your day changes, do not disappear. Call and say, Can I move it to Friday? Move it means change that appointment. Request, window, yes to a time, level, and a change if you need one.",
+        "rebuildPrompt": "New situation: you need a dentist visit next week, and Friday morning is better. Teach the same booking talk again."
+      },
+      "speakTask": "Record a 90 second clinic call. Book a checkup, accept a time, say it is not urgent, and then move it to another day."
+    },
+    {
+      "id": "w04d06",
+      "day": 6,
+      "title": "Recycle work and health",
+      "scene": "A friend asks about your day, your English, and a small health problem.",
+      "phrases": [
+        {
+          "en": "I start work at nine.",
+          "zh": "我九点开始上班。",
+          "tip": "From day 1. Use your real hour if nine is wrong."
+        },
+        {
+          "en": "Could you say that again, slowly?",
+          "zh": "能再说一遍，慢一点吗？",
+          "tip": "From day 2. Again plus slowly. Use it the moment you get lost."
+        },
+        {
+          "en": "I shadow a short clip each morning.",
+          "zh": "我每天早上跟读一小段。",
+          "tip": "From day 3. Shadow means speak with the audio."
+        },
+        {
+          "en": "I don't feel well today.",
+          "zh": "我今天不太舒服。",
+          "tip": "From day 4. Then name one symptom. Do not stop at this line."
+        },
+        {
+          "en": "I'd like to make an appointment.",
+          "zh": "我想预约。",
+          "tip": "From day 5. This opens the clinic call. Add the day next."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow one best line from each of days 1 to 5. Then chain them into a 40-second day: work, help, study, health, appointment.",
+        "resourceHint": "Search: ESL Pod daily life and health, and replay your day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how work, study, and health lines fit one day. No new phrases.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a day that includes work, a stuck moment, study, and a health step. Use only known lines.",
+        "gapChecklist": [
+          "Did you use the five recycled lines in real moments?",
+          "Did you add slowly when you asked for a repeat?",
+          "Did you connect not feeling well to an appointment?",
+          "Did you avoid new topics and new grammar?"
+        ],
+        "modelExplain": "Here is one day with old lines only. I start work at nine. That is the shape of the morning. On a call I get lost, so I say, Could you say that again, slowly? I ask early. I do not pretend. At lunch I tell a partner, I shadow a short clip each morning. That is my study habit. Later my throat is bad. I don't feel well today. I do not stop there. I add the symptom, then the plan. I'd like to make an appointment. Work, help, study, body, clinic. These five lines open those doors. I do not need new words today. I need to pick the right line for the right moment.",
+        "rebuildPrompt": "New situation: you work from home, a video call is too fast, and you book a checkup for tomorrow. Teach the same lines again."
+      },
+      "speakTask": "Record 90 seconds that uses all five recycled lines in one day. Listen once and mark the line you still translate in your head."
+    },
+    {
+      "id": "w04d07",
+      "day": 7,
+      "title": "Milestone: day and health",
+      "scene": "You record a two-minute update: your workday changes because you do not feel well.",
+      "phrases": [
+        {
+          "en": "My afternoon is pretty full, but I can talk at four.",
+          "zh": "我下午挺满，但四点可以聊。",
+          "tip": "But joins the limit and the offer. Say the clock time slowly."
+        },
+        {
+          "en": "I don't feel well, so I need to rest.",
+          "zh": "我不舒服，所以需要休息。",
+          "tip": "So shows the result. Feeling comes first. Rest comes second."
+        },
+        {
+          "en": "Can I move it to Friday?",
+          "zh": "能改到周五吗？",
+          "tip": "From day 5. Use it after you give the reason, not before."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model update once: busy day, feeling sick, moving an appointment. Then record yours with the text closed.",
+        "resourceHint": "Search: ESL Pod calling in sick, or Easy English making an appointment"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a workday that changes because of a small health problem.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old why your afternoon plan changes. Include work, the symptom, rest, and the new appointment time.",
+        "gapChecklist": [
+          "Did you say both the busy time and when you can talk?",
+          "Did you use so to connect feeling sick and rest?",
+          "Did you move the appointment to a new day?",
+          "Did you sound calm and clear, not dramatic?"
+        ],
+        "modelExplain": "Here is a short update when work and health meet. My afternoon is pretty full, but I can talk at four. Full means I am busy. But gives a door. Four is the offer. Then the health line. I don't feel well, so I need to rest. So connects the reason and the result. I have a sore throat. It is not urgent, but I should not ignore it. I call the clinic. I'd like to make an appointment. If today is too full, I say, Can I move it to Friday? I give the reason first, then the new day. Busy, a time I can talk, the symptom, rest, a new slot. That is a clear adult update.",
+        "rebuildPrompt": "New situation: you feel better, the checkup moves back to Thursday, and your afternoon is free. Teach the update again with the better news."
+      },
+      "speakTask": "Record two minutes with no notes. Describe a real or realistic day, say you need rest, and move an appointment. Listen once and note one unclear line."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "week": 1,
+  "phase": "foundation",
+  "theme": "Meet and greet",
+  "goal": "Give a clear one-minute hello with your name, home, work, and one friendly question.",
+  "days": [
+    {
+      "id": "w01d01",
+      "day": 1,
+      "title": "A clear first hello",
+      "scene": "You meet a new coworker by the elevator on Monday morning.",
+      "phrases": [
+        {
+          "en": "Hi, I'm Alex. Nice to meet you.",
+          "zh": "你好，我是 Alex。很高兴认识你。",
+          "tip": "Swap in your name. Say it slowly, then pause so they can hear it."
+        },
+        {
+          "en": "How's it going?",
+          "zh": "最近怎么样？",
+          "tip": "This is a hello, not a request for a long story."
+        },
+        {
+          "en": "Pretty good, thanks. And you?",
+          "zh": "挺好的，谢谢。你呢？",
+          "tip": "Always give the question back. Do not stop after thanks."
+        },
+        {
+          "en": "I'm from Shenzhen.",
+          "zh": "我来自深圳。",
+          "tip": "Stress the city name. Use your own city if it is different."
+        },
+        {
+          "en": "It's great to meet you.",
+          "zh": "认识你真高兴。",
+          "tip": "Use this to close the first chat. Let your voice fall at the end."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second first meeting three times. Pause after the name. Keep the vowels in meet and you clear and short.",
+        "resourceHint": "Search: Rachel's English introduce yourself, or ESL Pod Meeting Someone New"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to say hello, your name, and where you are from.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to meet someone new. Use your real name and city. Say every line out loud.",
+        "gapChecklist": [
+          "Did you say your name slowly and then pause?",
+          "Did you answer How's it going and ask And you?",
+          "Did you say your city in one short sentence?",
+          "Did you avoid telling your life story?"
+        ],
+        "modelExplain": "Meeting someone new is simple if you stay short. Start with your name. Say, Hi, I'm Alex. Pause. Then say, Nice to meet you. If they say, How's it going, do not tell a long story. Say, Pretty good, thanks. And you? That last part is important. You give the question back. Next, add one fact. Say, I'm from Shenzhen. Stress the city so they hear it. You do not need your job yet. You do not need your family yet. When the chat ends, smile and say, It's great to meet you. That is the whole hello. Name, one feeling, one place, and a friendly close. Say it again until the pause after your name feels easy.",
+        "rebuildPrompt": "New situation: you meet a neighbor's friend at the building door. You are holding bags and you only have twenty seconds. Teach the same hello again."
+      },
+      "speakTask": "Record a 60 to 90 second hello. Say your name, your city, How's it going, and end with It's great to meet you."
+    },
+    {
+      "id": "w01d02",
+      "day": 2,
+      "title": "What I do",
+      "scene": "At a weekend meetup, someone asks what you do for work.",
+      "phrases": [
+        {
+          "en": "What do you do?",
+          "zh": "你做什么工作？",
+          "tip": "Let your voice rise a little at the end. Finish the t in what."
+        },
+        {
+          "en": "I work in software.",
+          "zh": "我做软件相关的工作。",
+          "tip": "In tells the field. You can add details later."
+        },
+        {
+          "en": "I'm a developer.",
+          "zh": "我是开发工程师。",
+          "tip": "Stress the middle: de-VEL-op-er. Do not swallow the last r."
+        },
+        {
+          "en": "I work at a tech company.",
+          "zh": "我在一家科技公司上班。",
+          "tip": "At tells the place. In tells the field. Keep them apart."
+        },
+        {
+          "en": "What about you?",
+          "zh": "你呢？",
+          "tip": "Ask this right after your answer so the chat does not die."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second job chat three times. Hit the middle of developer. Keep the final sound in work and what.",
+        "resourceHint": "Search: Rachel's English word stress, or Easy English what do you do street interview"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how to say your job in one line and hand the question back.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to answer What do you do. Use your real job. Say the lines, then ask What about you.",
+        "gapChecklist": [
+          "Did you use in for the field and at for the place?",
+          "Did you say developer with a clear middle stress?",
+          "Did you ask What about you?",
+          "Did you avoid a long list of projects?"
+        ],
+        "modelExplain": "When someone asks what you do, give one clear line, then stop. You can say, I work in software. That tells them the field. If you want your title, say, I'm a developer. Hit the middle sound, de-VEL-op-er. If you want the place, say, I work at a tech company. Use in for the kind of work. Use at for the place. Do not list your projects. People get lost. After your line, ask, What about you? Let your voice rise a little on that question. One fact, then the question back. That is enough for today. If their job is new to you, say it sounds interesting, and stop there.",
+        "rebuildPrompt": "New situation: your parent's friend asks about your work at dinner. Teach the same answer again, in two sentences only."
+      },
+      "speakTask": "Record 60 to 90 seconds. Answer What do you do with your real job, then ask What about you and react in one short line."
+    },
+    {
+      "id": "w01d03",
+      "day": 3,
+      "title": "Family in one breath",
+      "scene": "A classmate asks about your family during a short break.",
+      "phrases": [
+        {
+          "en": "I live with my parents.",
+          "zh": "我和父母住在一起。",
+          "tip": "Say the s at the end of parents. If you live alone, say I live alone."
+        },
+        {
+          "en": "I have one brother.",
+          "zh": "我有一个兄弟。",
+          "tip": "Change the number and the word so it matches your family. An only child can say I'm an only child."
+        },
+        {
+          "en": "My parents live nearby.",
+          "zh": "我父母住得不远。",
+          "tip": "Nearby means not far. If they live in another city, say the city instead."
+        },
+        {
+          "en": "We're pretty close.",
+          "zh": "我们关系挺好的。",
+          "tip": "Close here means you care about each other. We're is weak and quick."
+        },
+        {
+          "en": "How about your family?",
+          "zh": "你家里呢？",
+          "tip": "Ask this after two facts. Then listen."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second family chat three times. Make the plural s in parents easy to hear. Keep and and we're short and weak.",
+        "resourceHint": "Search: Rachel's English plural endings, or BBC 6 Minute English family"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain your family in three short lines, then ask about theirs.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old who is in your family and where they live. Use your real family. Keep it kind and short.",
+        "gapChecklist": [
+          "Did you say who you live with?",
+          "Did you make the plural s in parents easy to hear?",
+          "Did you ask How about your family?",
+          "Did you avoid a long family history?"
+        ],
+        "modelExplain": "You can talk about family in three short lines. First, say who you live with. I live with my parents. If you live alone, say that instead. Second, say one person. I have one brother. Change this line so it is true. Third, say how you feel about them. We're pretty close. Close means you care about each other. It does not mean you sit next to them. If your parents live near you, say, My parents live nearby. Then stop talking about yourself. Ask, How about your family? The plural s in parents should be easy to hear. Do not tell every story. Three lines and one question is a full answer.",
+        "rebuildPrompt": "New situation: a new teammate asks about your family on a video call. Teach the same three lines again, but say where your parents live."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real family. Say who you live with, one relative, and how close you are. Then ask the question."
+    },
+    {
+      "id": "w01d04",
+      "day": 4,
+      "title": "Free time",
+      "scene": "During a coffee break, a colleague asks what you do on weekends.",
+      "phrases": [
+        {
+          "en": "In my free time, I like to cook.",
+          "zh": "空闲的时候我喜欢做饭。",
+          "tip": "Link like to so it sounds like like-tuh. Swap cook for your real hobby."
+        },
+        {
+          "en": "I usually go running on Sundays.",
+          "zh": "我通常周日去跑步。",
+          "tip": "Usually marks a habit. Put the day at the end."
+        },
+        {
+          "en": "I'm into photography.",
+          "zh": "我挺喜欢摄影。",
+          "tip": "Into means you enjoy it. I'm into links into one smooth beat."
+        },
+        {
+          "en": "I'm not really into sports.",
+          "zh": "我不太爱运动。",
+          "tip": "Not really is a soft no. It sounds polite."
+        },
+        {
+          "en": "What do you like to do for fun?",
+          "zh": "你闲下来喜欢做什么？",
+          "tip": "For fun keeps the question light. Let your voice rise."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second hobby chat three times. Link like to and I'm into. Do not pause inside those chunks.",
+        "resourceHint": "Search: Rachel's English linking like to, or Easy English hobbies interview"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one hobby you like and one thing you do not really like.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old what you do in your free time. Use your real hobby. Say the frame In my free time, I like to, then ask them back.",
+        "gapChecklist": [
+          "Did you use In my free time or I'm into?",
+          "Did you link like to instead of saying each word apart?",
+          "Did you include a soft no with not really, or skip it on purpose?",
+          "Did you ask what they like to do?"
+        ],
+        "modelExplain": "Free time is easy to talk about if you use a frame. Say, In my free time, I like to cook. Link like to. It should sound like like-tuh, not three heavy words. You can also say, I'm into photography. Into means you enjoy it. Add a habit if you have one. I usually go running on Sundays. Usually means most Sundays. If you want to say no, keep it soft. I'm not really into sports. Not really is polite. It does not sound angry. Then ask, What do you like to do for fun? Swap cook, running, and photography for your real life. One like, one habit, one soft no, and one question. That is the whole chat.",
+        "rebuildPrompt": "New situation: a classmate asks what you do after class. Teach your free time again, but use a different hobby and a weeknight, not Sunday."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real free time. Include one like, one usual habit, and the question back."
+    },
+    {
+      "id": "w01d05",
+      "day": 5,
+      "title": "Small talk and a polite exit",
+      "scene": "You are at a small party and you need to leave in two minutes.",
+      "phrases": [
+        {
+          "en": "How was your weekend?",
+          "zh": "周末过得怎么样？",
+          "tip": "Use was because the weekend is finished. Let your voice rise."
+        },
+        {
+          "en": "It was pretty relaxing.",
+          "zh": "过得挺放松的。",
+          "tip": "Pretty here means quite, not beautiful. Let the sentence fall. It is an answer, not a question."
+        },
+        {
+          "en": "The weather's been nice.",
+          "zh": "最近天气不错。",
+          "tip": "Say weather's as one beat. Been links the recent days together."
+        },
+        {
+          "en": "I should get going.",
+          "zh": "我得走了。",
+          "tip": "This is a clear exit. Say it once, then actually leave."
+        },
+        {
+          "en": "Let's catch up soon.",
+          "zh": "咱们改天再聊。",
+          "tip": "This is warm. It is not a fixed time. Do not promise a day unless you mean it."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute party chat three times. Make the weekend question rise. Make I should get going fall, so it sounds like a goodbye.",
+        "resourceHint": "Search: Rachel's English question intonation, or BBC 6 Minute English small talk"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a two-line small talk and a polite way to leave.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how to chat for a minute and then leave without being rude. Say the question, the answer, and the exit out loud.",
+        "gapChecklist": [
+          "Did your voice rise on How was your weekend?",
+          "Did your voice fall on I should get going?",
+          "Did you use was for the finished weekend?",
+          "Did you avoid leaving with no goodbye?"
+        ],
+        "modelExplain": "A short party chat has two parts. First, ask something easy. How was your weekend? Your voice goes up, because it is a question. They may say, It was pretty relaxing. Pretty here means quite. It does not mean beautiful. You can add one safe line. The weather's been nice. Say weather's as one beat. Second, leave in a clean way. Say, I should get going. Your voice goes down. That shows you are finished, not asking. Then add warmth. Let's catch up soon. This does not set a real time. It only says you were glad to talk. Say the exit once. Then go. Do not add three more stories after you say you are leaving.",
+        "rebuildPrompt": "New situation: you bump into a coworker in the lunch line and your meeting starts in one minute. Teach the small talk and the exit again."
+      },
+      "speakTask": "Record a 60 to 90 second party chat. Ask about the weekend, give a short answer, comment on the weather, and leave with I should get going."
+    },
+    {
+      "id": "w01d06",
+      "day": 6,
+      "title": "Recycle the hello",
+      "scene": "A friend asks you five quick questions: name, work, family, hobby, and goodbye.",
+      "phrases": [
+        {
+          "en": "Hi, I'm Alex. Nice to meet you.",
+          "zh": "你好，我是 Alex。很高兴认识你。",
+          "tip": "From day 1. Say it faster today, but still pause after your name."
+        },
+        {
+          "en": "I work in software.",
+          "zh": "我做软件相关的工作。",
+          "tip": "From day 2. One line only. Then ask What about you if you have time."
+        },
+        {
+          "en": "I live with my parents.",
+          "zh": "我和父母住在一起。",
+          "tip": "From day 3. Keep the s in parents. Change the line if your home is different."
+        },
+        {
+          "en": "In my free time, I like to cook.",
+          "zh": "空闲的时候我喜欢做饭。",
+          "tip": "From day 4. Keep the like-tuh link. Use your real hobby."
+        },
+        {
+          "en": "I should get going.",
+          "zh": "我得走了。",
+          "tip": "From day 5. Let your voice fall. Then stop talking."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow your best take from each of days 1 to 5, one line each. Then shadow all five lines as one 40-second hello.",
+        "resourceHint": "Search: Rachel's English self introduction, and replay your own day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain how five chunks fit into one hello. No new lines.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old the order of a full hello: name, work, family, free time, goodbye. Use only lines you already know.",
+        "gapChecklist": [
+          "Did you use lines from this week, not new grammar?",
+          "Did you pause after your name?",
+          "Did you ask at least one question back?",
+          "Did you end with a falling I should get going?"
+        ],
+        "modelExplain": "Here is the whole hello in one pass. Start with your name. Hi, I'm Alex. Nice to meet you. Pause after the name. Next, say your work in one line. I work in software. Then say home. I live with my parents. Make the ending s easy to hear. Then say free time. In my free time, I like to cook. Link like to. Change cook if you need to. When you are done, leave. I should get going. Let that line fall. You do not need new words today. The job is to put old lines in a clear order. Name, work, home, free time, goodbye. Say that order until you do not hunt for the next line.",
+        "rebuildPrompt": "New situation: you have 45 seconds in a taxi with a new colleague. Teach the same five chunks again, in the same order, with your real facts."
+      },
+      "speakTask": "Record a 90 second hello that uses all five recycled lines in order. Listen once and mark the one line that still feels slow."
+    },
+    {
+      "id": "w01d07",
+      "day": 7,
+      "title": "Milestone: two-minute intro",
+      "scene": "You record a short introduction for a new team channel.",
+      "phrases": [
+        {
+          "en": "Let me introduce myself.",
+          "zh": "我来做个自我介绍。",
+          "tip": "Open with this, then pause. It gives you a clean start."
+        },
+        {
+          "en": "I live in Shenzhen, and I work in software.",
+          "zh": "我住在深圳，做软件工作。",
+          "tip": "Join home and work with and. Say and quickly. Stress the city and software."
+        },
+        {
+          "en": "Nice talking to you.",
+          "zh": "和你聊得很开心。",
+          "tip": "Use this at the end. Nice to meet you is for the start. This one is for the close."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model introduction once. Then close the text and say your own version from memory.",
+        "resourceHint": "Search: Easy English self introduction, or Rachel's English introduce yourself"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a full short introduction from hello to goodbye.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old who you are. Cover name, city, work, family or free time, and a close. Speak without reading.",
+        "gapChecklist": [
+          "Did you open with Let me introduce myself and a pause?",
+          "Did you join city and work with and?",
+          "Did you include one personal line about family or free time?",
+          "Did you close with Nice talking to you, not a new topic?"
+        ],
+        "modelExplain": "Let me introduce myself. Hi, I'm Alex. I live in Shenzhen, and I work in software. I'm a developer at a tech company. I live with my parents, and we're pretty close. In my free time, I like to cook. On Sundays I usually go running. I'm not really into late nights. If you ask how it's going, I say, Pretty good, thanks. And you? I like a short chat. I ask about your weekend, and I listen. When it is time to leave, I say, I should get going. Then I close with, Nice talking to you. That introduction is enough for a new team. I do not need to sound perfect. I need to be easy to follow.",
+        "rebuildPrompt": "New situation: you introduce yourself to one person at a community class, not a team channel. Teach the same introduction again, standing up, with no notes."
+      },
+      "speakTask": "Record a two-minute introduction with no notes. Use the three checkpoint lines. Listen once and write down the one sound or pause you will fix next week."
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "week": 5,
+  "phase": "expansion",
+  "theme": "Past stories",
+  "goal": "Tell a short true story with a clear start, middle, and end.",
+  "days": [
+    {
+      "id": "w05d01",
+      "day": 1,
+      "title": "Yesterday",
+      "scene": "A coworker asks how yesterday went on the way into the office.",
+      "phrases": [
+        {
+          "en": "Yesterday I got up late.",
+          "zh": "昨天我起晚了。",
+          "tip": "Yesterday puts the story in the past. Got up is the past of get up."
+        },
+        {
+          "en": "I missed the bus.",
+          "zh": "我没赶上公交。",
+          "tip": "Missed means you did not catch it. It is already finished."
+        },
+        {
+          "en": "I grabbed a coffee on the way.",
+          "zh": "我路上买了杯咖啡。",
+          "tip": "On the way means during the trip. Grabbed is a quick buy."
+        },
+        {
+          "en": "Work was busy but okay.",
+          "zh": "工作挺忙，但还行。",
+          "tip": "Was is the past of is. But adds a softer ending."
+        },
+        {
+          "en": "I was really tired by nine.",
+          "zh": "到九点我就很累了。",
+          "tip": "By nine means at nine or before it. Was tired is a state, not an action."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 45-second yesterday story three times. Keep every main verb in the past: got, missed, grabbed, was.",
+        "resourceHint": "Search: Easy English talking about yesterday, or All Ears English past tense stories"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain yesterday in time order, from morning to night.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old how yesterday went. Use was, got, and missed. Do not slide back into today.",
+        "gapChecklist": [
+          "Did you start with Yesterday?",
+          "Did you use past forms like got, missed, grabbed, and was?",
+          "Did you keep the events in time order?",
+          "Did you end with how you felt?"
+        ],
+        "modelExplain": "Yesterday was a normal day with one late start. I got up late. Then I missed the bus. Missed means I did not catch it. So I walked a little, and I grabbed a coffee on the way. On the way means during the trip. Work was busy but okay. Was is the past of is. I answered messages and sat in one meeting. I was really tired by nine. By nine means at that time, the day felt finished. Tell it in that order. Late start, missed bus, coffee, busy work, tired end. If you forget a verb, do not jump to today. Stay with yesterday. A short true day is better than a perfect invented one.",
+        "rebuildPrompt": "New situation: yesterday you woke up on time, but lunch was late. Teach a new yesterday story in the same order."
+      },
+      "speakTask": "Record 60 to 90 seconds about your real yesterday. Start with Yesterday, use past verbs, and end with how you felt at night."
+    },
+    {
+      "id": "w05d02",
+      "day": 2,
+      "title": "Last weekend",
+      "scene": "On Monday a friend asks what you did over the weekend.",
+      "phrases": [
+        {
+          "en": "Last weekend I stayed in town.",
+          "zh": "上周末我没出城。",
+          "tip": "Last weekend is the time box. Stayed in town means you did not travel away."
+        },
+        {
+          "en": "On Saturday I met a friend for lunch.",
+          "zh": "周六我和朋友吃了午饭。",
+          "tip": "On Saturday marks the day. Met is the past of meet."
+        },
+        {
+          "en": "We walked in the park after that.",
+          "zh": "之后我们去公园走了走。",
+          "tip": "After that links the next piece. Do not start a new story without it."
+        },
+        {
+          "en": "On Sunday I rested at home.",
+          "zh": "周日我在家休息。",
+          "tip": "Rested means you chose a quiet day. At home is the place."
+        },
+        {
+          "en": "It was a quiet weekend.",
+          "zh": "那个周末很安静。",
+          "tip": "Use this as the closing label. Quiet can mean calm, not silent."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute weekend story three times. Hit Last weekend, On Saturday, after that, and On Sunday as signposts.",
+        "resourceHint": "Search: All Ears English weekend story, or BBC 6 Minute English weekends"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain last weekend with two days and a closing line.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old what you did last weekend. Separate Saturday and Sunday. End with one label for the whole weekend.",
+        "gapChecklist": [
+          "Did you open with Last weekend?",
+          "Did you mark On Saturday and On Sunday?",
+          "Did you use after that to join two events?",
+          "Did you close with It was, plus one adjective?"
+        ],
+        "modelExplain": "A weekend story needs signposts, or people get lost. Start with the box. Last weekend I stayed in town. That means I did not go away. Then Saturday. On Saturday I met a friend for lunch. Met is past. Join the next piece with after that. We walked in the park after that. Then Sunday. On Sunday I rested at home. Rested means a slow day, not a big event. Close the whole thing with one label. It was a quiet weekend. Quiet means calm. You can change quiet to busy or fun if that is true. Box, Saturday, after that, Sunday, label. Two days is enough. Do not tell every meal.",
+        "rebuildPrompt": "New situation: last weekend you left town for one night. Teach the same Saturday-Sunday shape again."
+      },
+      "speakTask": "Record 90 seconds about your real last weekend. Mark Saturday and Sunday, join two events with after that, and give the weekend one label."
+    },
+    {
+      "id": "w05d03",
+      "day": 3,
+      "title": "A short trip",
+      "scene": "Someone asks about a trip you still remember.",
+      "phrases": [
+        {
+          "en": "Last summer I went to Chengdu.",
+          "zh": "去年夏天我去了成都。",
+          "tip": "Went is the past of go. Swap the place and the time for your real trip."
+        },
+        {
+          "en": "The food was the best part.",
+          "zh": "最好的部分是吃的。",
+          "tip": "The best part tells them what mattered. Was stays in the past."
+        },
+        {
+          "en": "We walked the old streets at night.",
+          "zh": "我们晚上去逛了老街。",
+          "tip": "At night is the time. Walked is the action. Add who went with we."
+        },
+        {
+          "en": "I got lost, but people helped me.",
+          "zh": "我迷路了，但有人帮了我。",
+          "tip": "But turns a problem into a good ending. Helped is past."
+        },
+        {
+          "en": "I still want to go back.",
+          "zh": "我还想再去。",
+          "tip": "Still want is present. It is the feeling now, after the past story."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute trip story three times. Keep went, was, walked, and helped in the past. Say the place name slowly.",
+        "resourceHint": "Search: Easy English travel story, or All Ears English telling a story about a trip"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one trip: where, the best part, one problem, and the feeling now.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a real trip you took. Use went and was. End with whether you want to go back.",
+        "gapChecklist": [
+          "Did you say when and where in the first line?",
+          "Did you name the best part?",
+          "Did you include one small problem with but?",
+          "Did you end with a present feeling, such as I still want to go back?"
+        ],
+        "modelExplain": "A trip story has four beats. First, when and where. Last summer I went to Chengdu. Went is the past of go. Use your real place. Second, the best part. The food was the best part. Was keeps it in the past. Third, one scene. We walked the old streets at night. Fourth, a small problem with a turn. I got lost, but people helped me. But is the turn. Do not list ten places. End with now. I still want to go back. Still want is present, because the feeling is today. Past story, present ending. If you have no big trip, use a weekend outside your neighborhood. The shape stays the same.",
+        "rebuildPrompt": "New situation: the trip was to a nearby city for one day, and the best part was a park. Teach the same four beats again."
+      },
+      "speakTask": "Record 90 seconds about a real trip. Include when, where, the best part, one problem, and whether you want to go back."
+    },
+    {
+      "id": "w05d04",
+      "day": 4,
+      "title": "A small problem",
+      "scene": "You tell a friend about a time your phone died when you were out.",
+      "phrases": [
+        {
+          "en": "Last month my phone died on the street.",
+          "zh": "上个月我的手机在路上没电了。",
+          "tip": "Died here means the battery ended. Say it with a small smile if it is a light story."
+        },
+        {
+          "en": "I didn't have a charger.",
+          "zh": "我没带充电器。",
+          "tip": "Didn't have is the past negative. Stress didn't, not have."
+        },
+        {
+          "en": "A kind person helped me charge it.",
+          "zh": "一位好心人帮我充上了电。",
+          "tip": "Helped me charge is the fix. Kind person is warmer than stranger if you want to be soft."
+        },
+        {
+          "en": "I was so relieved.",
+          "zh": "我松了一口气。",
+          "tip": "Relieved means the worry stopped. So makes the feeling stronger."
+        },
+        {
+          "en": "Now I always carry a cable.",
+          "zh": "现在我总会带一根线。",
+          "tip": "Now leaves the past and shows the lesson. Always is the new habit."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute problem story three times. Make didn't easy to hear. Separate the past problem from the Now lesson.",
+        "resourceHint": "Search: All Ears English telling a story, or The English We Speak relieved"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a small problem, who helped, and what you do now.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old a time something small went wrong. Use didn't, then say how it ended, then say the lesson with now.",
+        "gapChecklist": [
+          "Did you set the time with Last month or another past marker?",
+          "Did you use didn't for the missing thing?",
+          "Did you say how you felt when it ended?",
+          "Did you finish with Now and a habit?"
+        ],
+        "modelExplain": "A small problem makes a good short story. Set the time first. Last month my phone died on the street. Died means the battery ended. Then the missing piece. I didn't have a charger. Didn't is the past negative. Make it easy to hear. Then the help. A kind person helped me charge it. You do not need their whole life. Then the feeling. I was so relieved. Relieved means the worry stopped. Leave the past at the end. Now I always carry a cable. Now is today. Always is the new habit. Problem, missing thing, help, feeling, lesson. If your story is different, keep that shape. The phone is only the example.",
+        "rebuildPrompt": "New situation: you forgot a wallet at a cafe, and a server kept it for you. Teach the same problem shape again."
+      },
+      "speakTask": "Record 90 seconds about a real small problem. Use didn't once, say who helped, name the feeling, and end with Now I always."
+    },
+    {
+      "id": "w05d05",
+      "day": 5,
+      "title": "The first time",
+      "scene": "You tell a classmate about the first time you spoke in front of people.",
+      "phrases": [
+        {
+          "en": "The first time I gave a short talk, I was nervous.",
+          "zh": "我第一次做简短发言时很紧张。",
+          "tip": "The first time opens the story. Nervous is the feeling. Both can sit in one line."
+        },
+        {
+          "en": "My voice was shaking.",
+          "zh": "我的声音在抖。",
+          "tip": "Was shaking shows a past state that continued for a few minutes."
+        },
+        {
+          "en": "I forgot a line, so I paused.",
+          "zh": "我忘了一句，于是停了一下。",
+          "tip": "So shows the result. Paused means you stopped on purpose for a second."
+        },
+        {
+          "en": "People were kind about it.",
+          "zh": "大家对我很宽容。",
+          "tip": "Were matches people. Kind about it means they did not make you feel worse."
+        },
+        {
+          "en": "The next time was easier.",
+          "zh": "第二次就容易一些了。",
+          "tip": "The next time is the second beat. Easier compares with the first time."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a one-minute first-time story three times. Keep the long first line smooth, with a small pause after talk.",
+        "resourceHint": "Search: All Ears English first time story, or Easy English I was nervous"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain a first time: the feeling, one mistake, and the next time.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old the first time you did something hard. Say you were nervous, what went wrong, and how the next time felt.",
+        "gapChecklist": [
+          "Did you open with The first time?",
+          "Did you name the feeling in the past, such as was nervous?",
+          "Did you use so to connect the mistake and the pause?",
+          "Did you end with The next time was easier, or your real ending?"
+        ],
+        "modelExplain": "A first-time story needs a feeling and a change. Open with the moment. The first time I gave a short talk, I was nervous. Nervous is the feeling. Then show it. My voice was shaking. Was shaking means it went on for a little while. Then one mistake. I forgot a line, so I paused. So connects the mistake to what I did. People were kind about it. Were matches people. End with the change. The next time was easier. Easier looks back at the first time. First feeling, one visible sign, one mistake, other people, the next time. You can swap the talk for a first phone call or a first class.",
+        "rebuildPrompt": "New situation: the first time you ordered food in English, you froze, then it went fine. Teach the same first-time shape again."
+      },
+      "speakTask": "Record 90 seconds about a real first time. Include the feeling, one mistake, how people reacted, and how the next time felt."
+    },
+    {
+      "id": "w05d06",
+      "day": 6,
+      "title": "Recycle the story shapes",
+      "scene": "You choose one story shape from the week and retell it without notes.",
+      "phrases": [
+        {
+          "en": "Yesterday I got up late.",
+          "zh": "昨天我起晚了。",
+          "tip": "From day 1. This opens a one-day story. Stay in the past after it."
+        },
+        {
+          "en": "Last weekend I stayed in town.",
+          "zh": "上周末我没出城。",
+          "tip": "From day 2. Next, split Saturday and Sunday."
+        },
+        {
+          "en": "Last summer I went to Chengdu.",
+          "zh": "去年夏天我去了成都。",
+          "tip": "From day 3. Swap the place. Then say the best part."
+        },
+        {
+          "en": "Last month my phone died on the street.",
+          "zh": "上个月我的手机在路上没电了。",
+          "tip": "From day 4. This opens a problem. End with what you do now."
+        },
+        {
+          "en": "The first time I gave a short talk, I was nervous.",
+          "zh": "我第一次做简短发言时很紧张。",
+          "tip": "From day 5. Feeling in the same line. Then the next time."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow the five story openers once each. Then pick one and shadow a full 45-second version you already recorded.",
+        "resourceHint": "Search: All Ears English how to tell a story, and replay your day 1 to day 5 recordings"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain which story shape to use, then tell one old story again.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old the five ways to start a past story. Then choose one and tell it again with a middle and an end.",
+        "gapChecklist": [
+          "Did you match the opener to the right story type?",
+          "Did the middle use past verbs?",
+          "Did the story have an ending, not only a start?",
+          "Did you avoid mixing yesterday and last summer in one story?"
+        ],
+        "modelExplain": "This week has five doors into a story. Yesterday I got up late. That door is one day. Last weekend I stayed in town. That door needs Saturday and Sunday. Last summer I went to Chengdu. That door is a trip. Say the best part next. Last month my phone died on the street. That door is a problem. End with what you do now. The first time I gave a short talk, I was nervous. That door needs a next time. Pick one door only. Do not mix yesterday and last summer. After the opener, give two past events and one ending. One door, a middle, an end.",
+        "rebuildPrompt": "New situation: a friend asks for a one-minute story and you must not use yesterday. Pick a different door and teach that story again."
+      },
+      "speakTask": "Record 90 seconds. Say which opener you chose and why, then tell that story again with a clear ending. No new topic."
+    },
+    {
+      "id": "w05d07",
+      "day": 7,
+      "title": "Milestone: a two-minute story",
+      "scene": "You record a true story for a language partner, with a start, a turn, and an end.",
+      "phrases": [
+        {
+          "en": "Let me tell you about one day.",
+          "zh": "我跟你说一天的事。",
+          "tip": "This opens the floor. Pause after it, then give the time word."
+        },
+        {
+          "en": "After that, things got better.",
+          "zh": "之后，情况好了起来。",
+          "tip": "Use this as the turn. After that points to the change. Got better is past."
+        },
+        {
+          "en": "That's the short version.",
+          "zh": "简单说就是这样。",
+          "tip": "Close with this so you stop. Do not add a second story."
+        }
+      ],
+      "input": {
+        "type": "shadow",
+        "prompt": "Shadow a 60-second model story once. Notice the opener, the turn, and the close. Then tell your own with the text closed.",
+        "resourceHint": "Search: All Ears English short story, or Easy English let me tell you"
+      },
+      "feynman": {
+        "bound": "Today you only need to explain one true story from opener to short version.",
+        "teachPrompt": "Explain in simple English as if to a 12-year-old one real day or trip. Use Let me tell you, a past middle, After that, and That's the short version.",
+        "gapChecklist": [
+          "Did you open with Let me tell you about one day?",
+          "Did the middle stay in the past?",
+          "Did you mark the turn with After that?",
+          "Did you close with That's the short version and then stop?"
+        ],
+        "modelExplain": "Let me tell you about one day. Last month my phone died on the street. I didn't have a charger, and I was nervous. I asked a kind person for help. They helped me charge it. I was so relieved. After that, things got better. I got home, and the day was normal again. Now I always carry a cable. That's the short version. You can use a different day. Maybe yesterday, or the first time you gave a talk. Keep this frame. Open, two or three past lines, a turn with after that, a lesson or a feeling, then the close. Do not start a second story.",
+        "rebuildPrompt": "New situation: you tell the same frame about a weekend, not a phone problem. Open, two past lines, a turn, and the short version."
+      },
+      "speakTask": "Record two minutes with no notes. Use the three checkpoint lines around a true story. Listen once and mark one past verb you missed."
+    }
+  ]
+}
