@@ -1,5 +1,7 @@
 import { findDay, loadIndex, loadMilestones, loadVocab, loadWeekByNumber } from './curriculum';
 import {
+  exportProgress,
+  importProgress,
   loadProgress,
   markDayComplete,
   rateReview,
@@ -226,6 +228,38 @@ export class App {
           this.progress = toggleMilestone(this.progress, id);
           this.persist();
           this.render();
+        },
+        onExport: () => {
+          const blob = new Blob([exportProgress(this.progress)], {
+            type: 'application/json',
+          });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `feynman-speak-progress-${new Date().toISOString().slice(0, 10)}.json`;
+          a.click();
+          URL.revokeObjectURL(url);
+        },
+        onImport: (raw) => {
+          const next = importProgress(raw);
+          if (!next) {
+            window.alert('导入失败：JSON 格式不正确。');
+            return;
+          }
+          this.progress = next;
+          this.persist();
+          void this.refreshWeek().then(() => {
+            this.refreshReviewCard();
+            this.render();
+          });
+        },
+        onReset: () => {
+          this.progress = importProgress('{}')!;
+          this.persist();
+          void this.refreshWeek().then(() => {
+            this.refreshReviewCard();
+            this.render();
+          });
         },
       },
     });

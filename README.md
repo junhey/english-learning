@@ -3,6 +3,8 @@
 **3 个月，把英语口语练到能日常对话。**  
 方法精炼：**听进去 → 费曼讲出来 → 当场开口 → 间隔复习。**
 
+在线练习：https://junhey.github.io/english-learning/
+
 参考：[Feynman Learning Skill](https://github.com/xiaowen-pm/feynman-learning-skill) 的四步外化、[kouyu](https://github.com/maverickgao8848/kouyu) 的引导开口、[Practicer](https://github.com/commjoen/Practicer) 的 Vite + JSON + GitHub Pages 形态。
 
 ## 你将达到什么
@@ -27,32 +29,34 @@ Week 2 起每周至少 **2–3 次真人对话**（HelloTalk / iTalki），站�
 ## 仓库结构
 
 ```
-curriculum/          # 内容库（站点唯一数据源）
-  weeks/w01–w12.json
-  vocab/core.json
-  milestones.json
-app/                 # 轻量练习站（Vite + TS）
-docs/superpowers/    # 设计与计划
-daily-tasks/         # 旧版详案 Markdown（可选深读）
+curriculum/   # 内容库（站点唯一数据源）
+app/          # 轻量练习站（Vite + TS）
+docs/         # 设计与交付说明
+legacy/       # 旧版个人草稿（不进运行时）
 ```
 
 ## 本地使用
 
 ```bash
-cd app
-npm install
+npm run install:app
 npm run dev
 ```
 
-站点四页：**今日课** · **费曼** · **复习**（300 口语块极简间隔） · **进度**。
+或：
+
+```bash
+cd app && npm install && npm run dev
+```
+
+站点四页：**今日课** · **费曼** · **复习**（300 口语块极简间隔） · **进度**（可导出/导入备份）。
 
 构建：
 
 ```bash
-cd app && npm run build && npm run preview
+npm run build && npm run preview
 ```
 
-GitHub Pages：推送 `main` 后由 Actions 发布（`base` 为 `/english-learning/`）。仓库需在 Settings → Pages 选择 GitHub Actions。当前仓库若仍为 Private，需先设为 Public（或用 private Pages）才能给别人打开链接。
+GitHub Pages：推送 `main` 后由 Actions 自动发布（`base` 为 `/english-learning/`）。
 
 ## 费曼四步怎么用在口语上
 
@@ -67,7 +71,7 @@ GitHub Pages：推送 `main` 后由 Actions 发布（`base` 为 `/english-learni
 
 ## 公开分享
 
-克隆或 Fork 后直接跑 `app/`；把仓库设为 Public，打开 Pages 即可把链接发给学习者。进度存在浏览器 `localStorage`（`feynman-speak-progress`），不上传服务器。
+仓库已公开。把 https://junhey.github.io/english-learning/ 发给学习者即可。进度存在浏览器 `localStorage`（`feynman-speak-progress`），可在「进度」页导出备份，不上传服务器。
 
 ## License
 

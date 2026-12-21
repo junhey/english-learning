@@ -1,19 +1,24 @@
-# 今晚交付摘要（2026-11-30）
+# 交付说明
 
-## 已完成
+## 产品
 
-- **Feynman Speak** 完整产品：`curriculum/`（12 周课 + 300 口语块 + 三月里程碑）+ `app/`（今日课 / 费曼 / 复习 / 进度）
-- 方法：Input → Feynman 四步 → Speak → Review；Week 2+ 真人对话提醒
-- 验收目标：M1 自我介绍 / M2 话题演讲 / M3 10–15 分钟自由对话
-- 本地：`cd app && npm install && npm run dev`
-- 构建：`cd app && npm run build`（已通过）
-- Pages workflow：`.github/workflows/pages.yml`（base `/english-learning/`）
+**Feynman Speak**：12 周口语课 + 四页练习站（今日课 / 费曼 / 复习 / 进度）。
 
-## 待你确认后才能对外
+- 在线：https://junhey.github.io/english-learning/
+- 仓库：https://github.com/junhey/english-learning（Public · MIT）
+- 本地：`npm run install:app && npm run dev`
 
-1. `git commit` 提交未入库改动  
-2. 仓库设为 **Public**（或启用 private Pages）  
-3. Settings → Pages → Source: **GitHub Actions**  
-4. 预期地址：`https://junhey.github.io/english-learning/`
+## 数据
 
-回「提交并公开 + 开 Pages」即可执行。
+| 路径 | 作用 |
+|------|------|
+| `curriculum/weeks/w01–w12.json` | 84 日课 |
+| `curriculum/vocab/core.json` | 300 口语块 |
+| `curriculum/milestones.json` | 三月验收 |
+| `legacy/` | 旧个人草稿，不进运行时 |
+
+## 验收目标
+
+1. Month 1：3 分钟自我介绍  
+2. Month 2：5 分钟话题演讲  
+3. Month 3：10–15 分钟自由对话  

@@ -1,0 +1,12 @@
+{
+  "name": "english-learning",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Feynman Speak — 3-month conversational English",
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "preview": "npm --prefix app run preview",
+    "install:app": "npm --prefix app install"
+  }
+}

@@ -103,4 +103,29 @@ export function rateReview(state: ProgressState, chunkId: string, ok: boolean): 
   };
 }
 
+export function exportProgress(state: ProgressState): string {
+  return JSON.stringify(state, null, 2);
+}
+
+export function importProgress(raw: string): ProgressState | null {
+  try {
+    const parsed = JSON.parse(raw) as Partial<ProgressState>;
+    if (!parsed || typeof parsed !== 'object') return null;
+    return {
+      ...DEFAULT_PROGRESS,
+      ...parsed,
+      completedDayIds: Array.isArray(parsed.completedDayIds) ? parsed.completedDayIds : [],
+      lastFeynmanNotes: parsed.lastFeynmanNotes ?? {},
+      checkedMilestones: Array.isArray(parsed.checkedMilestones) ? parsed.checkedMilestones : [],
+      reviewDue: parsed.reviewDue ?? {},
+      selectedWeek: typeof parsed.selectedWeek === 'number' ? parsed.selectedWeek : 1,
+      selectedDayId: parsed.selectedDayId ?? null,
+      streak: typeof parsed.streak === 'number' ? parsed.streak : 0,
+      lastCompletedDate: parsed.lastCompletedDate ?? null,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export const TOTAL_DAYS = 84;
